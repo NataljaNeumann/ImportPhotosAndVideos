@@ -27,8 +27,8 @@
             this.m_chkDeleteImportedFromSource = new System.Windows.Forms.CheckBox();
             this.m_rbDirectlyInFolder = new System.Windows.Forms.RadioButton();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.m_rbImportDate = new System.Windows.Forms.RadioButton();
             this.m_rbPhotoDate = new System.Windows.Forms.RadioButton();
+            this.m_rbImportDate = new System.Windows.Forms.RadioButton();
             this.m_lblAbout = new System.Windows.Forms.LinkLabel();
             this.linkLabel1 = new System.Windows.Forms.LinkLabel();
             this.m_btnStartStop = new System.Windows.Forms.Button();
@@ -63,9 +63,9 @@
             // 
             this.m_btnSelectDestFolder.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.m_btnSelectDestFolder.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.m_btnSelectDestFolder.Location = new System.Drawing.Point(577, 116);
+            this.m_btnSelectDestFolder.Location = new System.Drawing.Point(577, 115);
             this.m_btnSelectDestFolder.Name = "m_btnSelectDestFolder";
-            this.m_btnSelectDestFolder.Size = new System.Drawing.Size(45, 22);
+            this.m_btnSelectDestFolder.Size = new System.Drawing.Size(45, 24);
             this.m_btnSelectDestFolder.TabIndex = 2;
             this.m_btnSelectDestFolder.Text = "...";
             this.m_btnSelectDestFolder.UseVisualStyleBackColor = true;
@@ -171,18 +171,6 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Placement of media files";
             // 
-            // m_rbImportDate
-            // 
-            this.m_rbImportDate.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
-                        | System.Windows.Forms.AnchorStyles.Right)));
-            this.m_rbImportDate.AutoSize = true;
-            this.m_rbImportDate.Location = new System.Drawing.Point(13, 46);
-            this.m_rbImportDate.Name = "m_rbImportDate";
-            this.m_rbImportDate.Size = new System.Drawing.Size(174, 19);
-            this.m_rbImportDate.TabIndex = 10;
-            this.m_rbImportDate.Text = "Create a subfolder for today";
-            this.m_rbImportDate.UseVisualStyleBackColor = true;
-            // 
             // m_rbPhotoDate
             // 
             this.m_rbPhotoDate.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
@@ -196,6 +184,18 @@
             this.m_rbPhotoDate.TabStop = true;
             this.m_rbPhotoDate.Text = "Create subfolders for dates of media files";
             this.m_rbPhotoDate.UseVisualStyleBackColor = true;
+            // 
+            // m_rbImportDate
+            // 
+            this.m_rbImportDate.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+                        | System.Windows.Forms.AnchorStyles.Right)));
+            this.m_rbImportDate.AutoSize = true;
+            this.m_rbImportDate.Location = new System.Drawing.Point(13, 46);
+            this.m_rbImportDate.Name = "m_rbImportDate";
+            this.m_rbImportDate.Size = new System.Drawing.Size(174, 19);
+            this.m_rbImportDate.TabIndex = 10;
+            this.m_rbImportDate.Text = "Create a subfolder for today";
+            this.m_rbImportDate.UseVisualStyleBackColor = true;
             // 
             // m_lblAbout
             // 
@@ -226,9 +226,9 @@
             // m_btnStartStop
             // 
             this.m_btnStartStop.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.m_btnStartStop.Location = new System.Drawing.Point(512, 364);
+            this.m_btnStartStop.Location = new System.Drawing.Point(512, 363);
             this.m_btnStartStop.Name = "m_btnStartStop";
-            this.m_btnStartStop.Size = new System.Drawing.Size(110, 28);
+            this.m_btnStartStop.Size = new System.Drawing.Size(110, 30);
             this.m_btnStartStop.TabIndex = 13;
             this.m_btnStartStop.Text = "Start / Stop";
             this.m_btnStartStop.UseVisualStyleBackColor = true;

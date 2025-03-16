@@ -7,20 +7,28 @@ using System.Runtime.InteropServices;
 namespace ImportPhotosAndVideos
 {
     [ComImport]
-    [Guid("728A21C5-3D9E-48D7-9810-864848F0F404")]
+    [Guid("625E2DF8-6392-4CF0-9AD1-3CFA5F17775C")]
     [InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
     public interface IPortableDevice
     {
-        void Open([In, MarshalAs(UnmanagedType.LPWStr)] string deviceID, IntPtr clientInfo);
+        void Open(
+            [In, MarshalAs(UnmanagedType.LPWStr)] string deviceID, 
+            IntPtr clientInfo
+            );
 
         void Close();
 
-        void GetContent(out IPortableDeviceContent content);
+        void GetContent(
+            [Out] out IPortableDeviceContent content);
 
-        void GetCapabilities(out IntPtr capabilities);
+        void GetCapabilities(
+            [Out] out ImportPhotosAndVideos.PortableDevice.IPortableDeviceCapabilities capabilities);
 
         void Cancel();
 
-        void GetPnPDeviceID([Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder pnpDeviceID, ref uint cchPnPDeviceID);
+        void GetPnPDeviceID(
+            [Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder pnpDeviceID, 
+            ref uint cchPnPDeviceID
+            );
     }
 }

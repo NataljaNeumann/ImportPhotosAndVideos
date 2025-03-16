@@ -8,6 +8,7 @@ namespace ImportPhotosAndVideos.PortableDevice
     [InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
     public interface IStream
     {
+        /*
         void Read(
             [Out] IntPtr pv,
             [In] uint cb,
@@ -19,6 +20,21 @@ namespace ImportPhotosAndVideos.PortableDevice
             [In] uint cb,
             [Out] out uint pcbWritten
         );
+        */
+
+        // Read method
+        [PreserveSig]
+        int Read(
+            [Out, MarshalAs(UnmanagedType.LPArray, SizeParamIndex = 1)] byte[] pv,
+            int cb,
+            out int pcbRead);
+
+        // Write method
+        [PreserveSig]
+        int Write(
+            [In, MarshalAs(UnmanagedType.LPArray, SizeParamIndex = 1)] byte[] pv,
+            int cb,
+            out int pcbWritten);
 
         void Seek(
             [In] long dlibMove,

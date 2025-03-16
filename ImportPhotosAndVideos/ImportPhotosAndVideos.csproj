@@ -55,8 +55,14 @@
     <Compile Include="ComboBoxItem.cs" />
     <Compile Include="ImportDestinaion\IImportDestination.cs" />
     <Compile Include="ImportDestinaion\ImportFolderDestination.cs" />
+    <Compile Include="PortableDevice\IPortableDeviceCapabilities.cs" />
+    <Compile Include="PortableDevice\IPortableDeviceKeyCollection.cs" />
+    <Compile Include="PortableDevice\IPortableDeviceProperties.cs" />
     <Compile Include="PortableDevice\IPortableDeviceResources.cs" />
+    <Compile Include="PortableDevice\IPortableDeviceValues.cs" />
+    <Compile Include="PortableDevice\IPropVariantCollection.cs" />
     <Compile Include="PortableDevice\IStream.cs" />
+    <Compile Include="PortableDevice\PortableDevice.cs" />
     <Compile Include="PortableDevice\PortableDeviceManager.cs" />
     <Compile Include="ImportPhotosAndVideosForm.cs">
       <SubType>Form</SubType>
@@ -74,6 +80,7 @@
     <Compile Include="FileTransfer\PortableDeviceFileTransfer.cs" />
     <Compile Include="PortableDeviceInfo.cs" />
     <Compile Include="PortableDevice\IPortableDeviceManager.cs" />
+    <Compile Include="PortableDevice\PropertyKey.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="ImportPhotosAndVideosForm.resx">

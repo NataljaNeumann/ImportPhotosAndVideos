@@ -12,14 +12,14 @@ namespace ImportPhotosAndVideos
     public interface IEnumPortableDeviceObjectIDs
     {
         void Next(
-            uint cObjects,
-            [MarshalAs(UnmanagedType.LPWStr)] out string objectID,
-            out uint fetched);
+            [In] uint cObjects,
+            [Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder objectID,
+            [Out] out uint fetched);
 
-        void Skip(uint cObjects);
+        void Skip([In] uint cObjects);
 
         void Reset();
 
-        void Clone(out IEnumPortableDeviceObjectIDs enumObjectIDs);
+        void Clone([Out] out IEnumPortableDeviceObjectIDs enumObjectIDs);
     }
 }

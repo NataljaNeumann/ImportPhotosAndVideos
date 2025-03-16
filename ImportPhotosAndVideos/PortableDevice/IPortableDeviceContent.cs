@@ -14,26 +14,33 @@ namespace ImportPhotosAndVideos
         void EnumObjects(
             uint flags,
             [In, MarshalAs(UnmanagedType.LPWStr)] string parentObjectID,
-            IntPtr filter,
+            [In] PortableDevice.IPortableDeviceValues filter,
             out IEnumPortableDeviceObjectIDs enumObjectIDs);
 
-        void Properties(out IntPtr properties);
+        void Properties(
+            [Out] out ImportPhotosAndVideos.PortableDevice.IPortableDeviceProperties properties);
 
-        void Transfer(out IntPtr resources);
+        void Transfer(
+            [Out] out ImportPhotosAndVideos.PortableDevice.IPortableDeviceResources resources);
 
-        void CreateObjectWithPropertiesOnly(IntPtr objectProperties, out string objectID);
+        void CreateObjectWithPropertiesOnly(
+            [In] ImportPhotosAndVideos.PortableDevice.IPortableDeviceValues objectProperties, 
+            [In, Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder objectID);
 
         void CreateObjectWithPropertiesAndData(
-            IntPtr objectProperties,
-            out IntPtr dataStream,
-            ref uint optimalWriteBufferSize,
-            out string objectID);
+            [In] ImportPhotosAndVideos.PortableDevice.IPortableDeviceValues objectProperties,
+            [Out] out PortableDevice.IStream dataStream,
+            [In, Out] ref uint optimalWriteBufferSize,
+            [In, Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder objectID);
 
-        void Delete(uint options, IntPtr objectIDs, out IntPtr failedObjectIDs);
+        void Delete(
+            [In] uint options, 
+            [In] PortableDevice.IPortableDevicePropVariantCollection objectIDs,
+            [In, Out] ref PortableDevice.IPortableDevicePropVariantCollection failedObjectIDs);
 
         void GetObjectIDsFromPersistentUniqueIDs(
-            IntPtr persistentUniqueIDs,
-            out IntPtr objectIDs);
+            [In] PortableDevice.IPortableDevicePropVariantCollection persistentUniqueIDs,
+            [Out] out PortableDevice.IPortableDevicePropVariantCollection objectIDs);
 
         void Cancel();
     }
