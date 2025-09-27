@@ -2,8 +2,8 @@ ImportPhotosAndVideos/obj/**
 ImportPhotosAndVideos/bin/Release/**
 ImportPhotosAndVideos/bin/Debug/**
 ImportPhotosAndVideos/bin/*.zip
-**\.vs\**
-Backup\**
+**/.vs/**
+Backup/**
 *.csv
 *.exe
 *.user
