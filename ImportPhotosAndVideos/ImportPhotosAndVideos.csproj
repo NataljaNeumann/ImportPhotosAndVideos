@@ -1301,4 +1301,77 @@
   <Target Name="AfterBuild">
   </Target>
   -->
+  <PropertyGroup>
+    <PostBuildEvent>if "$(ConfigurationName)" == "Release" (
+	if exist "$(ProjectDir)*.snk" del /f /q "$(ProjectDir)*.snk"
+	if exist "$(ProjectDir)*.pfx" del /f /q "$(ProjectDir)*.pfx"
+	if NOT EXIST "$(TargetDir)ZZ_SOURCE_CODE_ZZ" (
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\.github\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\.github\workflows\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\.github\instructions\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\Properties\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\Controls\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\epp\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\epp\2026\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\Forms\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\Images\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\FileTransfer\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\ImportDestinaion\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\MediaFile\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\PortableDevice\"
+		mkdir  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\SavedInfo\"
+	)
+
+	copy /Y "$(SolutionDir)*.sln" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\"
+	copy /Y "$(SolutionDir)*.cmd" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\"
+	copy /Y "$(SolutionDir)license.txt" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\"
+	copy /Y "$(SolutionDir)Readme.md" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\"
+	copy /Y "$(SolutionDir).gitignore" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\"
+	copy /Y "$(SolutionDir).github\workflows\*.*"  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\.github\workflows\"
+	copy /Y "$(SolutionDir).github\instructions\*.*"  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\.github\instructions\"
+	copy /Y "$(SolutionDir).github\*.md"  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\.github\"
+	copy /Y "$(ProjectDir)*.csproj" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
+	copy /Y "$(ProjectDir)*.cs" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
+	copy /Y "$(ProjectDir)*.ico" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
+	copy /Y "$(ProjectDir)*.config" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
+	copy /Y "$(ProjectDir)GuiTests.html" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
+	rem copy /Y "$(ProjectDir)*.jpg" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
+	copy /Y "$(ProjectDir)*.resx" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
+	copy /Y "$(ProjectDir)Readme*.*" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
+	copy /Y "$(ProjectDir)Properties\*.resx" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\Properties\"
+	copy /Y "$(ProjectDir)Properties\*.cs" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\Properties\"
+	copy /Y "$(ProjectDir)Properties\*.settings" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\Properties\"
+	copy /Y "$(ProjectDir)Controls\*.resx" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\Controls\"
+	copy /Y "$(ProjectDir)Controls\*.cs" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\Controls\"
+	copy /Y "$(ProjectDir)epp\2026\*.css" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\epp\2026\"
+	copy /Y "$(ProjectDir)epp\2026\*.js" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\epp\2026\"
+	copy /Y "$(ProjectDir)Forms\*.resx" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\Forms\"
+	copy /Y "$(ProjectDir)Forms\*.cs" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\Forms\"
+	copy /Y "$(ProjectDir)License*.*" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
+	copy /Y "$(ProjectDir)Images\*.*" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\Images\"
+	copy /Y "$(ProjectDir)FileTransfer\*.cs" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\FileTransfer\"
+	copy /Y "$(ProjectDir)ImportDestinaion\*.cs" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\ImportDestinaion\"
+	copy /Y "$(ProjectDir)ImportDestinaion\*.md" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\ImportDestinaion\"
+	copy /Y "$(ProjectDir)MediaFile\*.cs" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\MediaFile\"
+	copy /Y "$(ProjectDir)PortableDevice\*.cs" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\PortableDevice\"
+	copy /Y "$(ProjectDir)SavedInfo\*.cs" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\SavedInfo\"
+	if exist "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\*.snk" del /f /q "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\*.snk"
+	if exist "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\*.pfx" del /f /q "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\*.pfx"
+	if exist "$(TargetDir)ZZ_SOURCE_CODE_ZZ\*.snk" del /f /q "$(TargetDir)ZZ_SOURCE_CODE_ZZ\*.snk"
+	if exist "$(TargetDir)ZZ_SOURCE_CODE_ZZ\*.pfx" del /f /q "$(TargetDir)ZZ_SOURCE_CODE_ZZ\*.pfx"
+	cd /D "$(TargetDir)ZZ_SOURCE_CODE_ZZ"
+	tar.exe -cf "..\source_code.tar" *.*
+	cd ..
+	tar.exe -a -c -f source_code.tar.zip source_code.tar
+	del /Q source_code.tar
+	cd /D "$(TargetDir)"
+	del /F /S /Q ZZ_SOURCE_CODE_ZZ
+	rmdir /S /Q ZZ_SOURCE_CODE_ZZ
+	del /Q "*.pdb"
+	tar.exe -a -c -f ..\$(ProjectName).zip *.*
+)
+</PostBuildEvent>
+  </PropertyGroup>
 </Project>

@@ -22,7 +22,9 @@
         <File Id="ImportPhotosAndVideos_exe_config" Source="$(var.ImportPhotosAndVideos.TargetDir)ImportPhotosAndVideos.exe.config" />
         <File Id="license_html" Source="$(var.ImportPhotosAndVideos.TargetDir)license.html" />
         <File Id="license_rtf" Source="$(var.ImportPhotosAndVideos.TargetDir)license.rtf" />
-      </Component>
+        <File Id="readme_html" Source="$(var.ImportPhotosAndVideos.TargetDir)Readme.html" />
+		<File Id="source_code_tar_zip" Source="$(var.ImportPhotosAndVideos.TargetDir)source_code.tar.zip" />
+	  </Component>
       <Component Id="af" Guid="600ABEAF-03D3-46E3-8C25-DE3ACB0EB86C" Subdirectory="af">
         <File Id="af_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)af\ImportPhotosAndVideos.resources.dll" />
       </Component>
