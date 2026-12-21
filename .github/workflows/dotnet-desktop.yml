@@ -1,8 +1,6 @@
 # This script builds your app at the GitHub server.
-# You need to set up APP_NAME below, and store your secrets at GitHub:
-# GH_TOKEN, if you also store PFX_FILE, PFX_PASSWORD, SNK_FILE
-# and change the corresponding code below, then the script will also
-# sign your executables.
+# Commits and releases use the built-in GITHUB_TOKEN with contents: write.
+# Optional signing secrets: PFX_FILE, PFX_PASSWORD and SNK_FILE.
 #
 # Copyright (C) 2025-2026 NataljaNeumann@gmx.de
 #
@@ -395,7 +393,7 @@ jobs:
         with:
           message: "Set version to ${{ steps.increment.outputs.version }}"
           add: ${{ steps.find_files_to_commit.outputs.files_to_commit }}
-          github_token: ${{ secrets.GH_TOKEN }}
+          github_token: ${{ github.token }}
 
       - name: Rename output zip to include version
         shell: pwsh
@@ -544,8 +542,6 @@ jobs:
       - name: Create and push tag
         if: env.IS_MAIN_PUSH == 'true' || env.IS_DEV_PUSH == 'true'
         shell: pwsh
-        env:
-          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -577,7 +573,7 @@ jobs:
         id: check_release
         shell: pwsh
         env:
-          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           if ("${{ env.APP_NAME }}" -eq "Template")
           {
@@ -593,6 +589,8 @@ jobs:
               Write-Host "Release for tag $tag exists."
               echo "release_exists=true" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
             } catch {
+              # Authentication, permission and network failures must stop the release.
+              if ($_.Exception.Response.StatusCode -ne 404) { throw }
               Write-Host "Release for tag $tag does not exist."
               echo "release_exists=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
             }
@@ -620,7 +618,7 @@ jobs:
           draft: false # Set to true to create a draft release
           prerelease: false # Set to true for pre-release, or false for release
         env:
-          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
 
         # Threat: This action publishes a release. If secrets are misconfigured, it may expose sensitive info.
         # Useful parameters: 'body_path' to load release notes from a file, 'target_commitish' to specify commit.
@@ -629,7 +627,7 @@ jobs:
         shell: pwsh
         env:
           UPLOAD_URL: ${{ steps.create_release.outputs.upload_url }}
-          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
           APP_NAME: ${{ env.APP_NAME }}
           VERSION: ${{ steps.increment.outputs.version }}
         run: |
