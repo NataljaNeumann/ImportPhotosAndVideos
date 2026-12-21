@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>ጊዜያዊ ፋይሎችን በማጽዳት ላይ</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>መሣሪያው የ{0}ን መሰረዝ አላረጋገጠም።</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>መሣሪያው ምላሽ መስጠት አቁሟል ወይም ግንኙነቱ ተቋርጧል። እባክዎ መሣሪያውን እንደገና ያገናኙ፣ ይክፈቱት (ከቁልፍ ይፍቱት) እና የማስገባት ሂደቱን እንደገና ይጀምሩ። በዚህ ክፍለ ጊዜ የገቡ ፋይሎች ብዛት፦ {0}።</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>የመሣሪያ ቅኝት አልተሳካም - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>አቃፊ፦ {0}%  {1}   |   የገቡ ፋይሎች፦ {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>የማስገባት ታሪኩ በሌላ ሂደት (process) ተቀይሯል። እባክዎ አቃፊውን እንደገና ይክፈቱት።</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>የገቡ ፋይሎች፦ {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>ማስገባት ቆሟል።</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>የብሎክ ትንተናው ሙሉውን ፋይል አልሸፈነም።</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>የ{0} ዝውውር ሙሉ በሙሉ አልተከናወነም።</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>ለመሰረዝ የተገለጸው የWPD ምንጭ ትክክል አይደለም።</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>በ{0} ውስጥ ያለው የንዑስ አቃፊዎች አደረጃጀት ትክክል አይደለም።</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>ትክክል ያልሆነ የምንጭ አቃፊ፦ {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>የታሪክ መስክ (field) {0} ጠፍቷል።</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>በማስገባት ታሪክ ውስጥ የፋይል ስም ጠፍቷል።</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>ያልተጠበቀ፣ በሌላ ታሪክ ውስጥ የተካተተ (nested) መዝገብ ተገኝቷል።</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>በመሣሪያው ላይ ምንም ፋይሎች ወይም አቃፊዎች አልተገኙም። መሣሪያውን ይክፈቱ (ከቁልፍ ይፍቱ) እና ፋይሎችን ለመድረስ ፍቃድ ይስጡ። የUSB ፋይል ማስተላለፊያ አማራጭን መምረጥ ሊያስፈልግዎ ይችላል።</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>መሣሪያውን መክፈት አልተቻለም። ግንኙነቱን ያረጋግጡ እና መሣሪያውን ይክፈቱ (ከቁልፍ ይፍቱ)።</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>ለማስገባት በማዘጋጀት ላይ...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>የቅርጸት መለያ (Format ID)፦ {0}፣ የንብረት መለያ (Property ID)፦ {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>የአቃፊ ቅንብሮችን ማንበብ አልተቻለም። አጠቃላይ (global) ቅንብሮች ጥቅም ላይ እየዋሉ ነው። {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>የማስገባት ታሪክን ማንበብ አልተቻለም። {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>መድረሻ አቃፊውን ማስታወስ አልተቻለም። {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>የማስገባት (import) አማራጮችን ማስቀመጥ አልተቻለም። {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>አቃፊን በመቃኘት ላይ፦ {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>የመሣሪያውን ዋና ማውጫ (root) በመቃኘት ላይ...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>ያለ መድረሻ አቃፊ ይምረጡ።</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>ከመሰረዙ በፊት ምንጩ ተቀይሯል፦ {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>ምንጩ ከገባው ፋይል የተለየ ነው፦ {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>የ{0}ን የምንጭ መጠን ማረጋገጥ አልተቻለም።</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>ጀምር</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>አቁም</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>በማቆም ላይ...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>ከማስገባት ታሪክ በኋላ ያልተጠበቀ ይዘት አለ።</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>ዊንዶውስ የመድረሻ ቮልዩሙን (volume) መለየት አልቻለም።</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>ያልታወቀ የማስገባት ታሪክ መዝገብ፦ {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>በ{0} ውስጥ ያልታወቀ የማስገባት ታሪክ ቅርጸት አለ።</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>በማስገባት ታሪክ ውስጥ ያልታወቀ ማጣቀሻ አለ።</value>
+  </data>
+</root>

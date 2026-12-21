@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ar-SA">
+  <String Id="ProductLanguage" Value="1025" />
+  <String Id="ProductCodepage" Value="1256" />
+  <String Id="DowngradeError" Value="تم تثبيت إصدار أحدث من [ProductName] بالفعل." />
+  <String Id="ShortcutName" Value="استيراد الصور ومقاطع الفيديو" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="tr-TR">
+  <String Id="ProductLanguage" Value="1055" />
+  <String Id="ProductCodepage" Value="1254" />
+  <String Id="DowngradeError" Value="[ProductName] uygulamasının daha yeni bir sürümü zaten yüklü." />
+  <String Id="ShortcutName" Value="Fotoğrafları ve videoları içeri aktar" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

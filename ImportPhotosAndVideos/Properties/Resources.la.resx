@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>Purgatio fasciculorum temporalium</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>Machina deletionem fasciculi {0} non confirmavit.</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>Machina respondere desiit vel nexum amisit. Quaeso, reconecte machinam, resera eam, et importationem iterum incipe. Numerus fasciculorum in hac sessione importatorum fuit: {0}.</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>Scrutinium machinae defecit - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>Directorium: {0}%  {1}   |   Fasciculi importati: {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>Historia importationis ab alio processu mutata est. Quaeso, aperi iterum directorium.</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>Fasciculi importati: {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>Importatio desita est.</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>Analysis blockorum totum fasciculum non comprehendit.</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>Translatio imperfecta fasciculi {0}</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>Fons WPD ad deletionem invalidus.</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>Distributio subdirectoriorum in {0} invalida.</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>Directorium fontis invalidum: {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>Campus historiae {0} deest.</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>Nomen fasciculi in historia importationis deest.</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>Elementum historiae in aliud elementum inclusum, quod non exspectabatur.</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>Nulli fasciculi vel directoria in machina inventa sunt. Resera machinam et permitte accessum ad fasciculos. Fortasse eligendum est munus translationis fasciculorum per USB.</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>Machina aperiri non potest. Reprehende nexum et resera machinam.</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>Importatio paratur...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>ID formae: {0}, ID proprietatis: {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>Configuratio directorii legi non potuit. Optiones generales adhibentur. {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>Historia importationis legi non potuit. {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>Directorium destinatum memorari non potuit. {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>Optiones importationis servari non potuerunt. {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>Directorium scrutatur: {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>Radix machinae scrutatur...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>Elige directorium destinatum iam exstans.</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>Fons mutatus est ante deletionem: {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>Fons a fasciculo importato differt: {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>Magnitudo fontis pro {0} verificari non potest.</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>Incipe</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>Desine</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>Desinit...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>Contentum inopinatum post historiam importationis.</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>Windows volumen destinatum agnoscere non potuit.</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>Elementum historiae importationis ignotum: {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>Forma historiae importationis in {0} ignota.</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>Relatio ignota in historia importationis.</value>
+  </data>
+</root>

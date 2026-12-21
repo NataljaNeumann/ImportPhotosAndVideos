@@ -10,8 +10,25 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>ImportPhotosAndVideos</RootNamespace>
     <AssemblyName>ImportPhotosAndVideos</AssemblyName>
-    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <LangVersion>latest</LangVersion>
+    <Nullable>annotations</Nullable>
     <FileAlignment>512</FileAlignment>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <DebugSymbols>true</DebugSymbols>
@@ -22,6 +39,7 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <DebugType>pdbonly</DebugType>
@@ -31,9 +49,11 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
+    <Reference Include="System.Configuration" />
     <Reference Include="System.Core">
       <RequiredTargetFramework>3.5</RequiredTargetFramework>
     </Reference>
@@ -52,9 +72,41 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="ComboBoxItem.cs" />
+    <Compile Include="Controls\ComboBoxItem.cs" />
+    <Compile Include="DeviceItemRenderer.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\About.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\About.Designer.cs">
+      <DependentUpon>About.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CultureSelectionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CultureSelectionForm.Designer.cs">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\NewMessageBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\NewMessageBox.Designer.cs">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ImportDestinaion\FileBlockAnalyzer.cs" />
+    <Compile Include="ImportDestinaion\IFolderScanProgress.cs" />
+    <Compile Include="ImportDestinaion\ImportFileStream.cs" />
+    <Compile Include="SavedDestination.cs" />
     <Compile Include="ImportDestinaion\IImportDestination.cs" />
+    <Compile Include="ImportDestinaion\IFileBlockAnalyzer.cs" />
+    <Compile Include="SavedInfo\Block.cs" />
+    <Compile Include="SavedInfo\SavedInfo.cs" />
+    <Compile Include="SavedInfo\PendingSaveOfRestoreInfo.cs" />
+    <Compile Include="ImportDestinaion\BlockAnalysisStream.cs" />
     <Compile Include="ImportDestinaion\ImportFolderDestination.cs" />
+    <Compile Include="ImportDestinaion\ImportHistory.cs" />
+    <Compile Include="ImportDestinaion\ImportFolderSettings.cs" />
     <Compile Include="PortableDevice\IPortableDeviceCapabilities.cs" />
     <Compile Include="PortableDevice\IPortableDeviceKeyCollection.cs" />
     <Compile Include="PortableDevice\IPortableDeviceProperties.cs" />
@@ -64,27 +116,1119 @@
     <Compile Include="PortableDevice\IStream.cs" />
     <Compile Include="PortableDevice\PortableDevice.cs" />
     <Compile Include="PortableDevice\PortableDeviceManager.cs" />
-    <Compile Include="ImportPhotosAndVideosForm.cs">
+    <Compile Include="Forms\ImportPhotosAndVideosForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="ImportPhotosAndVideosForm.Designer.cs">
+    <Compile Include="Forms\ImportPhotosAndVideosForm.Designer.cs">
       <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="GeneralDriveFileTransfer.cs" />
+    <Compile Include="FileTransfer\DriveSourceIdentity.cs" />
+    <Compile Include="FileTransfer\GeneralDriveFileTransfer.cs" />
     <Compile Include="FileTransfer\IDeviceFileTransfer.cs" />
+    <Compile Include="FileTransfer\SourceFolderFilter.cs" />
     <Compile Include="PortableDevice\IEnumPortableDeviceObjectIDs.cs" />
     <Compile Include="MediaFile\IMediaFile.cs" />
     <Compile Include="PortableDevice\IPortableDevice.cs" />
     <Compile Include="PortableDevice\IPortableDeviceContent.cs" />
     <Compile Include="MediaFile\MediaFile.cs" />
+    <Compile Include="MediaFile\MediaGroup.cs" />
+    <Compile Include="ImportDestinaion\ImportPlanner.cs" />
+    <Compile Include="ImportDestinaion\MediaMetadata.cs" />
+    <Compile Include="ImportDestinaion\MediaMetadata.Images.cs" />
+    <Compile Include="ImportDestinaion\MediaMetadata.Iso.cs" />
+    <Compile Include="ImportDestinaion\MediaMetadata.Video.cs" />
+    <Compile Include="ImportDestinaion\TemporaryFilesCleanup.cs" />
+    <Compile Include="ImportDestinaion\FolderProgress.cs" />
+    <Compile Include="ImportDestinaion\DownloadPhase.cs" />
     <Compile Include="FileTransfer\PortableDeviceFileTransfer.cs" />
-    <Compile Include="PortableDeviceInfo.cs" />
+    <Compile Include="FileTransfer\PortableSourceIdentity.cs" />
+    <Compile Include="PortableDevice\PortableDeviceInfo.cs" />
     <Compile Include="PortableDevice\IPortableDeviceManager.cs" />
     <Compile Include="PortableDevice\PropertyKey.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="ImportPhotosAndVideosForm.resx">
+    <EmbeddedResource Include="Forms\About.af.resx">
+      <DependentUpon>About.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.am.resx">
+      <DependentUpon>About.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ar.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.as.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.az.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.be.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.bg.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.bn.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.bo.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.bs.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ca.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.cs.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.da.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.de.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.dz.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.el.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.eo.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.es.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.et.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.fa-AF.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.fa.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.fi.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.fil.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.fr.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ga-IE.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.he.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.hi.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.hr.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.hu.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.hy.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.id.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ig.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.is.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.it.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ja.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ka.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.kk.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.km.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.kn.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ko.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ku-Arab-IQ.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ky.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.la.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.lo.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.lt.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.lv.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.mi.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.mk.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ml.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.mn-MN.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.mr.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ms.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.my.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ne.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.nl.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.no.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.or.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.pa-Arab-PK.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.pa-IN.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.pl.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ps.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.pt.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.quz.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ro.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ru.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.rw.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.sa.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.sd-Arab.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.sk.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.sl.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.so.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.sq.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.sr.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.sv.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.sw.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ta.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.tg.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.th.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ti.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.tk.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.tr.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.uk.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.ur-PK.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.uz.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.vi.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.wo.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.yo.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.zh-Hans.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\About.zh-Hant.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.af.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.am.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ar.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.as.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.az.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.be.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.bg.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.bn.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.bo.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.bs.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ca.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.cs.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.da.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.de.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.dz.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.el.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.eo.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.es.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.et.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.fa-AF.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.fa.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.fi.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.fil.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.fr.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ga-IE.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.he.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.hi.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.hr.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.hu.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.hy.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.id.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ig.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.is.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.it.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ja.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ka.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.kk.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.km.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.kn.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ko.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ku-Arab-IQ.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ky.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.la.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.lo.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.lt.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.lv.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.mi.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.mk.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ml.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.mn-MN.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.mr.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ms.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.my.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ne.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.nl.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.no.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.or.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.pa-Arab-PK.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.pa-IN.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.pl.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ps.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.pt.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.quz.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ro.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ru.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.rw.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.sa.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.sd-Arab.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.sk.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.sl.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.so.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.sq.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.sr.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.sv.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.sw.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ta.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.tg.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.th.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ti.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.tk.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.tr.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.uk.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ur-PK.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.uz.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.vi.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.wo.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.yo.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.zh-Hans.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CultureSelectionForm.zh-Hant.resx">
+      <DependentUpon>CultureSelectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.af.resx">
       <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.am.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ar.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.as.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.az.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.be.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.bg.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.bn.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.bo.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.bs.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ca.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.cs.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.da.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.de.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.dz.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.el.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.eo.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.es.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.et.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.fa-AF.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.fa.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.fi.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.fil.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.fr.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ga-IE.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.he.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.hi.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.hr.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.hu.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.hy.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.id.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ig.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.is.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.it.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ja.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ka.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.kk.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.km.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.kn.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ko.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ku-Arab-IQ.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ky.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.la.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.lo.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.lt.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.lv.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.mi.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.mk.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ml.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.mn-MN.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.mr.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ms.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.my.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ne.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.nl.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.no.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.or.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.pa-Arab-PK.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.pa-IN.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.pl.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ps.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.pt.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.quz.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ro.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ru.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.rw.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.sa.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.sd-Arab.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.sk.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.sl.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.so.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.sq.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.sr.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.sv.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.sw.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ta.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.tg.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.th.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ti.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.tk.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.tr.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.uk.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.ur-PK.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.uz.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.vi.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.wo.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.yo.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.zh-Hans.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.zh-Hant.resx">
+      <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.af.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.am.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ar.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.as.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.az.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.be.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.bg.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.bn.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.bo.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.bs.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ca.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.cs.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.da.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.de.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.dz.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.el.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.eo.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.es.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.et.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.fa-AF.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.fa.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.fi.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.fil.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.fr.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ga-IE.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.he.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.hi.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.hr.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.hu.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.hy.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.id.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ig.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.is.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.it.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ja.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ka.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.kk.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.km.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.kn.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ko.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ku-Arab-IQ.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ky.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.la.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.lo.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.lt.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.lv.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.mi.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.mk.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ml.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.mn-MN.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.mr.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ms.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.my.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ne.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.nl.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.no.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.or.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.pa-Arab-PK.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.pa-IN.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.pl.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ps.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.pt.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.quz.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ro.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ru.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.rw.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.sa.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.sd-Arab.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.sk.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.sl.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.so.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.sq.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.sr.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.sv.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.sw.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ta.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.tg.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.th.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ti.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.tk.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.tr.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.uk.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.ur-PK.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.uz.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.vi.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.wo.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.yo.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.zh-Hans.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NewMessageBox.zh-Hant.resx">
+      <DependentUpon>NewMessageBox.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -95,6 +1239,11 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <None Include="app.config" />
+    <None Include="ImportDestinaion\MediaMetadata.md" />
+    <None Include="license.rtf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -106,22 +1255,34 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <COMReference Include="PortableDeviceApiLib">
-      <Guid>{1F001332-1A57-4934-BE31-AFFC99F4EE0A}</Guid>
-      <VersionMajor>1</VersionMajor>
-      <VersionMinor>0</VersionMinor>
-      <Lcid>0</Lcid>
-      <WrapperTool>tlbimp</WrapperTool>
-      <Isolated>False</Isolated>
-    </COMReference>
-    <COMReference Include="PortableDeviceTypesLib">
-      <Guid>{2B00BA2F-E750-4BEB-9235-97142EDE1D3E}</Guid>
-      <VersionMajor>1</VersionMajor>
-      <VersionMinor>0</VersionMinor>
-      <Lcid>0</Lcid>
-      <WrapperTool>tlbimp</WrapperTool>
-      <Isolated>False</Isolated>
-    </COMReference>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="epp\2026\epp.css">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="epp\2026\rtl-flip-page.js">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <Content Include="GuiTests.html" />
+    <None Include="license.html">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Images\CultureSelectionHeader.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Images\ImportPhotosAndVideosSideImage.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 

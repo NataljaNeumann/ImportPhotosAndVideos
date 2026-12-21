@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ro-RO">
+  <String Id="ProductLanguage" Value="1048" />
+  <String Id="ProductCodepage" Value="1250" />
+  <String Id="DowngradeError" Value="Este deja instalată o versiune mai recentă a programului [ProductName]." />
+  <String Id="ShortcutName" Value="Importă fotografii şi videoclipuri" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

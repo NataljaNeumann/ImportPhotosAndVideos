@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="kk-KZ">
+  <String Id="ProductLanguage" Value="1087" />
+  <String Id="ProductCodepage" Value="65001" />
+  <String Id="DowngradeError" Value="[ProductName] қолданбасының жаңарақ нұсқасы орнатылған." />
+  <String Id="ShortcutName" Value="Фотосуреттер мен бейнелерді импорттау" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

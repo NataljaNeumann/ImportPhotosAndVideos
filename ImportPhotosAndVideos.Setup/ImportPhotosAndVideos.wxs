@@ -1,0 +1,406 @@
+﻿<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+  <Package Name="ImportPhotosAndVideos" Language="!(loc.ProductLanguage)" Codepage="!(loc.ProductCodepage)" Version="1.0.0.0" Manufacturer="NataljaNeumann@gmx.de" UpgradeCode="74C679F9-318D-46BC-9ED4-5EC9A8D6871B" Scope="perMachine">
+    <MajorUpgrade IgnoreLanguage="yes" DowngradeErrorMessage="!(loc.DowngradeError)" />
+    <MediaTemplate EmbedCab="yes" />
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFilesFolder">
+        <Directory Id="PublisherFolder" Name="NataljaNeumann">
+          <Directory Id="INSTALLFOLDER" Name="ImportPhotosAndVideos" />
+        </Directory>
+      </Directory>
+    </Directory>
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Directory Id="WindowsMenuFolder" Name="ImportPhotosAndVideos" />
+    </StandardDirectory>
+    <StandardDirectory Id="DesktopFolder" />
+    <WixVariable Id="WixUILicenseRtf" Value="!(loc.LicenseRtf)" />
+    <ui:WixUI Id="WixUI_InstallDir" InstallDirectory="INSTALLFOLDER" />
+    <!-- Use this instead of WixUI_InstallDir if you need feature selection: <ui:WixUI Id="WixUI_FeatureTree" /> -->
+    <DirectoryRef Id="INSTALLFOLDER">
+      <Component Id="_" Guid="4337E045-7779-4869-AAB5-F5D2C573D5E7">
+        <File Id="ImportPhotosAndVideos_exe" Source="$(var.ImportPhotosAndVideos.TargetDir)ImportPhotosAndVideos.exe" KeyPath="yes" />
+        <File Id="ImportPhotosAndVideos_exe_config" Source="$(var.ImportPhotosAndVideos.TargetDir)ImportPhotosAndVideos.exe.config" />
+        <File Id="license_html" Source="$(var.ImportPhotosAndVideos.TargetDir)license.html" />
+        <File Id="license_rtf" Source="$(var.ImportPhotosAndVideos.TargetDir)license.rtf" />
+      </Component>
+      <Component Id="af" Guid="600ABEAF-03D3-46E3-8C25-DE3ACB0EB86C" Subdirectory="af">
+        <File Id="af_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)af\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="am" Guid="83A42B89-346B-4FC1-8A45-E9DB3FC130CB" Subdirectory="am">
+        <File Id="am_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)am\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ar" Guid="28FDF17F-1E10-4081-BDA1-1352BE21C8A8" Subdirectory="ar">
+        <File Id="ar_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ar\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="as" Guid="BD7E471B-836C-4232-BBEB-A74ACE985EC8" Subdirectory="as">
+        <File Id="as_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)as\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="az" Guid="4A2C1619-9641-4740-A5D4-911B5ACEE2E7" Subdirectory="az">
+        <File Id="az_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)az\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="be" Guid="07A445A2-9DB2-4BCE-B367-D9A88D310F95" Subdirectory="be">
+        <File Id="be_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)be\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="bg" Guid="EA0C6675-A95D-43FF-A8F6-3EA89E91A9D7" Subdirectory="bg">
+        <File Id="bg_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)bg\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="bn" Guid="16D84FA7-5957-4A65-9FFB-8AE0732DAD19" Subdirectory="bn">
+        <File Id="bn_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)bn\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="bo" Guid="C48A34B5-8E87-46BF-8DC9-7B63F9A78F9F" Subdirectory="bo">
+        <File Id="bo_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)bo\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="bs" Guid="41E1A541-2B64-4816-BF94-3382D98F3384" Subdirectory="bs">
+        <File Id="bs_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)bs\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ca" Guid="35372D18-4CA3-4FAE-A185-3723BA7DD1D8" Subdirectory="ca">
+        <File Id="ca_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ca\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="cs" Guid="D1E760A7-5B1D-4F78-89A5-4D3B24494483" Subdirectory="cs">
+        <File Id="cs_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)cs\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="da" Guid="F904D32F-F34C-40BF-922E-E343DC8F90EA" Subdirectory="da">
+        <File Id="da_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)da\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="de" Guid="EC977EB5-A1D4-46DE-9B7D-86BAEE16F122" Subdirectory="de">
+        <File Id="de_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)de\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="dz" Guid="C8DC6D3C-52AC-49EB-B741-35EB6B237657" Subdirectory="dz">
+        <File Id="dz_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)dz\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="el" Guid="A1CAEB75-BBE2-48F7-8876-25EE93390BA4" Subdirectory="el">
+        <File Id="el_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)el\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="eo" Guid="940C4EF0-84AD-48D8-BEB2-043041921B3D" Subdirectory="eo">
+        <File Id="eo_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)eo\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="epp_2026" Guid="46C4E124-6DE7-467A-BE37-3C734598010E" Subdirectory="epp\2026">
+        <File Id="epp_2026_epp_css" Source="$(var.ImportPhotosAndVideos.TargetDir)epp\2026\epp.css" />
+        <File Id="epp_2026_rtlflippage_js" Source="$(var.ImportPhotosAndVideos.TargetDir)epp\2026\rtl-flip-page.js" />
+      </Component>
+      <Component Id="es" Guid="890B41A2-D58C-4B07-A8F5-0B4281E6F0A9" Subdirectory="es">
+        <File Id="es_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)es\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="et" Guid="1422F9A9-372E-4479-B9E1-DE672FCBBBF5" Subdirectory="et">
+        <File Id="et_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)et\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="fa" Guid="3B69F4BC-4498-4A87-9BD1-29DA3025FEFD" Subdirectory="fa">
+        <File Id="fa_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)fa\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="faAF" Guid="C37771B4-4187-4204-88B3-8D1FC7C63835" Subdirectory="fa-AF">
+        <File Id="faAF_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)fa-AF\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="fi" Guid="72D9A638-9A9B-47CF-968C-9DF68E87A171" Subdirectory="fi">
+        <File Id="fi_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)fi\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="fil" Guid="23F5EC61-E1FE-4A58-A1B1-FD80DFE147DA" Subdirectory="fil">
+        <File Id="fil_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)fil\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="fr" Guid="7D368DE7-3DC4-452D-8E90-4D64E9A43BA1" Subdirectory="fr">
+        <File Id="fr_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)fr\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="gaIE" Guid="1265728D-0442-4456-ACD4-3B4BE6F3FE95" Subdirectory="ga-IE">
+        <File Id="gaIE_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ga-IE\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="he" Guid="CFE86A52-C6FF-4AC7-BF48-82BF8E931557" Subdirectory="he">
+        <File Id="he_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)he\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="hi" Guid="7BD79BB6-7726-45E7-AB19-48914392D3A2" Subdirectory="hi">
+        <File Id="hi_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)hi\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="hr" Guid="E4A501D7-F3CE-4F9D-9EC7-691B41248C36" Subdirectory="hr">
+        <File Id="hr_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)hr\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="hu" Guid="4486532A-6981-4425-ABA1-948DBF495761" Subdirectory="hu">
+        <File Id="hu_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)hu\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="hy" Guid="D87CE32D-0617-43BA-AF7F-A91AE4702965" Subdirectory="hy">
+        <File Id="hy_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)hy\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="id" Guid="70466F35-F318-4972-9EC9-0FB35FF46189" Subdirectory="id">
+        <File Id="id_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)id\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ig" Guid="32CC6E9A-B287-43AE-8938-AED831F71118" Subdirectory="ig">
+        <File Id="ig_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ig\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="Images" Guid="40F0DA4F-0683-4170-B672-24DBAA0C95F7" Subdirectory="Images">
+        <File Id="Images_CultureSelectionHeader_jpg" Source="$(var.ImportPhotosAndVideos.TargetDir)Images\CultureSelectionHeader.jpg" />
+        <File Id="Images_ImportPhotosAndVideosSideImage_jpg" Source="$(var.ImportPhotosAndVideos.TargetDir)Images\ImportPhotosAndVideosSideImage.jpg" />
+      </Component>
+      <Component Id="is" Guid="C07B279F-1ED6-40F9-931D-AAF20D1B7A36" Subdirectory="is">
+        <File Id="is_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)is\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="it" Guid="14B0F8B4-EB7D-4D39-89CE-22D2D24E2C4A" Subdirectory="it">
+        <File Id="it_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)it\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ja" Guid="627D22F8-5B28-43D0-9770-7FCEB1DC4D73" Subdirectory="ja">
+        <File Id="ja_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ja\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ka" Guid="92F81B9C-DD06-45AF-9613-955154A556DA" Subdirectory="ka">
+        <File Id="ka_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ka\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="kk" Guid="BE1911F1-5972-42C1-8840-017BF06FD1FD" Subdirectory="kk">
+        <File Id="kk_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)kk\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="km" Guid="818029EB-4E39-449A-B02C-1C751ADF6705" Subdirectory="km">
+        <File Id="km_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)km\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="kn" Guid="5166B5E6-1F8B-4C7F-9342-C646BC93C20A" Subdirectory="kn">
+        <File Id="kn_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)kn\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ko" Guid="7D731EC3-0898-4AE7-8FD6-A1F2FF529695" Subdirectory="ko">
+        <File Id="ko_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ko\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="kuArabIQ" Guid="B0F7F74E-D663-4751-A874-D5827214F0E5" Subdirectory="ku-Arab-IQ">
+        <File Id="kuArabIQ_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ku-Arab-IQ\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ky" Guid="2FFD18B6-6DB4-4FD5-8412-137FACD87811" Subdirectory="ky">
+        <File Id="ky_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ky\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="la" Guid="9B1D2E00-F64B-4684-A8E9-D2D8569CD8E0" Subdirectory="la">
+        <File Id="la_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)la\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="lo" Guid="F43221F4-3905-448A-9EFB-DE8B1513C5E2" Subdirectory="lo">
+        <File Id="lo_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)lo\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="lt" Guid="6895E3EA-9662-475B-A9DB-6FEE86094FFB" Subdirectory="lt">
+        <File Id="lt_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)lt\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="lv" Guid="C462B84E-9DFF-4A54-8ABB-A69D1398114A" Subdirectory="lv">
+        <File Id="lv_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)lv\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="mi" Guid="818FBB01-72FC-4EE3-8F67-C0099656A1CE" Subdirectory="mi">
+        <File Id="mi_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)mi\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="mk" Guid="A3ABF2C1-A717-4C9B-AEFE-F52A2A4459BB" Subdirectory="mk">
+        <File Id="mk_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)mk\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ml" Guid="54E31B34-6F3C-486E-A570-DB21C83E9CFC" Subdirectory="ml">
+        <File Id="ml_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ml\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="mnMN" Guid="5757B762-11DF-4028-B712-19480DA82520" Subdirectory="mn-MN">
+        <File Id="mnMN_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)mn-MN\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="mr" Guid="B241C6EE-67CC-48A9-8FF6-61209EB7341A" Subdirectory="mr">
+        <File Id="mr_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)mr\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ms" Guid="5C0AC7E3-C5EC-4FC9-9C93-EC263C354D2C" Subdirectory="ms">
+        <File Id="ms_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ms\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="my" Guid="08ABB661-1099-4EF3-AE5C-58CA13131F76" Subdirectory="my">
+        <File Id="my_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)my\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ne" Guid="FEC7C7C6-7662-47A2-A9B2-86DDB684DFBB" Subdirectory="ne">
+        <File Id="ne_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ne\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="nl" Guid="C038EE76-B6E8-4060-BE35-1EC082FB273E" Subdirectory="nl">
+        <File Id="nl_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)nl\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="no" Guid="FB43917C-DEDF-4E52-BEE6-022E8071E590" Subdirectory="no">
+        <File Id="no_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)no\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="or" Guid="68887565-0596-406E-B046-6E9010409C4A" Subdirectory="or">
+        <File Id="or_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)or\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="paArabPK" Guid="7D63258C-9FC3-4309-BB78-7D2748B6CB03" Subdirectory="pa-Arab-PK">
+        <File Id="paArabPK_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)pa-Arab-PK\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="paIN" Guid="F8F73887-D4A6-4A09-84BD-2EC97923BFFC" Subdirectory="pa-IN">
+        <File Id="paIN_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)pa-IN\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="pl" Guid="CB4A67B0-67B5-45F7-8AD0-6084CB6E77C9" Subdirectory="pl">
+        <File Id="pl_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)pl\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ps" Guid="BE645CB4-AD0F-49C2-80CB-B44A5ADAE741" Subdirectory="ps">
+        <File Id="ps_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ps\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="pt" Guid="E78051B7-1C41-4726-AB95-D604E7CA1940" Subdirectory="pt">
+        <File Id="pt_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)pt\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="quz" Guid="121B8061-55BD-421F-A356-BC2E832A8707" Subdirectory="quz">
+        <File Id="quz_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)quz\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ro" Guid="748BB046-EC6D-452A-9562-05D7241470E8" Subdirectory="ro">
+        <File Id="ro_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ro\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ru" Guid="7A6C0EE2-2A5E-4306-A5E1-9D110F0EFB9B" Subdirectory="ru">
+        <File Id="ru_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ru\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="rw" Guid="A7F1FA58-0682-46C5-AA16-BDD17E209DCC" Subdirectory="rw">
+        <File Id="rw_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)rw\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="sa" Guid="446DD7DF-BB6D-407B-9541-06BB6BFBB2CB" Subdirectory="sa">
+        <File Id="sa_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)sa\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="sdArab" Guid="D91F8A30-7D26-43F2-9FF0-62D50857737C" Subdirectory="sd-Arab">
+        <File Id="sdArab_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)sd-Arab\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="sk" Guid="B9F73B32-1E5F-4FDB-A947-CC9129D7AF1B" Subdirectory="sk">
+        <File Id="sk_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)sk\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="sl" Guid="BEA908C1-FC2C-4B1F-B212-812A739FABDC" Subdirectory="sl">
+        <File Id="sl_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)sl\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="so" Guid="42C748C9-0253-4B1F-9680-7CDA1C403F76" Subdirectory="so">
+        <File Id="so_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)so\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="sq" Guid="EFD2AAD6-9253-4131-A765-5C92F1374E10" Subdirectory="sq">
+        <File Id="sq_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)sq\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="sr" Guid="B77985DA-F32B-46BE-BB3D-6A68139DED7E" Subdirectory="sr">
+        <File Id="sr_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)sr\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="sv" Guid="BCA9D3C6-8966-4D4B-928D-243D735E40E1" Subdirectory="sv">
+        <File Id="sv_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)sv\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="sw" Guid="D42ED3F8-D434-4D9E-B815-06FFFFD94D98" Subdirectory="sw">
+        <File Id="sw_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)sw\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ta" Guid="08FFD727-9A1D-43ED-93F6-52DB55261C0E" Subdirectory="ta">
+        <File Id="ta_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ta\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="tg" Guid="EAA222B6-210E-450D-9940-223253F9F3C0" Subdirectory="tg">
+        <File Id="tg_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)tg\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="th" Guid="2B150DB6-C152-479B-AE70-27FB95280A28" Subdirectory="th">
+        <File Id="th_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)th\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="ti" Guid="71324864-8324-4841-A017-614C55EC965F" Subdirectory="ti">
+        <File Id="ti_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ti\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="tk" Guid="636CD9AD-83FC-4370-9735-28159C7FF9C5" Subdirectory="tk">
+        <File Id="tk_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)tk\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="tr" Guid="7084D64D-5E03-4EF9-A268-80E807BBCF7E" Subdirectory="tr">
+        <File Id="tr_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)tr\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="uk" Guid="1A57AEB4-3317-4ABC-891E-4A8A34BA7F1C" Subdirectory="uk">
+        <File Id="uk_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)uk\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="urPK" Guid="22D27C6D-BAC3-4544-954D-87B299C9D3F6" Subdirectory="ur-PK">
+        <File Id="urPK_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)ur-PK\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="uz" Guid="8E62BA95-1113-4BFC-A9EB-C2667814DEFC" Subdirectory="uz">
+        <File Id="uz_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)uz\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="vi" Guid="40DEA2F2-17A7-41FA-B179-61A4263726DD" Subdirectory="vi">
+        <File Id="vi_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)vi\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="wo" Guid="B0CA1495-0835-448B-9F04-5E5511ED71FF" Subdirectory="wo">
+        <File Id="wo_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)wo\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="yo" Guid="3ED67BDE-7E67-4263-892D-FE8E1A531E5B" Subdirectory="yo">
+        <File Id="yo_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)yo\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="zhHans" Guid="0979E496-1EDF-45F3-B932-24240EB11754" Subdirectory="zh-Hans">
+        <File Id="zhHans_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)zh-Hans\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+      <Component Id="zhHant" Guid="B82BBD94-1CD0-42B7-9246-587921260E51" Subdirectory="zh-Hant">
+        <File Id="zhHant_resources_dll" Source="$(var.ImportPhotosAndVideos.TargetDir)zh-Hant\ImportPhotosAndVideos.resources.dll" />
+      </Component>
+    </DirectoryRef>
+    <DirectoryRef Id="WindowsMenuFolder">
+      <Component Id="WindowsMenuShortcuts" Guid="CAFC7104-6017-4A83-983E-9819EC648FD3">
+        <RemoveFolder Id="RemoveWindowsMenuFolder" Directory="WindowsMenuFolder" On="uninstall" />
+        <RegistryValue Root="HKCU" Key="Software\NataljaNeumann\ImportPhotosAndVideos" Name="Installed" Type="integer" Value="1" KeyPath="yes" />
+        <Shortcut Id="ImportPhotosAndVideos_exe_pfx" Directory="WindowsMenuFolder" Name="!(loc.ShortcutName)" Target="[INSTALLFOLDER]ImportPhotosAndVideos.exe" WorkingDirectory="INSTALLFOLDER" />
+        <Shortcut Id="ImportPhotosAndVideos_exe_2_pfx" Directory="DesktopFolder" Name="!(loc.ShortcutName)" Target="[INSTALLFOLDER]ImportPhotosAndVideos.exe" WorkingDirectory="INSTALLFOLDER" />
+      </Component>
+    </DirectoryRef>
+    <Feature Id="ImportPhotosAndVideos" Title="ImportPhotosAndVideos" Level="1" AllowAbsent="no" AllowAdvertise="no" ConfigurableDirectory="INSTALLFOLDER">
+      <ComponentRef Id="WindowsMenuShortcuts" />
+      <ComponentRef Id="_" />
+      <ComponentRef Id="af" />
+      <ComponentRef Id="am" />
+      <ComponentRef Id="ar" />
+      <ComponentRef Id="as" />
+      <ComponentRef Id="az" />
+      <ComponentRef Id="be" />
+      <ComponentRef Id="bg" />
+      <ComponentRef Id="bn" />
+      <ComponentRef Id="bo" />
+      <ComponentRef Id="bs" />
+      <ComponentRef Id="ca" />
+      <ComponentRef Id="cs" />
+      <ComponentRef Id="da" />
+      <ComponentRef Id="de" />
+      <ComponentRef Id="dz" />
+      <ComponentRef Id="el" />
+      <ComponentRef Id="eo" />
+      <ComponentRef Id="epp_2026" />
+      <ComponentRef Id="es" />
+      <ComponentRef Id="et" />
+      <ComponentRef Id="fa" />
+      <ComponentRef Id="faAF" />
+      <ComponentRef Id="fi" />
+      <ComponentRef Id="fil" />
+      <ComponentRef Id="fr" />
+      <ComponentRef Id="gaIE" />
+      <ComponentRef Id="he" />
+      <ComponentRef Id="hi" />
+      <ComponentRef Id="hr" />
+      <ComponentRef Id="hu" />
+      <ComponentRef Id="hy" />
+      <ComponentRef Id="id" />
+      <ComponentRef Id="ig" />
+      <ComponentRef Id="Images" />
+      <ComponentRef Id="is" />
+      <ComponentRef Id="it" />
+      <ComponentRef Id="ja" />
+      <ComponentRef Id="ka" />
+      <ComponentRef Id="kk" />
+      <ComponentRef Id="km" />
+      <ComponentRef Id="kn" />
+      <ComponentRef Id="ko" />
+      <ComponentRef Id="kuArabIQ" />
+      <ComponentRef Id="ky" />
+      <ComponentRef Id="la" />
+      <ComponentRef Id="lo" />
+      <ComponentRef Id="lt" />
+      <ComponentRef Id="lv" />
+      <ComponentRef Id="mi" />
+      <ComponentRef Id="mk" />
+      <ComponentRef Id="ml" />
+      <ComponentRef Id="mnMN" />
+      <ComponentRef Id="mr" />
+      <ComponentRef Id="ms" />
+      <ComponentRef Id="my" />
+      <ComponentRef Id="ne" />
+      <ComponentRef Id="nl" />
+      <ComponentRef Id="no" />
+      <ComponentRef Id="or" />
+      <ComponentRef Id="paArabPK" />
+      <ComponentRef Id="paIN" />
+      <ComponentRef Id="pl" />
+      <ComponentRef Id="ps" />
+      <ComponentRef Id="pt" />
+      <ComponentRef Id="quz" />
+      <ComponentRef Id="ro" />
+      <ComponentRef Id="ru" />
+      <ComponentRef Id="rw" />
+      <ComponentRef Id="sa" />
+      <ComponentRef Id="sdArab" />
+      <ComponentRef Id="sk" />
+      <ComponentRef Id="sl" />
+      <ComponentRef Id="so" />
+      <ComponentRef Id="sq" />
+      <ComponentRef Id="sr" />
+      <ComponentRef Id="sv" />
+      <ComponentRef Id="sw" />
+      <ComponentRef Id="ta" />
+      <ComponentRef Id="tg" />
+      <ComponentRef Id="th" />
+      <ComponentRef Id="ti" />
+      <ComponentRef Id="tk" />
+      <ComponentRef Id="tr" />
+      <ComponentRef Id="uk" />
+      <ComponentRef Id="urPK" />
+      <ComponentRef Id="uz" />
+      <ComponentRef Id="vi" />
+      <ComponentRef Id="wo" />
+      <ComponentRef Id="yo" />
+      <ComponentRef Id="zhHans" />
+      <ComponentRef Id="zhHant" />
+    </Feature>
+  </Package>
+</Wix>

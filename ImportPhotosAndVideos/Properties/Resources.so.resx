@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>Nadiifinta faylasha ku meel gaarka ah</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>Qalabku ma xaqiijin tirtirka {0}</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>Aaladdu way joojisay inay ka jawaabto ama way ka go'day. Fadlan dib u xidh qalabka, fur oo dib u bilow soo dejinta. Tirada faylasha la soo dejiyay ee kalfadhigan waxay ahayd: {0}.</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>Sawirka qalabka wuu fashilmay - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>Faylka: {0}% {1} | Faylasha la soo dejiyay: {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>Taariikhda soo dejinta waxaa beddelay hab kale. Fadlan dib u fur faylka.</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>Faylasha la soo dejiyay: {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>Soo dejinta waa la joojiyay.</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>Falanqaynta xannibaadda ma daboolin faylka oo dhan.</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>Wareejinta aan dhammaystirnayn ee {0}</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>Isha WPD ee aan sax ahayn ee tirtirka.</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>Qaybinta faylalka hoose ee aan ansax ahayn ee {0}</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>Faylka isha ee aan sax ahayn: {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>Goobta taariikhda ee maqan {0}</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>Magaca faylka ee maqan taariikhda soo dejinta.</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>Gelida taariikhda ee aan la filayn.</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>Ma jiraan faylal ama faylal laga helay qalabka. Fur qalabka oo u oggolow marin u helka faylasha. Waxaa laga yaabaa inaad u baahato inaad doorato wareejinta faylka USB.</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>Ma furi karo qalabka. Hubi xiriirka oo fur qalabka.</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>Diyaarinta soo dejinta...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>Aqoonsiga Qaabka: {0}, Aqoonsiga Hantida: {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>Ma akhrin karin dejimaha faylka. Isticmaalka dejimaha caalamiga ah. {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>Ma akhrin karin taariikhda soo dejinta. {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>Ma xasuusan karin faylka loo socdo. {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>Ma kaydin karin ikhtiyaarada soo dejinta. {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>Faylka iskaanka: {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>Soo saarista xididka qalabka...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>Dooro faylka loo socdo ee jira.</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>Isha ayaa la beddelay ka hor tirtirka: {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>Isha ayaa ka duwan faylka la soo dejiyay: {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>Lama xaqiijin karo cabbirka isha ee {0}</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>Bilow</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>Jooji</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>Joojinta...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>Waxyaabaha aan la filayn ka dib taariikhda soo dejinta.</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>Windows ma aqoonsan karin mugga loo socdo.</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>Gelida taariikhda soo dejinta ee aan la garanayn: {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>Qaabka taariikhda soo dejinta ee aan la garanayn ee {0}</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>Tixraac aan la garanayn ee taariikhda soo dejinta.</value>
+  </data>
+</root>

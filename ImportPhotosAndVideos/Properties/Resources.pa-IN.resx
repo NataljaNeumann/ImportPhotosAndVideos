@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>ਅਸਥਾਈ ਫਾਈਲਾਂ ਨੂੰ ਸਾਫ਼ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>ਡਿਵਾਈਸ ਨੇ {0} ਨੂੰ ਹਟਾਏ ਜਾਣ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕੀਤੀ।</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>ਡਿਵਾਈਸ ਨੇ ਜਵਾਬ ਦੇਣਾ ਬੰਦ ਕਰ ਦਿੱਤਾ ਜਾਂ ਡਿਸਕਨੈਕਟ ਹੋ ਗਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਡਿਵਾਈਸ ਨੂੰ ਦੁਬਾਰਾ ਕਨੈਕਟ ਕਰੋ, ਇਸਨੂੰ ਅਨਲੌਕ ਕਰੋ ਅਤੇ ਇੰਪੋਰਟ ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੋ। ਇਸ ਸੈਸ਼ਨ ਵਿੱਚ ਇੰਪੋਰਟ ਕੀਤੀਆਂ ਗਈਆਂ ਫਾਈਲਾਂ ਦੀ ਗਿਣਤੀ ਸੀ: {0}।</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>ਡਿਵਾਈਸ ਸਕੈਨ ਅਸਫਲ ਰਿਹਾ - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>ਫੋਲਡਰ: {0}%  {1}   |   ਇੰਪੋਰਟ ਕੀਤੀਆਂ ਗਈਆਂ ਫਾਈਲਾਂ: {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>ਇੰਪੋਰਟ ਇਤਿਹਾਸ ਕਿਸੇ ਹੋਰ ਪ੍ਰਕਿਰਿਆ (process) ਦੁਆਰਾ ਬਦਲ ਦਿੱਤਾ ਗਿਆ ਸੀ। ਕਿਰਪਾ ਕਰਕੇ ਫੋਲਡਰ ਨੂੰ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>ਇੰਪੋਰਟ ਕੀਤੀਆਂ ਗਈਆਂ ਫਾਈਲਾਂ: {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>ਇੰਪੋਰਟ ਰੋਕ ਦਿੱਤਾ ਗਿਆ।</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>ਬਲਾਕ ਵਿਸ਼ਲੇਸ਼ਣ ਵਿੱਚ ਪੂਰੀ ਫਾਈਲ ਸ਼ਾਮਲ ਨਹੀਂ ਹੋਈ।</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>{0} ਦਾ ਅਧੂਰਾ ਟ੍ਰਾਂਸਫਰ।</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>ਹਟਾਉਣ ਲਈ ਅਵੈਧ WPD ਸਰੋਤ।</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>{0} ਵਿੱਚ ਉਪ-ਫੋਲਡਰਾਂ (subfolders) ਦੀ ਗਲਤ ਵੰਡ।</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>ਅਵੈਧ ਸਰੋਤ ਫੋਲਡਰ: {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>ਇਤਿਹਾਸ ਖੇਤਰ (field) {0} ਗੁੰਮ ਹੈ।</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>ਇੰਪੋਰਟ ਇਤਿਹਾਸ ਵਿੱਚ ਫਾਈਲ ਦਾ ਨਾਮ ਗੁੰਮ ਹੈ।</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>ਇਤਿਹਾਸ ਵਿੱਚ ਅਚਾਨਕ ਕੋਈ ਨੇਸਟਡ (nested) ਐਂਟਰੀ ਮਿਲੀ।</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>ਡਿਵਾਈਸ 'ਤੇ ਕੋਈ ਫਾਈਲ ਜਾਂ ਫੋਲਡਰ ਨਹੀਂ ਮਿਲਿਆ। ਡਿਵਾਈਸ ਨੂੰ ਅਨਲੌਕ ਕਰੋ ਅਤੇ ਫਾਈਲਾਂ ਤੱਕ ਪਹੁੰਚ ਦੀ ਆਗਿਆ ਦਿਓ। ਤੁਹਾਨੂੰ 'USB ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ' ਵਿਕ</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>ਡਿਵਾਈਸ ਨੂੰ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਕਨੈਕਸ਼ਨ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਡਿਵਾਈਸ ਨੂੰ ਅਨਲੌਕ ਕਰੋ।</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>ਇੰਪੋਰਟ ਦੀ ਤਿਆਰੀ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>ਫਾਰਮੈਟ ID: {0}, ਵਿਸ਼ੇਸ਼ਤਾ (Property) ID: {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>ਫੋਲਡਰ ਸੈਟਿੰਗਾਂ ਨੂੰ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਗਲੋਬਲ (ਸਾਂਝੀਆਂ) ਸੈਟਿੰਗਾਂ ਵਰਤੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ। {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>ਇੰਪੋਰਟ ਇਤਿਹਾਸ ਨੂੰ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>ਮੰਜ਼ਿਲ ਫੋਲਡਰ (destination folder) ਨੂੰ ਯਾਦ ਨਹੀਂ ਰੱਖਿਆ ਜਾ ਸਕਿਆ। {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>ਇੰਪੋਰਟ ਵਿਕਲਪਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>ਫੋਲਡਰ ਸਕੈਨ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ: {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>ਡਿਵਾਈਸ ਦੇ ਰੂਟ (ਮੂਲ ਡਾਇਰੈਕਟਰੀ) ਨੂੰ ਸਕੈਨ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>ਕੋਈ ਮੌਜੂਦਾ ਮੰਜ਼ਿਲ ਫੋਲਡਰ ਚੁਣੋ।</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>ਹਟਾਉਣ (delete) ਤੋਂ ਪਹਿਲਾਂ ਸਰੋਤ ਬਦਲ ਗਿਆ: {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>ਸਰੋਤ, ਇੰਪੋਰਟ ਕੀਤੀ ਫਾਈਲ ਤੋਂ ਵੱਖਰਾ ਹੈ: {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>{0} ਲਈ ਸਰੋਤ ਦੇ ਆਕਾਰ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕਦੀ।</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>ਸ਼ੁਰੂ ਕਰੋ</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>ਰੋਕੋ</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>ਰੋਕਿਆ ਜਾ ਰਿਹਾ ਹੈ...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>ਇੰਪੋਰਟ ਇਤਿਹਾਸ ਤੋਂ ਬਾਅਦ ਅਚਾਨਕ ਸਮੱਗਰੀ ਮਿਲੀ।</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>Windows ਮੰਜ਼ਿਲ ਵਾਲੀਅਮ (destination volume) ਦੀ ਪਛਾਣ ਨਹੀਂ ਕਰ ਸਕਿਆ।</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>ਅਣਜਾਣ ਇੰਪੋਰਟ ਇਤਿਹਾਸ ਐਂਟਰੀ: {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>{0} ਵਿੱਚ ਇੰਪੋਰਟ ਇਤਿਹਾਸ ਦਾ ਫਾਰਮੈਟ ਅਣਜਾਣ ਹੈ।</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>ਇੰਪੋਰਟ ਇਤਿਹਾਸ ਵਿੱਚ ਅਣਜਾਣ ਹਵਾਲਾ (reference)।</value>
+  </data>
+</root>

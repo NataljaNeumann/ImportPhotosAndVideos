@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>Rydder op i midlertidige filer</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>Enheden bekræftede ikke sletningen af ​​{0}</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>Enheden holdt op med at svare eller blev afbrudt. Tilslut enheden igen, lås den op, og start importen forfra. Antallet af importerede filer i denne session var: {0}.</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>Enhedsscanning mislykkedes – {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>Mappe: {0}%  {1}   |   Filer importeret: {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>Importhistorikken blev ændret af en anden proces. Åbn venligst mappen igen.</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>Filer importeret: {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>Import stoppet.</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>Blokanalyse dækkede ikke hele filen.</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>Ufuldstændig overførsel af {0}</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>Ugyldig WPD-kilde til sletning.</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>Ugyldig fordeling af undermapper i {0}</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>Ugyldig kildemappe: {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>Manglende historikfelt {0}</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>Manglende filnavn i importhistorikken.</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>Uventet indlejret historikpost.</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>Der blev ikke fundet nogen filer eller mapper på enheden. Lås enheden op, og giv adgang til filerne. Du skal muligvis vælge USB-filoverførsel.</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>Kan ikke åbne enheden. Kontrollér forbindelsen, og lås enheden op.</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>Forbereder import...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>Format-id: {0}, Egenskabs-id: {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>Kunne ikke læse mappeindstillingerne. Bruger globale indstillinger. {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>Kunne ikke læse importhistorikken. {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>Kunne ikke huske destinationsmappen. {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>Kunne ikke gemme importindstillingerne. {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>Scanner mappe: {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>Scanner enhedens rod...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>Vælg en eksisterende destinationsmappe.</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>Kilden blev ændret før sletning: {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>Kilden afviger fra den importerede fil: {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>Kan ikke bekræfte kildestørrelsen for {0}</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>Stopper...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>Uventet indhold efter importhistorikken.</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>Windows kunne ikke identificere destinationsvolumenet.</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>Ukendt post i importhistorikken: {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>Ukendt format for importhistorik i {0}</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>Ukendt reference i importhistorikken.</value>
+  </data>
+</root>

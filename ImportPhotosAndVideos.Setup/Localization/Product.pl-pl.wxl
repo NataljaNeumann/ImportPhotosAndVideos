@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="pl-PL">
+  <String Id="ProductLanguage" Value="1045" />
+  <String Id="ProductCodepage" Value="1250" />
+  <String Id="DowngradeError" Value="Nowsza wersja programu [ProductName] jest już zainstalowana." />
+  <String Id="ShortcutName" Value="Importuj zdjęcia i filmy" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

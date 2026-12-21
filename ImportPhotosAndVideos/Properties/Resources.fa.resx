@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>پاک‌سازی فایل‌های موقت</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>دستگاه حذف {0} را تأیید نکرد.</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>دستگاه دیگر پاسخ نمی‌دهد یا قطع شده است. لطفاً دستگاه را دوباره متصل کنید، قفل آن را باز نمایید و عملیات واردسازی را مجدداً آغاز کنید. تعداد فایل‌های وارد شده در این نشست: {0} بوده است.</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>اسکن دستگاه با خطا مواجه شد - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>پوشه: {0}%  {1}   |   فایل‌های وارد شده: {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>تاریخچه واردسازی توسط فرآیند دیگری تغییر کرده است. لطفاً پوشه را مجدداً باز کنید.</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>فایل‌های وارد شده: {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>واردسازی متوقف شد.</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>تحلیل بلوک‌ها تمام فایل را پوشش نداد.</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>انتقال ناقص {0}</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>منبع WPD نامعتبر برای حذف.</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>توزیع نامعتبر زیرپوشه‌ها در {0}</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>پوشه منبع نامعتبر: {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>فیلد {0} در تاریخچه وجود ندارد.</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>نام فایل در تاریخچه واردسازی وجود ندارد.</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>وجود یک ورودی تو در تو (nested) غیرمنتظره در تاریخچه.</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>هیچ فایل یا پوشه‌ای روی دستگاه یافت نشد. قفل دستگاه را باز کنید و اجازه دسترسی به فایل‌ها را بدهید. ممکن است لازم باشد گزینه انتقال فایل از طریق USB را انتخاب کنید.</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>امکان باز کردن دستگاه وجود ندارد. اتصال را بررسی کرده و قفل دستگاه را باز کنید.</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>آماده‌سازی برای واردسازی...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>شناسه فرمت: {0}، شناسه ویژگی: {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>امکان خواندن تنظیمات پوشه وجود نداشت. از تنظیمات سراسری استفاده می‌شود. {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>امکان خواندن تاریخچه واردسازی وجود نداشت. {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>امکان به خاطر سپردن پوشه مقصد وجود نداشت. {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>امکان ذخیره گزینه‌های واردسازی وجود نداشت. {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>در حال اسکن پوشه: {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>در حال اسکن ریشه دستگاه...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>یک پوشه مقصد موجود را انتخاب کنید.</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>منبع پیش از حذف تغییر کرده است: {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>منبع با فایل وارد شده متفاوت است: {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>امکان تأیید اندازه منبع برای {0} وجود ندارد.</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>شروع</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>توقف</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>در حال توقف...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>وجود محتوای غیرمنتظره پس از تاریخچه واردسازی.</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>ویندوز نتوانست درایو مقصد را شناسایی کند.</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>ورودی ناشناخته در تاریخچه واردسازی: {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>فرمت ناشناخته تاریخچه واردسازی در {0}</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>ارجاع ناشناخته در تاریخچه واردسازی.</value>
+  </data>
+</root>

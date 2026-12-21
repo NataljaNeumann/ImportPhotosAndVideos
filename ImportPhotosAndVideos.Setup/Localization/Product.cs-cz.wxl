@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="cs-CZ">
+  <String Id="ProductLanguage" Value="1029" />
+  <String Id="ProductCodepage" Value="1250" />
+  <String Id="DowngradeError" Value="Novější verze produktu [ProductName] je již nainstalována." />
+  <String Id="ShortcutName" Value="Import fotografií a videí" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

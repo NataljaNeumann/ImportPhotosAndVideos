@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>অস্থায়ী ফাইলসমূহ পৰিষ্কাৰ কৰা</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>ডিভাইচে {0} ৰ মচি পেলোৱা নিশ্চিত কৰা নাছিল।</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>ডিভাইচটোৱে সঁহাৰি দিয়া বন্ধ কৰি দিলে বা সংযোগ বিচ্ছিন্ন হৈ গ’ল। অনুগ্ৰহ কৰি ডিভাইচটো পুনৰ সংযোগ কৰক, ইয়াক আনলক কৰক আৰু আমদানি পুনৰ আৰম্ভ কৰক। এই অধিবেশনত আমদানি কৰা নথিপত্ৰসমূহৰ সংখ্যা আছিল: {0} ।</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>ডিভাইচ স্কেন ব্যৰ্থ - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{০} {১}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>ফোল্ডাৰ: {0}% {1} |   আমদানি কৰা ফাইলসমূহ: {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>আমদানিৰ ইতিহাস আন এটা প্ৰক্ৰিয়াৰ দ্বাৰা সলনি কৰা হৈছিল। অনুগ্ৰহ কৰি ফোল্ডাৰটো পুনৰ খোলক।</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>আমদানি কৰা ফাইলসমূহ: {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>আমদানি বন্ধ হৈ গ’ল।</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>ব্লক বিশ্লেষণে সমগ্ৰ ফাইলটো সামৰি লোৱা নাছিল।</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>{0} ৰ অসম্পূৰ্ণ স্থানান্তৰ</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>মচি পেলোৱাৰ বাবে অবৈধ WPD উৎস।</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>{0} ত অবৈধ উপফোল্ডাৰ বিতৰণ</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>অবৈধ উৎস ফোল্ডাৰ: {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>অনুপস্থিত ইতিহাস ক্ষেত্ৰ {0}</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>আমদানি ইতিহাসত নথিপত্ৰৰ নাম অনুপস্থিত।</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>অপ্ৰত্যাশিত নেষ্টেড ইতিহাস প্ৰৱেশ।</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>ডিভাইচত কোনো ফাইল বা ফোল্ডাৰ পোৱা নগ'ল। ডিভাইচ আনলক কৰক আৰু ফাইলসমূহলে অভিগমৰ অনুমতি দিয়ক। আপুনি USB নথিপত্ৰ স্থানান্তৰ নিৰ্ব্বাচন কৰিব লাগিব ।</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>ডিভাইচটো খোলিব নোৱাৰি। সংযোগ পৰীক্ষা কৰক আৰু ডিভাইচ আনলক কৰক।</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>আমদানি প্রস্তুত...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>বিন্যাস আইডি: {0}, বৈশিষ্ট্য আইডি: {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>ফোল্ডাৰৰ ছেটিংছ পঢ়িব পৰা নগ'ল। গ্লোবেল ছেটিংছ ব্যৱহাৰ কৰা। {০}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>আমদানিৰ ইতিহাস পঢ়িব পৰা নগ'ল। {০}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>গন্তব্য ফোল্ডাৰ মনত ৰাখিব পৰা নগ'ল। {০}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>আমদানি বিকল্পসমূহ সংৰক্ষণ কৰিব পৰা নগ'ল। {০}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>স্কেনিং ফোল্ডাৰ: {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>ডিভাইচ ৰুট স্কেনিং...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>এটা বৰ্ত্তমানৰ গন্তব্য ফোল্ডাৰ নিৰ্ব্বাচন কৰক।</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>মচি পেলোৱাৰ আগতে উৎস সলনি কৰা হৈছে: {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>উৎস আমদানি কৰা ফাইলৰ পৰা পৃথক: {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>{0} ৰ বাবে উৎসৰ আকাৰ পৰীক্ষা কৰিব নোৱাৰি</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>আৰম্ভ কৰক</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>ৰ’ব</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>বন্ধ...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>আমদানি ইতিহাসৰ পিছত অপ্ৰত্যাশিত বিষয়বস্তু।</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>উইণ্ড'জে গন্তব্য আয়তন চিনাক্ত কৰিব পৰা নাছিল।</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>অজ্ঞাত আমদানি ইতিহাস প্ৰৱেশ: {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>{0} ত অজ্ঞাত আমদানি ইতিহাস বিন্যাস</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>আমদানি ইতিহাসত অজ্ঞাত উল্লেখ।</value>
+  </data>
+</root>

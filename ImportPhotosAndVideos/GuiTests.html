@@ -1,0 +1,105 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Import Photos And Videos – User Interface Tests</title>
+</head>
+<body>
+    <h1>Import progress</h1>
+    <p>
+        Select a test device that contains empty folders, small images, and a video that takes at least 15 seconds to transfer.
+        Leave the option to delete the original files turned off.
+    </p>
+    <ol>
+        <li>
+            Start the import.
+            The progress bar shows a scrolling animation (marquee) while the application prepares the import and scans folders.
+        </li>
+        <li>
+            Import several small files from the same folder.
+            For example, if the transfers take 0.5, 3, 0.8, and 6 seconds, the progress bar switches to percentage mode during the fourth transfer.
+            It stays in percentage mode between subsequent transfers from that folder.
+            Pauses do not count toward the transfer time.
+        </li>
+        <li>When the application starts transferring small files from the next folder, the timer resets to zero.</li>
+        <li>
+            Time a long download from the moment the transfer starts.
+            The progress bar stays in marquee mode for the first ten seconds.
+            On the next refresh after that, it shows the percentage of the folder imported.
+            The title bar may show a percentage sooner.
+        </li>
+        <li>
+            While files from a drive are being copied in parallel, watch what happens when the application scans another folder.
+            The progress bar returns to marquee mode during the scan.
+            If files from a folder are still being copied, the timer for that folder retains the transfer time already recorded.
+            When transfers from the same folder overlap, the timer counts the overlapping time only once.
+        </li>
+        <li>
+            Restart the import with the option to skip previously imported files that are still present.
+            The progress bar should never switch briefly to percentage mode for empty folders or folders where all files are skipped.
+        </li>
+        <li>
+            Stop the import during a long download and start it again.
+            The progress bar shows the marquee animation during cleanup.
+            Once cleanup finishes, the interface returns to its initial state.
+            The ten-second wait starts over when the import restarts.
+        </li>
+    </ol>
+    <h1>Smartphone file access and lost connections</h1>
+    <ol>
+        <li>
+            Select a smartphone that has not granted file access and start the import.
+            If the device reports only storage objects or no content at all, a message prompts you to unlock the phone and allow file access.
+            If the application cannot open the device, it displays a connection error.
+        </li>
+        <li>
+            Allow file access.
+            If the application can see the files but skips them all because they were previously imported, the standard completion message reports zero files imported.
+        </li>
+        <li>
+            Run a test import with the option to delete the original files turned off.
+            Disconnect the smartphone while a large file is being transferred.
+            The message reports the lost connection and the number of files successfully imported.
+            The interrupted transfer leaves no incomplete file in the destination folder.
+        </li>
+        <li>
+            Reconnect the device and allow file access again.
+            Repeat the import with the option to skip previously imported files that are still present.
+            The file whose transfer was interrupted is now imported in full.
+        </li>
+    </ol>
+    <h1>Windows icons in the device selector</h1>
+    <ol>
+        <li>
+            Connect an external drive and a smartphone.
+            Check that the Windows icons for a removable drive and a mobile phone appear both in the expanded list and when each device is selected.
+        </li>
+        <li>
+            Open the list several times and switch between devices.
+            The icons and text should never overlap.
+            If the interface language reads from right to left, the icons appear on the right.
+        </li>
+        <li>
+            If the connection drops during a transfer, the message reports the lost connection and the number of files successfully imported.
+            This also applies to error 0x8007001F.
+        </li>
+    </ol>
+    <h1>Side image in left-to-right and right-to-left layouts</h1>
+    <ol>
+        <li>
+            Start the application with a left-to-right UI culture such as English.
+            The image appears on the left and matches the orientation of <code>Images/ImportPhotosAndVideosSideImage.jpg</code>.
+        </li>
+        <li>
+            Restart with a right-to-left UI culture such as Arabic or Hebrew.
+            The image appears on the right, with its left and right edges reversed and its top edge still at the top.
+            The device selector and the other controls remain accessible beside the image.
+        </li>
+        <li>
+            Minimize and restore the dialog several times in each layout.
+            If the dialog is resizable, change its height as well.
+            The image retains its orientation and aspect ratio and fits the client height.
+        </li>
+    </ol>
+</body>
+</html>

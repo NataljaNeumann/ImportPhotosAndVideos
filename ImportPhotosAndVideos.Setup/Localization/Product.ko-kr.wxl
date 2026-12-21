@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ko-KR">
+  <String Id="ProductLanguage" Value="1042" />
+  <String Id="ProductCodepage" Value="949" />
+  <String Id="DowngradeError" Value="[ProductName]의 최신 버전이 이미 설치되어 있습니다." />
+  <String Id="ShortcutName" Value="사진 및 동영상 가져오기" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

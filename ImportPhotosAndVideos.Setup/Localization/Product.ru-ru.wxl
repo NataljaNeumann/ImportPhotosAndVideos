@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ru-RU">
+  <String Id="ProductLanguage" Value="1049" />
+  <String Id="ProductCodepage" Value="1251" />
+  <String Id="DowngradeError" Value="Более новая версия [ProductName] уже установлена." />
+  <String Id="ShortcutName" Value="Импорт фотографий и видео" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

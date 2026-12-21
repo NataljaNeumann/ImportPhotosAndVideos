@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>தற்காலிக கோப்புகளை சுத்தம் செய்தல்</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>சாதனம் {0} நீக்கத்தை உறுதிப்படுத்தவில்லை</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>சாதனம் பதிலளிப்பதை நிறுத்திவிட்டது அல்லது துண்டிக்கப்பட்டது. தயவுசெய்து சாதனத்தை மீண்டும் இணைத்து, அதைத் திறந்து, இறக்குமதியை மீண்டும் தொடங்கவும். இந்த அமர்வில் இறக்குமதி செய்யப்பட்ட கோப்புகளின் எண்ணிக்கை: {0}.</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>சாதன ஸ்கேன் தோல்வியடைந்தது - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>கோப்புறை: {0}% {1} | இறக்குமதி செய்யப்பட்ட கோப்புகள்: {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>இறக்குமதி வரலாறு மற்றொரு செயல்முறையால் மாற்றப்பட்டது. தயவுசெய்து கோப்புறையை மீண்டும் திறக்கவும்.</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>இறக்குமதி செய்யப்பட்ட கோப்புகள்: {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>இறக்குமதி நிறுத்தப்பட்டது.</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>தொகுதி பகுப்பாய்வு முழு கோப்பையும் உள்ளடக்கவில்லை.</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>{0} இன் முழுமையற்ற பரிமாற்றம்</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>நீக்குவதற்கு செல்லாத WPD மூலம்.</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>{0} இல் தவறான துணை கோப்புறை விநியோகம்</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>தவறான மூல கோப்புறை: {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>விடுபட்ட வரலாற்றுப் புலம் {0}</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>இறக்குமதி வரலாற்றில் கோப்பு பெயர் இல்லை.</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>எதிர்பாராத உள்ளமைக்கப்பட்ட வரலாற்றுப் பதிவு.</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>சாதனத்தில் கோப்புகள் அல்லது கோப்புறைகள் எதுவும் காணப்படவில்லை. சாதனத்தைத் திறந்து, கோப்புகளுக்கான அணுகலை அனுமதிக்கவும். நீங்கள் USB கோப்பு பரிமாற்றத்தைத் தேர்ந்தெடுக்க வேண்டியிருக்கலாம்.</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>சாதனத்தைத் திறக்க முடியவில்லை. இணைப்பைச் சரிபார்த்து சாதனத்தைத் திறக்கவும்.</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>இறக்குமதிக்கு தயாராகிறது...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>வடிவமைப்பு ஐடி: {0}, பண்பு ஐடி: {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>கோப்புறை அமைப்புகளை படிக்க முடியவில்லை. உலகளாவிய அமைப்புகளைப் பயன்படுத்துகிறது. {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>இறக்குமதி வரலாற்றை படிக்க முடியவில்லை. {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>சேருமிட கோப்புறையை நினைவில் கொள்ள முடியவில்லை. {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>இறக்குமதி விருப்பங்களை சேமிக்க முடியவில்லை. {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>கோப்புறையை ஸ்கேன் செய்கிறது: {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>சாதனத்தின் மூலத்தை ஸ்கேன் செய்கிறது...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>ஏற்கனவே உள்ள சேருமிட கோப்புறையைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>நீக்குவதற்கு முன் மூலம் மாற்றப்பட்டது: {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>மூலம் இறக்குமதி செய்யப்பட்ட கோப்பிலிருந்து வேறுபடுகிறது: {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>{0} க்கான மூல அளவைச் சரிபார்க்க முடியவில்லை</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>தொடங்கு</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>நிறுத்து</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>நிறுத்துகிறது...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>இறக்குமதி வரலாற்றிற்குப் பிறகு எதிர்பாராத உள்ளடக்கம்.</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>விண்டோஸால் சேருமிட தொகுதியை அடையாளம் காண முடியவில்லை.</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>அறியப்படாத இறக்குமதி வரலாற்றுப் பதிவு: {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>{0} இல் அறியப்படாத இறக்குமதி வரலாற்று வடிவம்</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>இறக்குமதி வரலாற்றில் அறியப்படாத குறிப்பு.</value>
+  </data>
+</root>

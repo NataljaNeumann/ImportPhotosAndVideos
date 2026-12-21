@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>Comhaid shealadacha á nglanadh</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>Níor dheimhnigh an gléas gur scriosadh {0}</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>Stop an gléas ag freagairt nó dícheanglaíodh é. Athcheangail an gléas, le do thoil, díghlasáil é agus tosaigh an t-allmhairiú arís. Ba é {0} líon na gcomhad a allmhairíodh sa seisiún seo.</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>Theip ar scanadh an ghléis - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>Fillteán: {0}%  {1}   |   Comhaid allmhairithe: {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>Athraíodh stair an allmhairithe ag próiseas eile. Oscail an fillteán arís, le do thoil.</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>Comhaid allmhairithe: {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>Allmhairiú stoptha.</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>Níor chlúdaigh an anailís bhlocanna an comhad ar fad.</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>Aistriú neamhiomlán ar {0}</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>Foinse WPD neamhbhailí le haghaidh scriosta.</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>Dáileadh neamhbhailí ar fho-fhillteáin in {0}</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>Fillteán foinse neamhbhailí: {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>Réimse staire {0} ar iarraidh</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>Ainm comhaid ar iarraidh i stair an allmhairithe.</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>Iontráil neamhionchais neadaithe sa stair.</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>Níor aimsíodh aon chomhaid ná fillteáin ar an ngléas. Díghlasáil an gléas agus ceadaigh rochtain ar na comhaid. B'fhéidir go mbeidh ort aistriú comhad USB a roghnú.</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>Ní féidir an gléas a oscailt. Seiceáil an nasc agus díghlasáil an gléas.</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>Allmhairiú á ullmhú...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>Aitheantas Formáide: {0}, Aitheantas Airíonna: {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>Níorbh fhéidir socruithe an fhillteáin a léamh. Socruithe domhanda á n-úsáid. {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>Níorbh fhéidir stair an allmhairithe a léamh. {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>Níorbh fhéidir an fillteán ceann scríbe a choinneáil i gcuimhne. {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>Níorbh fhéidir na roghanna allmhairithe a shábháil. {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>Fillteán á scanadh: {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>Fréamh an ghléis á scanadh...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>Roghnaigh fillteán ceann scríbe atá ann cheana.</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>Athraíodh an fhoinse roimh an scriosadh: {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>Tá an foinse difriúil ón gcomhad allmhairithe: {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>Ní féidir méid na foinse do {0} a fhíorú.</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>Tosaigh</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>Stad</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>Á stopadh...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>Ábhar gan choinne tar éis stair an allmhairithe.</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>Níorbh fhéidir le Windows an t-imleabhar ceann scríbe a aithint.</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>Iontráil anaithnid i stair an allmhairithe: {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>Formáid anaithnid ar stair an allmhairithe in {0}</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>Tagairt anaithnid i stair an allmhairithe.</value>
+  </data>
+</root>

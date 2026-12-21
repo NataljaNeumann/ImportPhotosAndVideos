@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="nl-NL">
+  <String Id="ProductLanguage" Value="1043" />
+  <String Id="ProductCodepage" Value="1252" />
+  <String Id="DowngradeError" Value="Er is al een nieuwere versie van [ProductName] geïnstalleerd." />
+  <String Id="ShortcutName" Value="Foto's en video's importeren" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -114,4 +114,121 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>Cleaning up temporary files</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>Device did not confirm deletion of {0}</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>The device stopped responding or was disconnected. Please reconnect the device, unlock it and start the import again. Count of imported files in this session was: {0}.</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>Device scan failed - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>Folder: {0}%  {1}   |   Files imported: {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>Import history was changed by another process. Please reopen the folder.</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>Files imported: {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>Import stopped.</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>Block analysis did not cover the entire file.</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>Incomplete transfer of {0}</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>Invalid WPD source for deletion.</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>Invalid subfolder distribution in {0}</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>Invalid source folder: {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>Missing history field {0}</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>Missing file name in import history.</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>Unexpected nested history entry.</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>No files or folders were found on the device. Unlock the device and allow access to files. You may need to select USB file transfer.</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>Cannot open the device. Check the connection and unlock the device.</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>Preparing import...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>Format ID: {0}, Property ID: {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>Could not read the folder settings. Using global settings. {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>Could not read the import history. {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>Could not remember the destination folder. {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>Could not save the import options. {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>Scanning folder: {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>Scanning device root...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>Select an existing destination folder.</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>Source changed before deletion: {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>Source differs from imported file: {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>Cannot verify source size for {0}</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>Stopping...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>Unexpected content after import history.</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>Windows could not identify the destination volume.</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>Unknown import history entry: {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>Unknown import history format in {0}</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>Unknown reference in import history.</value>
+  </data>
 </root>

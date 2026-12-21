@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>Чистење на привремени датотеки</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>Уредот не го потврди бришењето на {0}</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>Уредот престана да одговара или е исклучен. Ве молиме, повторно поврзете го уредот, отклучете го и започнете го увозот одново. Бројот на увезени датотеки во оваа сесија изнесуваше: {0}.</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>Скенирањето на уредот не успеа - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>Папка: {0}%  {1}   |   Увезени датотеки: {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>Историјата на увоз е променета од друг процес. Ве молиме, повторно отворете ја папката.</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>Увезени датотеки: {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>Увозот е запрен.</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>Анализата на блокови не ја опфати целата датотека.</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>Нецелосен пренос на {0}</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>Невалиден WPD извор за бришење.</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>Невалидна распределба на потпапки во {0}</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>Невалидна изворна папка: {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>Недостасува поле во историјата: {0}</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>Недостасува име на датотека во историјата на увоз.</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>Неочекуван вгнезден запис во историјата.</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>На уредот не се пронајдени датотеки или папки. Отклучете го уредот и овозможете пристап до датотеките. Можеби ќе треба да изберете опција за пренос на датотеки преку USB.</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>Уредот не може да се отвори. Проверете ја врската и отклучете го уредот.</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>Подготовка за увоз...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>ID на формат: {0}, ID на својство: {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>Не можеа да се прочитаат поставките за папката. Се користат глобалните поставки. {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>Не можеше да се прочита историјата на увоз. {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>Не можеше да се запамети целната папка. {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>Не можеа да се зачуваат опциите за увоз. {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>Скенирање на папка: {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>Скенирање на коренот на уредот...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>Изберете постоечка целна папка.</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>Изворот е променет пред бришењето: {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>Изворот се разликува од увезената датотека: {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>Не може да се потврди големината на изворот за {0}</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>Започни</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>Стоп</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>Се запира...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>Неочекувана содржина по историјата на увоз.</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>Windows не можеше да го идентификува целниот волумен.</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>Непознат запис во историјата на увоз: {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>Непознат формат на историјата на увоз во {0}</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>Непозната референца во историјата на увоз.</value>
+  </data>
+</root>

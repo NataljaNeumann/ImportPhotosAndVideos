@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="nb-NO">
+  <String Id="ProductLanguage" Value="1044" />
+  <String Id="ProductCodepage" Value="1252" />
+  <String Id="DowngradeError" Value="En nyere versjon av [ProductName] er allerede installert." />
+  <String Id="ShortcutName" Value="Importer bilder og videoer" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

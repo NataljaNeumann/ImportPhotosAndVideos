@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="hu-HU">
+  <String Id="ProductLanguage" Value="1038" />
+  <String Id="ProductCodepage" Value="1250" />
+  <String Id="DowngradeError" Value="A(z) [ProductName] újabb verziója már telepítve van." />
+  <String Id="ShortcutName" Value="Fényképek és videók importálása" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

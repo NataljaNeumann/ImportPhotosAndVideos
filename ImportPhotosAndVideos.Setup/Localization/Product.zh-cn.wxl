@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="zh-CN">
+  <String Id="ProductLanguage" Value="2052" />
+  <String Id="ProductCodepage" Value="936" />
+  <String Id="DowngradeError" Value="已安装较新版本的 [ProductName]。" />
+  <String Id="ShortcutName" Value="导入照片和视频" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

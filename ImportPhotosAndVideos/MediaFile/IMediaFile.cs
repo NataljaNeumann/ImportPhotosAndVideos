@@ -21,6 +21,7 @@ namespace ImportPhotosAndVideos
         //===================================================================================================
         /// <summary>
         /// Gets the size of the media file in bytes
+        /// A negative size indicates that the device did not supply a length.
         /// </summary>
         long Size { get; }
 
@@ -38,7 +39,14 @@ namespace ImportPhotosAndVideos
 
         //===================================================================================================
         /// <summary>
+        /// Device-relative folder, empty for the root.
+        /// </summary>
+        string SourceDirectory { get; }
+
+        //===================================================================================================
+        /// <summary>
         /// The location of the file
+        /// A live source uses a file path or a WPD object ID. History records omit this transient value.
         /// </summary>
         string Location { get;  }
     }

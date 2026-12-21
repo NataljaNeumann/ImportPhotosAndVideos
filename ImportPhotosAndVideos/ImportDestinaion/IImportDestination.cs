@@ -1,7 +1,5 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
+using System.IO;
 
 namespace ImportPhotosAndVideos
 {
@@ -12,84 +10,36 @@ namespace ImportPhotosAndVideos
     //*******************************************************************************************************
     public interface IImportDestination
     {
+        //===================================================================================================
+        /// <summary>
+        /// Provides indication, if cancellation is pending
+        /// </summary>
+        bool CancellationPending 
+        { 
+            get; 
+        }
+        //===================================================================================================
+        /// <summary>
+        /// The folder path of destination
+        /// </summary>
+        string FolderPath
+        {
+            get;
+        }
 
         //===================================================================================================
         /// <summary>
-        /// Provides information about all files that are present in the source device for later analysis,
-        /// which of them may be interesting
+        /// The destination chooses which members to copy and owns each output stream.
+        /// Drive workers may call this concurrently. Open the source only if accepted.
         /// </summary>
-        /// <param name="strFileName">The name of the file</param>
-        /// <param name="dtmLastWriteTime">Last write time</param>
-        /// <param name="lLength">Length of the file</param>
-        /// <param name="strDeviceId">Device, from which the import has been done</param>
-        /// <returns>true iff the destination would like to import the file</returns>
+        /// <param name="oGroup">The group to import</param>
+        /// <param name="dCopy">The copy function</param>
+        /// <remarks>A group can be skipped entirely. The source stream is opened inside the copy callback.
+        /// </remarks>
         //===================================================================================================
-        void DeviceFilePresent(
-            string strFileName,
-            DateTime dtmLastWriteTime,
-            long lLength,
-            string strDeviceId
-            );
-
-
-        //===================================================================================================
-        /// <summary>
-        /// Provides indication, if destination folder finds it interesting, to import a particular file
-        /// </summary>
-        /// <param name="strFileName">The name of the file</param>
-        /// <param name="dtmLastWriteTime">Last write time</param>
-        /// <param name="lLength">Length of the file</param>
-        /// <param name="strDeviceId">Device, from which the import has been done</param>
-        /// <returns>true iff the destination would like to import the file</returns>
-        //===================================================================================================
-        bool IsFileInteresting(
-            string strFileName, 
-            DateTime dtmLastWriteTime, 
-            long lLength, 
-            string strDeviceId
-            );
-
-
-        //===================================================================================================
-        /// <summary>
-        /// Starts import of a file
-        /// </summary>
-        /// <param name="strFileName">The name of the file</param>
-        /// <param name="dtmLastWriteTime">Last write time</param>
-        /// <param name="lLength">Length of the file</param>
-        /// <param name="strDeviceId">Device, from which the import has been done</param>
-        /// <returns>true iff the import shall continue. false iff the import shall be aborted</returns>
-        //===================================================================================================
-        bool StartImport(
-            string strFileName, 
-            DateTime dtmLastWriteTime, 
-            long lLength, 
-            string strDeviceId);
-
-
-        //===================================================================================================
-        /// <summary>
-        /// Write bytes that were read from source
-        /// </summary>
-        /// <param name="aBuffer">Buffer with data from sourc</param>
-        /// <param name="nPosInBuffer">From which postition in the buffer to write</param>
-        /// <param name="nBytesToWrite">Number of bytes to write</param>
-        //===================================================================================================
-        void Write(
-            byte[] aBuffer, 
-            int nPosInBuffer, 
-            int nBytesToWrite
-            );
-
-        //===================================================================================================
-        /// <summary>
-        /// The import ended
-        /// </summary>
-        /// <param name="bSuccess">Indicates if the souce has been read to end, 
-        /// or if there was an error</param>
-        //===================================================================================================
-        void EndImport(
-            bool bSuccess
+        void ImportGroup(
+            MediaGroup oGroup,
+            Action<MediaFile, Stream> dCopy
             );
     }
 }

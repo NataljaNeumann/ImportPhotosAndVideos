@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="th-TH">
+  <String Id="ProductLanguage" Value="1054" />
+  <String Id="ProductCodepage" Value="874" />
+  <String Id="DowngradeError" Value="มีการติดตั้ง [ProductName] เวอร์ชันใหม่กว่าไว้แล้ว" />
+  <String Id="ShortcutName" Value="นำเข้ารูปภาพและวิดีโอ" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

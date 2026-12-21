@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>Nettoyage des fichiers temporaires</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>L'appareil n'a pas confirmé la suppression de {0}</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>L'appareil a cessé de répondre ou a été déconnecté. Veuillez reconnecter l'appareil, le déverrouiller et relancer l'importation. Nombre de fichiers importés lors de cette session : {0}.</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>Échec de l'analyse de l'appareil - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>Dossier : {0}%  {1}   |   Fichiers importés : {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>L'historique d'importation a été modifié par un autre processus. Veuillez rouvrir le dossier.</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>Fichiers importés : {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>Importation arrêtée.</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>L'analyse par blocs n'a pas couvert l'intégralité du fichier.</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>Transfert incomplet de {0}</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>Source WPD non valide pour la suppression.</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>Répartition des sous-dossiers non valide dans {0}</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>Dossier source non valide : {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>Champ d'historique manquant : {0}</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>Nom de fichier manquant dans l'historique d'importation.</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>Entrée d'historique imbriquée inattendue.</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>Aucun fichier ou dossier n'a été trouvé sur l'appareil. Déverrouillez l'appareil et autorisez l'accès aux fichiers. Il peut être nécessaire de sélectionner le mode de transfert de fichiers USB.</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>Impossible d'ouvrir l'appareil. Vérifiez la connexion et déverrouillez l'appareil.</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>Préparation de l'importation...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>ID de format : {0}, ID de propriété : {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>Impossible de lire les paramètres du dossier. Utilisation des paramètres globaux. {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>Impossible de lire l'historique d'importation. {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>Impossible de mémoriser le dossier de destination. {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>Impossible d'enregistrer les options d'importation. {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>Analyse du dossier : {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>Analyse de la racine de l'appareil...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>Sélectionnez un dossier de destination existant.</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>La source a été modifiée avant la suppression : {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>La source diffère du fichier importé : {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>Impossible de vérifier la taille de la source pour {0}</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>Démarrer</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>Arrêter</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>Arrêt en cours...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>Contenu inattendu après l'historique d'importation.</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>Windows n'a pas pu identifier le volume de destination.</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>Entrée d'historique d'importation inconnue : {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>Format d'historique d'importation inconnu dans {0}</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>Référence inconnue dans l'historique d'importation.</value>
+  </data>
+</root>

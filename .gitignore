@@ -1,10 +1,13 @@
-ImportPhotosAndVideos/obj/**
-ImportPhotosAndVideos/bin/Release/**
-ImportPhotosAndVideos/bin/Debug/**
-ImportPhotosAndVideos/bin/*.zip
+**/obj/**
+**/Release/**
+**/Debug/**
+**/bin/*.zip
+**/*.msi
+**/*.wixpdb
 **/.vs/**
 Backup/**
 *.csv
 *.exe
 *.user
 *.suo
+*.aps

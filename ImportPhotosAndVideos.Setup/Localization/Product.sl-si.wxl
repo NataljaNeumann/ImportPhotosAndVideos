@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="sl-SI">
+  <String Id="ProductLanguage" Value="1060" />
+  <String Id="ProductCodepage" Value="1250" />
+  <String Id="DowngradeError" Value="Novejša različica programa [ProductName] je že nameščena." />
+  <String Id="ShortcutName" Value="Uvozi fotografije in videoposnetke" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

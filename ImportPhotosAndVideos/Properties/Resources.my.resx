@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>ယာယီဖိုင်များကို ရှင်းလင်းနေသည်</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>{0} ကို ဖျက်ပစ်ကြောင်း စက်ပစ္စည်းမှ အတည်ပြုချက် မပေးပါ။</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>စက်ပစ္စည်းသည် တုံ့ပြန်မှု ရပ်တန့်သွားခြင်း သို့မဟုတ် ချိတ်ဆက်မှု ပြတ်တောက်သွားခြင်း ဖြစ်နိုင်သည်။ စက်ပစ္စည်းကို ပြန်လည်ချိတ်ဆက်ပြီး လော့ခ်ဖွင့်ကာ တင်သွင်းခြင်းကို ထပ်မံစတင်ပါ။ ဤအကြိမ်တွင် တင်သွင်းပြီးသော ဖိုင်အရေအတွက်မှာ - {0} ဖြစ်သည်။</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>စက်ပစ္စည်းကို စကင်ဖတ်ခြင်း မအောင်မြင်ပါ - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>ဖိုဒါ - {0}%  {1}   |   တင်သွင်းပြီးသော ဖိုင်များ - {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>တင်သွင်းမှု မှတ်တမ်းကို အခြားလုပ်ငန်းစဉ်တစ်ခုက ပြောင်းလဲလိုက်ပါသည်။ ဖိုဒါကို ပြန်လည်ဖွင့်ပေးပါ။</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>တင်သွင်းပြီးသော ဖိုင်များ - {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>တင်သွင်းခြင်းကို ရပ်တန့်လိုက်ပါပြီ။</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>Block ခွဲခြမ်းစိတ်ဖြာမှု (Block analysis) သည် ဖိုင်တစ်ခုလုံးကို မလွှမ်းခြုံနိုင်ခဲ့ပါ။</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>{0} ကို လွှဲပြောင်းမှု မပြီးပြည့်စုံပါ။</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>ဖျက်ပစ်ရန်အတွက် မမှန်ကန်သော WPD မူရင်းဖိုင် (Source) ဖြစ်နေသည်။</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>{0} အတွင်းရှိ အောက်ဖိုဒါ (Subfolder) ဖွဲ့စည်းပုံ မမှန်ကန်ပါ။</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>မမှန်ကန်သော မူရင်းဖိုဒါ - {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>မှတ်တမ်း အကွက် (Field) {0} ပျောက်ဆုံးနေသည်။</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>တင်သွင်းမှု မှတ်တမ်းတွင် ဖိုင်အမည် ပျောက်ဆုံးနေသည်။</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>မျှော်လင့်မထားသော အဆင့်ဆင့်ထည့်သွင်းထားသည့် (Nested) မှတ်တမ်း အချက်အလက်တစ်ခု တွေ့ရှိရသည်။</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>စက်ပစ္စည်းပေါ်တွင် ဖိုင်များ သို့မဟုတ် ဖိုဒါများ မတွေ့ရှိရပါ။ စက်ပစ္စည်းကို လော့ခ်ဖွင့်ပြီး ဖိုင်များကို ဝင်ရောက်ကြည့်ရှုခွင့် ပေးပါ။ USB ဖိုင်လွှဲပြောင်းမှု (USB file transfer) မုဒ်ကို ရွေးချယ်ပေးရန် လိုအပ်နိုင်ပါသည်။</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>စက်ပစ္စည်းကို ဖွင့်၍မရပါ။ ချိတ်ဆက်မှုကို စစ်ဆေးပြီး စက်ပစ္စည်းကို လော့ခ်ဖွင့်ပေးပါ။</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>တင်သွင်းရန် ပြင်ဆင်နေသည်...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>Format ID - {0}, Property ID - {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>ဖိုဒါ ဆက်တင်များကို ဖတ်ရှု၍မရပါ။ ယေဘုယျ ဆက်တင်များ (Global settings) ကို အသုံးပြုနေပါသည်။ {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>တင်သွင်းမှု မှတ်တမ်းကို ဖတ်ရှု၍မရပါ။ {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>ဖိုင်များ ထည့်သွင်းမည့် ဖိုဒါ ကို မှတ်သားထား၍မရပါ။ {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>တင်သွင်းမှု ရွေးချယ်စရာများ (Import options) ကို သိမ်းဆည်း၍မရပါ။ {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>ဖိုဒါကို စကင်ဖတ်နေသည် - {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>စက်ပစ္စည်း၏ အဓိကလမ်းကြောင်း (Root) ကို စကင်ဖတ်နေသည်...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>လက်ရှိရှိပြီးသား ဖိုဒါတစ်ခုကို ရွေးချယ်ပါ။</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>ဖျက်ပစ်ရန် ပြင်ဆင်နေစဉ်အတွင်း မူရင်းဖိုင် (Source) ပြောင်းလဲသွားပါသည် - {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>မူရင်းဖိုင်နှင့် တင်သွင်းပြီးသော ဖိုင် ကွဲပြားနေသည် - {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>{0} အတွက် မူရင်းဖိုင်၏ အရွယ်အစားကို အတည်ပြု၍မရပါ။</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>စတင်ရန်</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>ရပ်တန့်ရန်</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>ရပ်တန့်နေသည်...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>တင်သွင်းမှု မှတ်တမ်းပြီးနောက် မျှော်လင့်မထားသော အကြောင်းအရာများ ပါဝင်နေသည်။</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>ဖိုင်များ ထည့်သွင်းမည့် နေရာ ကို Windows မှ ခွဲခြားသတ်မှတ်၍ မရပါ။</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>မသိရှိရသော တင်သွင်းမှု မှတ်တမ်း အချက်အလက် - {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>{0} အတွင်းရှိ တင်သွင်းမှု မှတ်တမ်း ပုံစံ ကို မသိရှိပါ။</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>တင်သွင်းမှု မှတ်တမ်းတွင် မသိရှိရသော ရည်ညွှန်းချက် (Reference) တစ်ခု ပါဝင်နေသည်။</value>
+  </data>
+</root>

@@ -1,16 +1,14 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Text;
+using System.Threading;
 using System.IO;
-using System.Drawing;
 
 namespace ImportPhotosAndVideos
 {
 
     //*******************************************************************************************************
     /// <summary>
-    /// Type of distribution of imported files
+    /// Determines how imported media are placed in destination subfolders.
     /// </summary>
     //*******************************************************************************************************
     enum SubfolderDistributionType
@@ -31,670 +29,542 @@ namespace ImportPhotosAndVideos
         /// <summary>
         /// Subfolder, based on date of the files
         /// </summary>
-        FileDateFolder
+        FileDateFolder,
+        //===================================================================================================
+        /// <summary>
+        /// Subfolder, based on year an month only
+        /// </summary>
+        FileYearMonthFolder,
+        //===================================================================================================
+        /// <summary>
+        /// Subfolder, based on the year only
+        /// </summary>
+        FileYearFolder,
+        //===================================================================================================
+        /// <summary>
+        /// Subfolder, like the original
+        /// </summary>
+        OriginalSubfolder
     };
 
 
     //*******************************************************************************************************
     /// <summary>
-    /// This class provides possibility to store 
+    /// Stores completed imports and their history in the selected folder.
     /// </summary>
     //*******************************************************************************************************
-    class ImportFolderDestination : IImportDestination
+    class ImportFolderDestination : IImportDestination, IFolderScanProgress
     {
+        //===================================================================================================
+        /// <summary>
+        /// The import planner
+        /// </summary>
+        private readonly ImportPlanner m_oPlanner;
+        //===================================================================================================
+        /// <summary>
+        /// The temporary files
+        /// </summary>
+        private readonly TemporaryFilesCleanup m_oTemporaryFiles = new TemporaryFilesCleanup();
+        //===================================================================================================
+        /// <summary>
+        /// Tracks the active downloads and scans sampled by the UI timer.
+        /// </summary>
+        internal readonly DownloadPhase m_oDownloadPhase = new DownloadPhase();
 
         //===================================================================================================
         /// <summary>
-        /// File name with prefix, e.g. Screenshot20010101_124951.jpg
+        /// Reports folder enumeration independently of file selection.
         /// </summary>
-        static System.Text.RegularExpressions.Regex s_oRegex1 =
-            new System.Text.RegularExpressions.Regex(@"(.*)(20\d\d)(\d\d)(\d\d)[\s_-](.*)");
-        //===================================================================================================
-        /// <summary>
-        /// File name already in target format, e.g 2001-01-01 124951.jpg
-        /// </summary>
-        static System.Text.RegularExpressions.Regex s_oRegex2 =
-            new System.Text.RegularExpressions.Regex(@"\d\d\d\d-\d\d-\d\d\D(.*)");
+        public string ScanningFolder
+        {
+            get => m_oDownloadPhase.ScanningFolder;
+            set => m_oDownloadPhase.ScanningFolder = value;
+        }
 
         //===================================================================================================
         /// <summary>
-        /// File name with all data concatenadted, e.g. 20010101124951.jpg
+        /// Removes leftover import files from the destination folders used during this run.
         /// </summary>
-        static System.Text.RegularExpressions.Regex s_oRegex3 =
-            new System.Text.RegularExpressions.Regex(@"^(20\d\d)(\d\d)(\d\d)(\d\d\d\d\d\d)(\s?\(\d+\))?[\.](.*)");
+        //===================================================================================================
+        internal void CleanupTemporaryFiles()
+        {
+            m_oTemporaryFiles.Cleanup(dCancelled);
+        }
 
         //===================================================================================================
         /// <summary>
-        /// Regex for replacement metadata string
+        /// The history of imports
         /// </summary>
-        static System.Text.RegularExpressions.Regex s_oRegex4 = new System.Text.RegularExpressions.Regex(":");
+        private readonly ImportHistory m_oHistoryRecords;
+        //===================================================================================================
+        /// <summary>
+        /// The delegate to use for getting information, if the process was canceled
+        /// </summary>
+        private readonly Func<bool> dCancelled;
+        //===================================================================================================
+        /// <summary>
+        /// The information, if saved info needs to be created
+        /// </summary>
+        private readonly bool m_bCreateSavedInfo;
+        //===================================================================================================
+        /// <summary>
+        /// The delegate to use for creation of analyzer
+        /// </summary>
+        private readonly Func<MediaFile, IFileBlockAnalyzer> dCreateAnalyzer;
+        //===================================================================================================
+        /// <summary>
+        /// 
+        /// </summary>
+        private readonly HashSet<string> oActive = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
         //===================================================================================================
         /// <summary>
-        /// Holds thee path of the XML file, containing all the importer files
+        /// The path of the folder
         /// </summary>
-        string m_strXmlFilePath;
+        public string FolderPath { get; private set; }
 
         //===================================================================================================
         /// <summary>
-        /// The files that have been loaded in the past
+        /// Provides indication, if cancellation is pending
         /// </summary>
-        Dictionary<MediaFile, MediaFile> m_oFiles = new Dictionary<MediaFile, MediaFile>();
+        public bool CancellationPending { get { return dCancelled(); } }
+        //===================================================================================================
+        /// <summary>
+        /// Gets the count of imported files
+        /// </summary>
+        public int Imported { get; private set; }
 
         //===================================================================================================
         /// <summary>
-        /// The files from source device
+        /// Subscribers may receive results concurrently for different files.
         /// </summary>
-        Dictionary<MediaFile, MediaFile> m_oSourceFiles = new Dictionary<MediaFile, MediaFile>();
+        internal event Action<string, SyncFoldersApi.SavedInfo> FileAnalyzed;
 
         //===================================================================================================
         /// <summary>
-        /// Path of the foleder
+        /// Prepares a single import and its shared record of destination paths.
         /// </summary>
-        string m_strFolderPath;
-
-        //===================================================================================================
-        /// <summary>
-        /// Indicates if imported and still present files shall be imported
-        /// </summary>
-        bool m_bSkipImportedPresent;
-
-        //===================================================================================================
-        /// <summary>
-        /// Indicates, if imported and already deleted files shall be imported
-        /// </summary>
-        bool m_bSkipImportedDeleted;
-
-        //===================================================================================================
-        /// <summary>
-        /// Type of distribution of the files
-        /// </summary>
-        SubfolderDistributionType m_eDistributionType;
-
-        //===================================================================================================
-        /// <summary>
-        /// Indicates, if found duplicates shall be skipped during copy, even if other options
-        /// indicate that already imported files shall be skipped, or there is no information about
-        /// previous import.
-        /// </summary>
-        bool m_bSkipDuplicates;
-
-        //===================================================================================================
-        /// <summary>
-        /// Constructs a new import source destination
-        /// </summary>
-        /// <param name="strFolderPath">Path of the import folder</param>
-        /// <param name="bSkipImportedPresent">Information, if already imported and still present
-        /// files shall be ignored</param>
-        /// <param name="bSkipImportedDeleted">Information, if imported, but deleted files shall
-        /// <param name="eDistributionType">Type of distribution of imported files</param>
-        /// <param name="bSkipDuplicates">Indicates, if duplicates shall be skipped</param>
-        /// be imported</param>
+        /// <param name="strFolder">Root selected for the imported files.</param>
+        /// <param name="bPresent">Skip known files still present at the calculated destination.</param>
+        /// <param name="bDeleted">Skip known files missing from that destination.</param>
+        /// <param name="eDistribution">Rule used to choose the subfolder for each group.</param>
+        /// <param name="bDuplicates">Check for matching files even without a history entry.</param>
+        /// <param name="dCancellation">Polls the cancellation request from the import worker.</param>
+        /// <param name="oLaded">History preloaded by the form, reused only while current.</param>
+        /// <param name="bCreateSavedInfo">Enable block analysis during the copy.</param>
+        /// <param name="dAnalyzerFactory">Optional per-file analyzer supplied by the caller.</param>
+        /// <exception cref="IOException">The destination cannot be created or its history cannot be read.
+        /// </exception>
         //===================================================================================================
         public ImportFolderDestination(
-            string strFolderPath, 
-            bool bSkipImportedPresent, 
-            bool bSkipImportedDeleted,
-            SubfolderDistributionType eDistributionType,
-            bool bSkipDuplicates
-            )
+            string strFolder, 
+            bool bPresent,
+            bool bDeleted,
+            SubfolderDistributionType eDistribution, 
+            bool bDuplicates, 
+            Func<bool> dCancellation, 
+            ImportHistory oLaded = null,
+            bool bCreateSavedInfo = false, 
+            Func<MediaFile, IFileBlockAnalyzer> dAnalyzerFactory = null)
         {
-            // save given parameters
-            m_strFolderPath = strFolderPath;
-            m_bSkipImportedPresent = bSkipImportedPresent;
-            m_bSkipImportedDeleted = bSkipImportedDeleted;
-            m_eDistributionType = eDistributionType;
-            m_bSkipDuplicates = bSkipDuplicates;
+            // Resolve the root once so planning, cleanup and history all refer to the same directory.
+            FolderPath = Path.GetFullPath(strFolder);
+            Directory.CreateDirectory(FolderPath);
 
-            // decide, where the information about the imported files will be stored
-            m_strXmlFilePath = Path.Combine(strFolderPath, "ImportPhotosAndVideos.xml");
-            // if  the metadata file exists
-            if (File.Exists(m_strXmlFilePath))
+            m_oTemporaryFiles.Track(FolderPath);
+            dCancelled = dCancellation;
+
+            m_bCreateSavedInfo = bCreateSavedInfo;
+            dCreateAnalyzer = dAnalyzerFactory;
+
+            // A scan can finish before Start is pressed. Recheck the file timestamp before trusting that snapshot.
+            m_oHistoryRecords = 
+                    oLaded != null && 
+                    oLaded.IsCurrent(FolderPath) 
+                ? oLaded : ImportHistory.Load(FolderPath);
+
+            // Reconstruct the target map using the current layout even when the history was cached.
+            m_oPlanner = new ImportPlanner(
+                FolderPath, 
+                eDistribution, 
+                bPresent, 
+                bDeleted, 
+                bDuplicates, 
+                m_oHistoryRecords.Files);
+        }
+
+        /* TODO: Keep this queue separate from the history. Only completed copies from this run qualify.
+        internal bool TrackOriginals { get; set; }
+        private readonly List<KeyValuePair<MediaFile, string>> originals =
+            new List<KeyValuePair<MediaFile, string>>();
+
+        internal void DeleteVerifiedOriginals(IDeviceFileTransfer transfer)
+        {
+            if (!TrackOriginals || !transfer.AllowDeletion) return;
+            foreach (var pair in originals)
             {
-                try
+                if (CancellationPending) return;
+                MediaFile source = pair.Key;
+                using (var copy = File.OpenRead(pair.Value))
+                using (var hash = System.Security.Cryptography.SHA256.Create())
                 {
-                    // then load it
-                    System.Xml.XmlDocument oDoc = new System.Xml.XmlDocument();
-                    oDoc.Load(m_strXmlFilePath);
-
-                    // and all the metadata information about the files
-                    foreach (System.Xml.XmlNode oFileMetadata in oDoc.SelectNodes("/imported/file-info"))
+                    if (source.Size <= 0 || copy.Length != source.Size)
+                        throw new IOException(string.Format(Properties.Resources.SourceSizeUnknown, source.FileName));
+                    byte[] expected = hash.ComputeHash(copy);
+                    hash.Initialize();
+                    using (var sink = new System.Security.Cryptography.CryptoStream(
+                        Stream.Null, hash, System.Security.Cryptography.CryptoStreamMode.Write))
                     {
-                        try
-                        {
-                            MediaFile oMediaFile = new MediaFile(
-                                oFileMetadata.Attributes["strName"].Value,
-                                long.Parse(oFileMetadata.Attributes["lSize"].Value),
-                                DateTime.Parse(oFileMetadata.Attributes["dtmModified"].Value),
-                                oFileMetadata.Attributes["strDeviceId"].Value,
-                                oFileMetadata.Attributes["strRelativeLocation"].Value);
-                            m_oFiles[oMediaFile] = oMediaFile;
-                        }
-                        catch (Exception)
-                        {
-                            // ignore
-                        }
+                        transfer.ReadOriginal(source, sink, this);
+                        sink.FlushFinalBlock();
+                        if (CancellationPending) return;
+                        if (!System.Linq.Enumerable.SequenceEqual(expected, hash.Hash))
+                            throw new IOException(string.Format(Properties.Resources.SourceMismatch, source.FileName));
                     }
-                } catch (System.IO.IOException oEx)
-                {
-                    // IO exception? Think user needs to know about it!
-                    System.Windows.Forms.MessageBox.Show(oEx.Message);
-                }
-                catch 
-                {
-                    // ignore
+                    if (CancellationPending) return;
+                    transfer.DeleteOriginal(source);
                 }
             }
+        }
+        */
+
+        //===================================================================================================
+        /// <summary>
+        /// Plans and transfers a single file as a one-member media group.
+        /// </summary>
+        /// <param name="oFile">File to import</param>
+        /// <param name="dCopy">Callback that writes the source bytes into the destination stream.</param>
+        public void Import(
+            MediaFile oFile, 
+            Action<Stream> dCopy
+            )
+        {
+            foreach (var group in MediaGroup.GroupFiles(new[] { oFile }))
+                ImportGroup(group, (source, output) => dCopy(output));
         }
 
         //===================================================================================================
         /// <summary>
-        /// Provides inforamation about all files that are present in the source for analysis
+        /// Plans a shared target stem and transfers the eligible group members.
         /// </summary>
-        /// <param name="strFileName">The name of the file</param>
-        /// <param name="dtmLastWriteTime">Last write time</param>
-        /// <param name="lLength">Length of the file</param>
-        /// <param name="strDeviceId">Device, from which the import has been done</param>
-        /// <returns>true iff the destination would like to import the file</returns>
+        /// <param name="oGroup">The group to import</param>
+        /// <param name="dCopy">Callback that writes the requested group member to the supplied stream.</param>
         //===================================================================================================
-        public void DeviceFilePresent(
-            string strFileName,
-            DateTime dtmLastWriteTime,
-            long lLength,
-            string strDeviceId
+        public void ImportGroup(
+            MediaGroup oGroup, 
+            Action<MediaFile, Stream> dCopy
             )
         {
-            // if user wants to import in any case then all files are interesting
-            if (!m_bSkipImportedDeleted && !m_bSkipImportedPresent)
+            if (CancellationPending)
                 return;
 
-            // MediaFile for searching
-            MediaFile oMediaFile = new MediaFile(strFileName, lLength, dtmLastWriteTime, strDeviceId, "");
+            bool bStageMain;
+            lock (oActive)
+            {
+                bStageMain = m_oPlanner.NeedsLocalFile(oGroup);
+            }
 
-            // collect all the files for a later decision, if they can be interesting
-            if (!m_oSourceFiles.ContainsKey(oMediaFile))
-                m_oSourceFiles[oMediaFile] = oMediaFile;
+            // Inspect the main file once before choosing a common target for all group members.
+            string strStagedPath = null;
+            try
+            {
+                FileBlockAnalyzer oAnalyzer = null;
+                if (bStageMain)
+                {
+                    strStagedPath = TemporaryFilesCleanup.NewPath(FolderPath);
+
+                    oAnalyzer = WriteTemporary(
+                        oGroup.MainFile,
+                        strStagedPath,
+                        dCopy,
+                        oGroup.ProgressTracker);
+
+                    if (CancellationPending)
+                        return;
+
+                    // Read the main file's metadata before planning names for any of its companions.
+                    MediaFile oMain = oGroup.MainFile;
+                    oMain.ContentDate = MediaMetadata.Read(strStagedPath, oMain.FileName) ?? oMain.ContentDate;
+                }
+
+                ImportPlannedGroup(oGroup, dCopy, strStagedPath, oAnalyzer);
+            }
+            finally
+            {
+                // A skipped or cancelled main file never reaches the final rename.
+                if (strStagedPath != null)
+                    File.Delete(strStagedPath);
+            }
         }
 
         //===================================================================================================
         /// <summary>
-        /// Provides indication, if destination folder finds it interesting, to import a particular file
+        /// Reserves one stem for the main file and all its companions.
         /// </summary>
-        /// <param name="strFileName">The name of the file</param>
-        /// <param name="dtmLastWriteTime">Last write time</param>
-        /// <param name="lLength">Length of the file</param>
-        /// <param name="strDeviceId">Device, from which the import has been done</param>
-        /// <returns>true iff the destination would like to import the file</returns>
+        /// <param name="oGroup">Files sharing the main file's date.</param>
+        /// <param name="dCopy">Source transfer callback.</param>
+        /// <param name="strStagedPath">Optional completed download awaiting its final name.</param>
+        /// <param name="oAnalyzer">Recovery data already collected for that download.</param>
         //===================================================================================================
-        public bool IsFileInteresting(
-            string strFileName,
-            DateTime dtmLastWriteTime,
-            long lLength,
-            string strDeviceId
+        private void ImportPlannedGroup(
+            MediaGroup oGroup,
+            Action<MediaFile, Stream> dCopy,
+            string strStagedPath,
+            FileBlockAnalyzer oAnalyzer
             )
         {
-            bool bStandardMedia = false;
-            bool bRawFile = false;
-            bool bSupplemental = false;
-            string strExtension = Path.GetExtension(strFileName).ToLower();
-            switch (strExtension)
+            string strStem = m_oPlanner.TargetStem(oGroup);
+
+            // Serialize competing names, while unrelated groups can copy in parallel.
+            lock (oActive)
             {
-                case ".jpg":
-                case ".jpeg":
-                case ".heic":
-                case ".heif":
-                case ".mts":
-                case ".m2ts":
-                case ".mp4":
-                case ".mov":
-                    bStandardMedia = true;
-                    break;
-                case ".cr2":
-                case ".raf":
-                    bRawFile = true;
-                    break;
-                case ".modd":
-                    bSupplemental = true;
-                    break;
+                string strFolder = Path.GetDirectoryName(strStem);
+
+                m_oTemporaryFiles.Track(strFolder);
+
+                // Recovery files live one level below the media, and cleanup visits only explicitly tracked folders.
+                if (m_bCreateSavedInfo) 
+                    m_oTemporaryFiles.Track(Path.Combine(strFolder, "RestoreInfo"));
+
+                // A waiting group must plan again after its predecessor has claimed the available filenames.
+                while (!oActive.Add(strStem)) 
+                    Monitor.Wait(oActive);
             }
 
-            // for standard media and raw files
-            if (bStandardMedia || bRawFile)
+            try
             {
-                // if user wants to import in any case then all files are interesting
-                if (!m_bSkipImportedDeleted && !m_bSkipImportedPresent)
-                    return true;
+                List<KeyValuePair<MediaFile, string>> aPlan;
 
-                // MediaFile for searching
-                MediaFile oMediaFile = new MediaFile(strFileName, lLength, dtmLastWriteTime, strDeviceId, "");
-
-                // if file is not present then it is interesting
-                if (!m_oFiles.ContainsKey(oMediaFile))
-                    return true;
-
-                // if uuser doesn't want to reimport - skip all already immported
-                if (m_bSkipImportedDeleted && m_bSkipImportedPresent)
-                    return false;
-
-                // file alread has been imported, let's see the options
-                oMediaFile = m_oFiles[oMediaFile];
-
-                if (File.Exists(Path.Combine(m_strFolderPath, oMediaFile.Location)))
+                lock (oActive)
                 {
-                    return !m_bSkipImportedPresent;
+                    aPlan = m_oPlanner.Plan(oGroup, strStem);
                 }
-                else
+
+                // Skipped members will never write to an output stream. Credit their weight here.
+                if (oGroup.ProgressTracker != null)
                 {
-                    return !m_bSkipImportedDeleted;
+                    long lSkipped = 0;
+
+                    // A staged file has already reported its bytes. Only its completion unit remains.
+                    foreach (MediaFile oFile in oGroup.Files)
+                        lSkipped += strStagedPath != null && oFile == oGroup.MainFile ? 1 : FolderProgress.Weight(oFile);
+
+                    foreach (KeyValuePair<MediaFile, string> oEntry in aPlan)
+                        lSkipped -= strStagedPath != null && oEntry.Key == oGroup.MainFile ? 1 : FolderProgress.Weight(oEntry.Key);
+
+                    oGroup.ProgressTracker.Advance(lSkipped);
                 }
-            }
-            // We will handle other files later
-            return false;
-        }
 
-
-        //===================================================================================================
-        /// <summary>
-        /// The new name for currently imported file
-        /// </summary>
-        string m_strNewName;
-
-        //===================================================================================================
-        /// <summary>
-        /// Output stream for writing contents of the file
-        /// </summary>
-        FileStream m_oStream;
-
-        //===================================================================================================
-        /// <summary>
-        /// Searche new name for the file after it has been written to the target device
-        /// </summary>
-        bool m_bFindNewNameAfterCompletion;
-
-
-        //===================================================================================================
-        /// <summary>
-        /// Find a unique file name, given a wished file name
-        /// </summary>
-        /// <param name="strFilePath">The calculated destination path</param>
-        /// <param name="bSkipDuplicates">Indicates, if duplicates shall be skipped</param>
-        /// <param name="lFileSize">The size of the file</param>
-        /// <param name="dtmLastWriteTime">The modification date of the file</param>
-        /// <param name="strUniqueFilePath">Out: the unique path</param>
-        /// <returns>true, iff the file can be copied (e.g. no duplicates, or duplicates allowed)</returns>
-        //===================================================================================================
-        static bool GetUniqueFilePath(
-            string strFilePath, 
-            bool bSkipDuplicates, 
-            long lFileSize, 
-            DateTime dtmLastWriteTime, 
-            out string strUniqueFilePath
-            )
-        {
-            strUniqueFilePath = strFilePath;
-
-            if (string.IsNullOrEmpty(strFilePath))
-            {
-                throw new ArgumentException("File path cannot be null or empty.","strFilePath");
-            }
-
-            string strDirectory = Path.GetDirectoryName(strFilePath);
-            string strFileNameWithoutExtension = Path.GetFileNameWithoutExtension(strFilePath);
-            string strExtension = Path.GetExtension(strFilePath);
-            int nCounter = 1;
-
-            if (string.IsNullOrEmpty(strDirectory))
-            {
-                strDirectory = Directory.GetCurrentDirectory(); // Default to current directory
-            }
-
-            while (File.Exists(strUniqueFilePath))
-            {
-                if (bSkipDuplicates)
+                // The stem stays reserved while unrelated groups can copy outside the planning lock.
+                foreach (KeyValuePair<MediaFile, string> oEntry in aPlan)
                 {
-                    FileInfo fi = new FileInfo(strUniqueFilePath);
+                    if (CancellationPending) 
+                        return;
 
-                    if (fi.Length == lFileSize &&
-                        fi.LastWriteTime == dtmLastWriteTime)
+                    string strFolder = Path.GetDirectoryName(oEntry.Value);
+                    Directory.CreateDirectory(strFolder);
+
+                    bool bStaged = 
+                        strStagedPath != null &&
+                        oEntry.Key == oGroup.MainFile;
+
+                    // The main file may already be on disk from the date lookup. Each companion needs its own staging path.
+                    string strTempPath = bStaged ? strStagedPath : TemporaryFilesCleanup.NewPath(strFolder);
+
+                    try
                     {
-                        return false;
+                        FileBlockAnalyzer oCompleted = bStaged ? oAnalyzer : 
+                            WriteTemporary(oEntry.Key, strTempPath, dCopy, oGroup.ProgressTracker);
+
+                        if (!CancellationPending)
+                        {
+                            Publish(
+                                oEntry.Key,
+                                oEntry.Value,
+                                strTempPath,
+                                oCompleted,
+                                oGroup.ProgressTracker);
+                        }
+                    }
+                    finally
+                    {
+                        // The outer group owns the staged main file and cleans it up even when planning skips it.
+                        if (!bStaged)
+                            File.Delete(strTempPath);
                     }
                 }
-
-                strUniqueFilePath = Path.Combine(strDirectory, 
-                    strFileNameWithoutExtension+" ("+nCounter+")"+strExtension);
-                nCounter++;
             }
-
-            return true;
-        }
-
-
-        //===================================================================================================
-        /// <summary>
-        /// Starts import of a file
-        /// </summary>
-        /// <param name="strFileName">The name of the file</param>
-        /// <param name="dtmLastWriteTime">Last write time</param>
-        /// <param name="lLength">Length of the file</param>
-        /// <param name="strDeviceId">Device, from which the import has been done</param>
-        /// <returns>true iff the import shall be done. false iff the import shall be aborted</returns>
-        //===================================================================================================
-        public bool StartImport(
-            string strFileName,
-            DateTime dtmLastWriteTime,
-            long lLength,
-            string strDeviceId)
-        {
-            string strNewName;
-            bool bGotNewName = NewName(
-                new MediaFile(strFileName, lLength, dtmLastWriteTime, strDeviceId, null), out strNewName);
-            m_bFindNewNameAfterCompletion = false;
-            if (bGotNewName)
+            finally
             {
-                if (GetUniqueFilePath(
-                    strNewName, m_bSkipDuplicates, lLength, dtmLastWriteTime, out m_strNewName))
+                lock (oActive)
                 {
-                    m_oStream = new FileStream(
-                        m_strNewName,  FileMode.Create, FileAccess.Write, FileShare.None, 1024*1024);
-                    return true;
-                } else
-                {
-                    // no need to import - abort
-                    m_oStream = null;
-                    return false;
-                }
-            }
-            else
-            {
-                strNewName = System.IO.Path.Combine(m_strFolderPath, strFileName);
-                if (GetUniqueFilePath(
-                    strNewName, m_bSkipDuplicates, lLength, dtmLastWriteTime, out m_strNewName))
-                {
-                    m_oStream = new FileStream(
-                        m_strNewName,  FileMode.Create, FileAccess.Write, FileShare.None, 1024*1024);
-                    m_bFindNewNameAfterCompletion = true;
-                    return true;
-                }
-                else
-                {
-                    // no need to import - abort
-                    m_oStream = null;
-                    return false;
+                    // Release the reservation on cancellation and exceptions too, otherwise a waiting worker could stall.
+                    oActive.Remove(strStem);
+
+                    // Wake all waiters because each one must retry its own stem after a reservation is released.
+                    Monitor.PulseAll(oActive);
                 }
             }
         }
 
-
         //===================================================================================================
         /// <summary>
-        /// Write bytes that were read from source
+        /// Copies and analyzes a source once, even if its final destination is still unknown.
         /// </summary>
-        /// <param name="aBuffer">Buffer with data from sourc</param>
-        /// <param name="nPosInBuffer">From which postition in the buffer to write</param>
-        /// <param name="nBytesToWrite">Number of bytes to write</param>
-        //===================================================================================================
-        public void Write(
-            byte[] aBuffer,
-            int nPosInBuffer,
-            int nBytesToWrite
+        /// <param name="oFile">Source file.</param>
+        /// <param name="strTempPath">Local staging path.</param>
+        /// <param name="dCopy">Source transfer callback.</param>
+        /// <param name="oProgress">Folder progress.</param>
+        private FileBlockAnalyzer WriteTemporary(
+            MediaFile oFile,
+            string strTempPath,
+            Action<MediaFile, Stream> dCopy,
+            FolderProgress oProgress
             )
         {
-            if (m_oStream != null)
-            {
-                m_oStream.Write(aBuffer, nPosInBuffer, nBytesToWrite);
-            }
-        }
+            // A file with no source timestamp still needs a filesystem time matching its recovery data.
+            // This local write time is never used for naming or the source history key.
+            DateTime dtmWrite = oFile.LastWriteTime == DateTime.MinValue ? DateTime.UtcNow : oFile.LastWriteTime;
 
-        //===================================================================================================
-        /// <summary>
-        /// The import ended
-        /// </summary>
-        /// <param name="bSuccess">Indicates if the souce has been read to end, 
-        /// or if there was an error</param>
-        //===================================================================================================
-        public void EndImport(
-            bool bSuccess
-            )
-        {
-            if (m_oStream != null)
-            {
-                m_oStream.Close();
-                m_oStream.Dispose();
+            // Only the built-in analyzer needs a readable temporary stream when the device omits the length.
+            bool bUnknownLength = 
+                m_bCreateSavedInfo && 
+                dCreateAnalyzer == null &&
+                oFile.Size < 0;
 
-                if (!bSuccess)
+            IFileBlockAnalyzer oAnalyzer = null;
+            using (ImportFileStream oOutputStream = new ImportFileStream(
+                strTempPath,
+                bUnknownLength ? FileAccess.ReadWrite : FileAccess.Write,
+                oProgress,
+                oFile.Size))
+            {
+                // SavedInfo sizes its recovery rows from the exact length.
+                // When WPD omits it, replay only the local temporary file.
+                if (bUnknownLength)
                 {
-                    File.Delete(m_strFolderPath + ".tmp");
+                    m_oDownloadPhase.Copy(
+                        oProgress,
+                        dCopy,
+                        oFile,
+                        oOutputStream);
+
+                    if (CancellationPending)
+                        return null;
+
+                    oOutputStream.Position = 0;
                 }
-                else
+
+                if (m_bCreateSavedInfo)
+                    oAnalyzer = dCreateAnalyzer != null ? dCreateAnalyzer(oFile) :
+                        new FileBlockAnalyzer(bUnknownLength ? oOutputStream.Length : oFile.Size, dtmWrite);
+
+                // During replay the bytes already exist on disk. Discard the forwarded copy after analysis.
+                using (BlockAnalysisStream oAnalysis = oAnalyzer == null ? null :
+                    new BlockAnalysisStream(bUnknownLength ? Stream.Null : oOutputStream, oAnalyzer))
                 {
-                    if (m_bFindNewNameAfterCompletion)
+                    // Replay the local copy when the analyzer needed the final length before it could start.
+                    if (bUnknownLength)
                     {
+                        byte[] aBuffer = new byte[65536];
+                        int nReadCount;
 
+                        while (!CancellationPending &&
+                               (nReadCount = oOutputStream.Read(aBuffer, 0, aBuffer.Length)) > 0)
+                        {
+                            oAnalysis.Write(aBuffer, 0, nReadCount);
+                        }
                     }
                     else
                     {
-                        File.Move(m_strFolderPath + ".tmp", m_strFolderPath);
+                        m_oDownloadPhase.Copy(
+                            oProgress,
+                            dCopy,
+                            oFile,
+                            (Stream)oAnalysis ?? oOutputStream);
                     }
+
+                    // A cancelled read may look like end of file. Check cancellation before treating it as a short transfer.
+                    if (CancellationPending)
+                        return null;
+
+                    // A short read can look like a normal end of stream after a device is unplugged.
+                    if (oFile.Size >= 0 &&
+                        oOutputStream.Length != oFile.Size)
+                    {
+                        throw new IOException(string.Format(Properties.Resources.IncompleteTransfer, oFile.FileName));
+                    }
+
+                    oAnalysis?.Complete();
                 }
             }
-        }
 
+            File.SetLastWriteTimeUtc(strTempPath, dtmWrite.ToUniversalTime());
+
+            return oAnalyzer as FileBlockAnalyzer;
+        }
 
         //===================================================================================================
         /// <summary>
-        /// Calculates a new target name and path for the file
+        /// Publishes the staged file and its recovery data under the reserved target name.
         /// </summary>
-        /// <param name="oMediaFileInfo">Info about the media file</param>
-        /// <param name="strNewName">New name</param>
-        /// <returns>true iff the name could be calculated, false iff the name needs to be calculated
-        /// after the file has been transferred to destination drive</returns>
+        /// <param name="oFile">Source identity for the history.</param>
+        /// <param name="strFinal">Planned destination.</param>
+        /// <param name="strTempPath">Completed temporary file.</param>
+        /// <param name="oCompletedAnalyzer">Optional recovery analysis.</param>
+        /// <param name="oProgress">Folder progress.</param>
         //===================================================================================================
-        bool NewName(
-            MediaFile oMediaFileInfo, 
-            out string strNewName
+        private void Publish(
+            MediaFile oFile,
+            string strFinal,
+            string strTempPath,
+            FileBlockAnalyzer oCompletedAnalyzer,
+            FolderProgress oProgress
             )
         {
-            if (s_oRegex1.IsMatch(oMediaFileInfo.FileName))
+            // Prepare the recovery data outside the lock so other workers can finish their copies.
+            using (PendingSaveOfRestoreInfo oRestore =
+                 oCompletedAnalyzer == null ? null : new PendingSaveOfRestoreInfo(strFinal, oCompletedAnalyzer.Info))
             {
-                // date with prefix matched - move prefix to the time
-                strNewName = System.IO.Path.Combine(m_strFolderPath,
-                    s_oRegex1.Replace(oMediaFileInfo.FileName, "$2-$3-$4 $1$5"));
-
-                //System.IO.FileInfo fi2 = new System.IO.FileInfo(fi.FullName + ".modd");
-                //string newModd = strNewName + ".modd";
-
-                /*
-                if (!fi2.Exists && fi2.Name.ToLower().Contains(".m2ts"))
+                // Serialize the final rename, recovery metadata and history update for competing workers.
+                lock (oActive)
                 {
-                    fi2 = new System.IO.FileInfo(fi.FullName.Replace(".m2ts", ".modd"));
-                    newModd = strNewName.Replace(".m2ts", ".modd");
-                }
-                if (!fi2.Exists && fi2.Name.ToLower().Contains(".mpg"))
-                {
-                    fi2 = new System.IO.FileInfo(fi.FullName.Replace(".mpg", ".modd"));
-                    newModd = strNewName.Replace(".mpg", ".modd");
-                }
-                 */
+                    if (CancellationPending)
+                        return;
 
-                /*
-                if (fi2.Exists)
-                    fi2.MoveTo(newModd);
-                 */
-                return true;
-            }
-            else
-            {
-                if (s_oRegex3.IsMatch(oMediaFileInfo.FileName))
-                {
-                    // date and time, all concatenated together - 
-                    // split the information and make it human readable
-                    strNewName = System.IO.Path.Combine(m_strFolderPath, 
-                        s_oRegex3.Replace(oMediaFileInfo.FileName, "$1-$2-$3 $4$5.$6"));
-
-                    /*
-                    System.IO.FileInfo fi2 = new System.IO.FileInfo(fi.FullName + ".modd");
-                    string newModd = strNewName + ".modd";
-
-                    System.IO.FileInfo fi3 = new System.IO.FileInfo(
-                        System.IO.Path.Combine(System.IO.Path.Combine(
-                        fi.DirectoryName, "RestoreInfo"), fi.Name + ".chk"));
-
-                    if (!fi2.Exists && fi2.Name.ToLower().Contains(".m2ts"))
+                    File.Move(strTempPath, strFinal);
+                    try
                     {
-                        fi2 = new System.IO.FileInfo(fi.FullName.Replace(".m2ts", ".modd"));
-                        newModd = strNewName.Replace(".m2ts", ".modd");
+                        oRestore?.Commit();
+                    }
+                    catch
+                    {
+                        // Leave the import retryable if publishing the .chk failed.
+                        File.Move(strFinal, strTempPath);
+                        throw;
                     }
 
-                    if (!fi2.Exists && fi2.Name.ToLower().Contains(".mpg"))
+                    ++Imported;
+
+                    // Reserve the last progress unit until both the media and any recovery files have been published.
+                    oProgress?.Advance(1);
+
+                    // A reimport may have a new target path but still share the original history key.
+                    if (m_oPlanner.Remember(oFile, strFinal))
                     {
-                        fi2 = new System.IO.FileInfo(fi.FullName.Replace(".mpg", ".modd"));
-                        newModd = strNewName.Replace(".mpg", ".modd");
+                        m_oHistoryRecords.Add(ImportPlanner.HistoryKey(oFile));
+                        m_oHistoryRecords.Save();
                     }
-                     */
 
-
-
-                    /*
-                    fi.MoveTo(strNewName);
-                    if (fi2.Exists)
-                        fi2.MoveTo(newModd);
-                     */
-
-                    return true;
-                }
-                else
-                {
-                    // maybe it is already correctly formatted?
-                    if (s_oRegex2.IsMatch(oMediaFileInfo.FileName))
-                    {
-                        strNewName = Path.Combine(m_strFolderPath, oMediaFileInfo.FileName);
-                        return true;
-                    } else
-                    {
-                        // has it already been downloaded?
-                        if (string.IsNullOrEmpty(oMediaFileInfo.Location))
-                        {
-                            // if not we can't decide, which name to choose
-                            strNewName = null;
-                            return false;
-                        } else
-                        {
-                            // the file has already been downloaded? let's see, if we can get
-                            // metadata
-
-
-                            // if not - try to get metadata
-                            strNewName = null;
-                            try
-                            {
-                                using (System.IO.FileStream fs = new System.IO.FileStream(
-                                    oMediaFileInfo.FileName, System.IO.FileMode.Open, System.IO.FileAccess.Read))
-                                using (Image myImage = Image.FromStream(fs, false, false))
-                                {
-                                    try
-                                    {
-                                        System.Drawing.Imaging.PropertyItem propItem = myImage.GetPropertyItem(36867);
-                                        if (propItem != null && propItem.Value != null)
-                                        {
-                                            string dateTaken = s_oRegex4.Replace(Encoding.UTF8.GetString(propItem.Value), "-", 2);
-                                            DateTime t;
-                                            if (DateTime.TryParse(dateTaken, out t))
-                                            {
-                                                strNewName = System.IO.Path.Combine(m_strFolderPath,
-                                                    string.Format("{0:D4}-{1:D2}-{2:D2} {3}",
-                                                    t.Year, t.Month, t.Day,
-                                                    oMediaFileInfo.FileName.Replace("DSC_", "").Replace("DSC ", "").Trim()));
-                                            }
-                                            else
-                                            {
-                                                // if we couldn't get any meaningful date default to file modification date
-                                                strNewName = System.IO.Path.Combine(m_strFolderPath,
-                                                    string.Format("{0:D4}-{1:D2}-{2:D2} {3}",
-                                                    oMediaFileInfo.LastWriteTime.Year, 
-                                                    oMediaFileInfo.LastWriteTime.Month,
-                                                    oMediaFileInfo.LastWriteTime.Day, oMediaFileInfo.FileName));
-                                            }
-                                        }
-                                        else
-                                        {
-
-                                            // if we couldn't get any meaningful date default to file modification date
-                                            strNewName = System.IO.Path.Combine(m_strFolderPath,
-                                                string.Format("{0:D4}-{1:D2}-{2:D2} {3}",
-                                                oMediaFileInfo.LastWriteTime.Year, oMediaFileInfo.LastWriteTime.Month,
-                                                oMediaFileInfo.LastWriteTime.Day, oMediaFileInfo.FileName));
-                                        }
-                                    }
-                                    catch (ArgumentException)
-                                    {
-                                        // if we couldn't get any meaningful date default to file modification date
-                                        strNewName = System.IO.Path.Combine(m_strFolderPath,
-                                            string.Format("{0:D4}-{1:D2}-{2:D2} {3}",
-                                            oMediaFileInfo.LastWriteTime.Year, oMediaFileInfo.LastWriteTime.Month,
-                                            oMediaFileInfo.LastWriteTime.Day, oMediaFileInfo.FileName));
-                                    }
-                                }
-                            }
-                            catch (ArgumentException)
-                            {
-                                // if we couldn't get any meaningful date default to file modification date
-                                strNewName = System.IO.Path.Combine(m_strFolderPath,
-                                    string.Format("{0:D4}-{1:D2}-{2:D2} {3}",
-                                    oMediaFileInfo.LastWriteTime.Year, oMediaFileInfo.LastWriteTime.Month,
-                                    oMediaFileInfo.LastWriteTime.Day, oMediaFileInfo.FileName));
-                            }
-
-
-                            if (strNewName != null)
-                            {
-                                return true;
-
-                                /*
-                                System.IO.FileInfo fi2 = new System.IO.FileInfo(fi.FullName + ".modd");
-                                string newModd = strNewName + ".modd";
-                                 */
-
-                                /*
-                                if (!fi2.Exists && fi2.Name.ToLower().Contains(".m2ts"))
-                                {
-                                    fi2 = new System.IO.FileInfo(fi.FullName.Replace(".m2ts", ".modd"));
-                                    newModd = strNewName.Replace(".m2ts", ".modd");
-                                }
-
-                                if (!fi2.Exists && fi2.Name.ToLower().Contains(".mpg"))
-                                {
-                                    fi2 = new System.IO.FileInfo(fi.FullName.Replace(".mpg", ".modd"));
-                                    newModd = strNewName.Replace(".mpg", ".modd");
-                                }
-
-                                fi.MoveTo(strNewName);
-                                 */
-
-                                /*
-                                if (fi2.Exists)
-                                    fi2.MoveTo(newModd);
-                                 */
-
-                                /*
-                                if (fi3.Exists)
-                                {
-                                    // Files, created by SaveMyFiles and SyncFolders
-                                    string newName3 = System.IO.Path.Combine(
-                                        System.IO.Path.Combine(di.FullName, "RestoreInfo"),
-                                        strNewName.Substring(strNewName.LastIndexOf('\\') + 1) + ".chk");
-
-                                    fi3.MoveTo(newName3);
-                                }*/
-                            }
-                            else
-                            {
-                                return false;
-                            }
-                        }
-                    }
+                    /* TODO: Under the same lock as the successful move, retain the original path or WPD ID.
+                    if (TrackOriginals) originals.Add(new KeyValuePair<MediaFile, string>(file, final));
+                    */
                 }
             }
+
+            // Notify subscribers after releasing the planning lock so their work cannot block other commits.
+            if (oCompletedAnalyzer != null)
+                FileAnalyzed?.Invoke(strFinal, oCompletedAnalyzer.Info);
         }
     }
 }

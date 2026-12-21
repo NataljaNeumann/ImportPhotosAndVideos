@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="lv-LV">
+  <String Id="ProductLanguage" Value="1062" />
+  <String Id="ProductCodepage" Value="1257" />
+  <String Id="DowngradeError" Value="Jaunāka [ProductName] versija jau ir instalēta." />
+  <String Id="ShortcutName" Value="Importēt fotoattēlus un videoklipus" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

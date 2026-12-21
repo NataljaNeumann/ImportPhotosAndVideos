@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="el-GR">
+  <String Id="ProductLanguage" Value="1032" />
+  <String Id="ProductCodepage" Value="1253" />
+  <String Id="DowngradeError" Value="Έχει ήδη εγκατασταθεί νεότερη έκδοση του [ProductName]." />
+  <String Id="ShortcutName" Value="Εισαγωγή φωτογραφιών και βίντεο" />
+  <String Id="LicenseRtf" Value="Licenses\en-US.rtf" />
+</WixLocalization>

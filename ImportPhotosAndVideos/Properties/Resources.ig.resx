@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CleaningTemporaryFiles" xml:space="preserve">
+    <value>Ịhicha faịlụ nwa oge</value>
+  </data>
+  <data name="DeletionNotConfirmed" xml:space="preserve">
+    <value>Ngwaọrụ ekwenyeghị na nhichapụ nke {0}</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>Ngwaọrụ ahụ kwụsịrị ịzaghachi ma ọ bụ kwụpụrụ ya. Biko jikọọ ngwaọrụ ahụ, mepee ya ma malite mbubata ọzọ. Ọnụọgụ faịlụ ebubatara na nnọkọ a bụ: {0}.</value>
+  </data>
+  <data name="DeviceScanError" xml:space="preserve">
+    <value>Nyocha ngwaọrụ dara ada - {0}</value>
+  </data>
+  <data name="DriveDisplayName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="FolderProgress" xml:space="preserve">
+    <value>Fọlta: {0}% {1} | Faịlụ ebubatara: {2}</value>
+  </data>
+  <data name="HistoryChanged" xml:space="preserve">
+    <value>Usoro ọzọ gbanwere akụkọ mbubata. Biko mepee folda ahụ.</value>
+  </data>
+  <data name="ImportedCount" xml:space="preserve">
+    <value>Faịlụ ebubatara: {0}</value>
+  </data>
+  <data name="ImportStopped" xml:space="preserve">
+    <value>Mbubata kwụsịrị.</value>
+  </data>
+  <data name="IncompleteBlockAnalysis" xml:space="preserve">
+    <value>Nyocha ngọngọ ekpuchighị faịlụ ahụ dum.</value>
+  </data>
+  <data name="IncompleteTransfer" xml:space="preserve">
+    <value>Nnyefe ezughị ezu nke {0}</value>
+  </data>
+  <data name="InvalidDeletionSource" xml:space="preserve">
+    <value>Isi mmalite WPD na-adịghị mma maka nhichapụ.</value>
+  </data>
+  <data name="InvalidDistribution" xml:space="preserve">
+    <value>Nkesa obere folda na-adịghị mma na {0}</value>
+  </data>
+  <data name="InvalidSourceFolder" xml:space="preserve">
+    <value>Folda isi mmalite na-ezighi ezi: {0}</value>
+  </data>
+  <data name="MissingHistoryField" xml:space="preserve">
+    <value>Ubi akụkọ ihe mere eme na-efu {0}</value>
+  </data>
+  <data name="MissingHistoryFileName" xml:space="preserve">
+    <value>Aha faịlụ na-efu na akụkọ mbubata.</value>
+  </data>
+  <data name="NestedHistoryEntry" xml:space="preserve">
+    <value>Ntinye akụkọ ihe mere eme a na-atụghị anya ya.</value>
+  </data>
+  <data name="NoDeviceContent" xml:space="preserve">
+    <value>Achọtaghị faịlụ ma ọ bụ folda ọ bụla na ngwaọrụ ahụ. Mepee ngwaọrụ ahụ ma nye ohere ịnweta faịlụ. Ị nwere ike ịchọ ịhọrọ mbufe faịlụ USB.</value>
+  </data>
+  <data name="OpenDeviceError" xml:space="preserve">
+    <value>Enweghị m ike imepe ngwaọrụ ahụ. Lelee njikọ ahụ ma mepee ngwaọrụ ahụ.</value>
+  </data>
+  <data name="PreparingImport" xml:space="preserve">
+    <value>Ịkwadebe mbubata...</value>
+  </data>
+  <data name="PropertyKeyDescription" xml:space="preserve">
+    <value>Njikọ usoro: {0}, NJ Njirimara: {1}</value>
+  </data>
+  <data name="ReadFolderSettingsError" xml:space="preserve">
+    <value>Enweghị m ike ịgụ ntọala folda ahụ. Iji ntọala zuru ụwa ọnụ. {0}</value>
+  </data>
+  <data name="ReadHistoryError" xml:space="preserve">
+    <value>Enweghị m ike ịgụ akụkọ mbubata. {0}</value>
+  </data>
+  <data name="SaveDestinationError" xml:space="preserve">
+    <value>Enweghị m ike icheta folda ebe a na-aga. {0}</value>
+  </data>
+  <data name="SaveOptionsError" xml:space="preserve">
+    <value>Enweghị ike ịchekwa nhọrọ mbubata. {0}</value>
+  </data>
+  <data name="ScanningFolder" xml:space="preserve">
+    <value>Fọlta nyocha: {0}</value>
+  </data>
+  <data name="ScanningRoot" xml:space="preserve">
+    <value>Ịnyocha mgbọrọgwụ ngwaọrụ...</value>
+  </data>
+  <data name="SelectDestination" xml:space="preserve">
+    <value>Họrọ folda ebe a na-aga dị.</value>
+  </data>
+  <data name="SourceChangedBeforeDeletion" xml:space="preserve">
+    <value>Isi mmalite gbanwere tupu nhichapụ: {0}</value>
+  </data>
+  <data name="SourceMismatch" xml:space="preserve">
+    <value>Isi mmalite dị iche na faịlụ ebubatara: {0}</value>
+  </data>
+  <data name="SourceSizeUnknown" xml:space="preserve">
+    <value>Enweghị ike ịchọpụta nha isi mmalite maka {0}</value>
+  </data>
+  <data name="StartImport" xml:space="preserve">
+    <value>Malite</value>
+  </data>
+  <data name="StopImport" xml:space="preserve">
+    <value>Kwụsị</value>
+  </data>
+  <data name="StoppingImport" xml:space="preserve">
+    <value>Ịkwụsị...</value>
+  </data>
+  <data name="UnexpectedHistoryContent" xml:space="preserve">
+    <value>Ọdịnaya a na-atụghị anya ya mgbe akụkọ mbubata gasịrị.</value>
+  </data>
+  <data name="UnknownDestinationVolume" xml:space="preserve">
+    <value>Windows enweghị ike ịchọpụta olu ebe a na-aga.</value>
+  </data>
+  <data name="UnknownHistoryEntry" xml:space="preserve">
+    <value>Ntinye akụkọ mbubata amaghi ama: {0}</value>
+  </data>
+  <data name="UnknownHistoryFormat" xml:space="preserve">
+    <value>Ụdị akụkọ mbubata amaghi ama na {0}</value>
+  </data>
+  <data name="UnknownHistoryReference" xml:space="preserve">
+    <value>Ntụaka a na-amaghị na akụkọ mbubata.</value>
+  </data>
+</root>
