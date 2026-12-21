@@ -101,5 +101,25 @@
             The image retains its orientation and aspect ratio and fits the client height.
         </li>
     </ol>
+    <h1>Dialog width for translated checkboxes</h1>
+    <ol>
+        <li>
+            Start the app in English and check that all five checkbox labels fit without widening the dialog unnecessarily.
+        </li>
+        <li>
+            Restart in Georgian and Malayalam on a sufficiently wide display.
+            Check that every checkbox label is fully visible, including the disabled option.
+            When the dialog widens, the longest checkbox should end in line with the right edge of the destination browse button.
+        </li>
+        <li>
+            Restart in Arabic and check that the checkboxes have at least as much space on the left as the browse button.
+            Check that the side image stays on the right and does not overlap any checkbox.
+        </li>
+        <li>
+            Try Tamil on a narrow display and verify that the dialog fits the working width of the screen.
+            Check that the checkboxes keep their starting positions and that only labels extending past the browse button are shortened with an ellipsis on a single line.
+            Repeat with a long Arabic label and verify that the ellipsis appears at the left end.
+        </li>
+    </ol>
 </body>
 </html>

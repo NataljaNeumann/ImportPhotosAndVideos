@@ -126,6 +126,9 @@
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 12pt</value>
+  </data>
   <data name="$this.Text" xml:space="preserve">
     <value>ייבוא ​​תמונות וסרטונים גרסה 1.0</value>
   </data>
@@ -179,5 +182,8 @@
   </data>
   <data name="m_rbPhotoYearMonth.Text" xml:space="preserve">
     <value>צור תיקיות משנה לפי שנה וחודש של קובצי המדיה</value>
+  </data>
+  <data name="m_tbxDestinationFolder.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 17pt</value>
   </data>
 </root>

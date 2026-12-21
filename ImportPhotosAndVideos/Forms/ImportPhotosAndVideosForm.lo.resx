@@ -126,6 +126,9 @@
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 14.25pt</value>
+  </data>
   <data name="$this.Text" xml:space="preserve">
     <value>ນຳເຂົ້າຮູບພາບ ແລະ ວິດີໂອ v1.0</value>
   </data>
@@ -139,7 +142,7 @@
     <value>ເລີ່ມຕົ້ນ / ຢຸດ</value>
   </data>
   <data name="m_chkCreateSavedInfo.Text" xml:space="preserve">
-    <value>ເພີ່ມຂໍ້ມູນສຳລັບການກູ້ຄືນ ໃນກໍລະນີທີ່ເກີດຄວາມຜິດພາດຂອງຂໍ້ມູນບາງສ່ວນ (single block failures) ໃນໂຟນເດີປາຍທາງ</value>
+    <value>ເພີ່ມຂໍ້ມູນສຳລັບການກູ້ຄືນ ໃນກໍລະນີທີ່ເກີດຄວາມຜິດພາດຂອງຂໍ້ມູນບາງສ່ວນ ໃນໂຟນເດີປາຍທາງ</value>
   </data>
   <data name="m_chkDeleteImportedFromSource.Text" xml:space="preserve">
     <value>ລຶບໄຟລ໌ທີ່ນຳເຂົ້າແລ້ວອອກຈາກອຸປະກອນຕົ້ນທາງ ຫຼັງຈາກການນຳເຂົ້າສຳເລັດ</value>
@@ -179,5 +182,8 @@
   </data>
   <data name="m_rbPhotoYearMonth.Text" xml:space="preserve">
     <value>ສ້າງໂຟນເດີຍ່ອຍຕາມປີ ແລະ ເດືອນຂອງໄຟລ໌ສື່</value>
+  </data>
+  <data name="m_tbxDestinationFolder.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 23.5pt</value>
   </data>
 </root>

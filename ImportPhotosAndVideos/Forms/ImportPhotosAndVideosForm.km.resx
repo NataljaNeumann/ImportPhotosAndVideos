@@ -126,6 +126,9 @@
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 14.25pt</value>
+  </data>
   <data name="$this.Text" xml:space="preserve">
     <value>កម្មវិធីនាំចូលរូបថត និងវីដេអូ កំណែ ១.០</value>
   </data>
@@ -139,7 +142,7 @@
     <value>ចាប់ផ្តើម / ឈប់</value>
   </data>
   <data name="m_chkCreateSavedInfo.Text" xml:space="preserve">
-    <value>បន្ថែមព័ត៌មានសម្រាប់ជួយសង្គ្រោះទិន្នន័យ ក្នុងករណីមានការខូចខាតផ្នែកណាមួយ (single block failures) នៅក្នុងថតគោលដៅ</value>
+    <value>បន្ថែមព័ត៌មានសម្រាប់ជួយសង្គ្រោះទិន្នន័យ ក្នុងករណីមានការខូចខាតផ្នែកណាមួយ នៅក្នុងថតគោលដៅ</value>
   </data>
   <data name="m_chkDeleteImportedFromSource.Text" xml:space="preserve">
     <value>លុបឯកសារដែលបាននាំចូលចេញពីឧបករណ៍ប្រភព បន្ទាប់ពីការនាំចូលរួចរាល់</value>
@@ -169,7 +172,7 @@
     <value>បង្កើតថតរងសម្រាប់ថ្ងៃនេះ</value>
   </data>
   <data name="m_rbOriginalSubfolder.Text" xml:space="preserve">
-    <value>បង្កើតថតរងដើម (Original subfolder)</value>
+    <value>បង្កើតថតរងដើម</value>
   </data>
   <data name="m_rbPhotoDate.Text" xml:space="preserve">
     <value>បង្កើតថតរងតាមកាលបរិច្ឆេទនៃឯកសារមេឌៀ</value>
@@ -179,5 +182,8 @@
   </data>
   <data name="m_rbPhotoYearMonth.Text" xml:space="preserve">
     <value>បង្កើតថតរងតាមឆ្នាំ និងខែនៃឯកសារមេឌៀ</value>
+  </data>
+  <data name="m_tbxDestinationFolder.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 23.5pt</value>
   </data>
 </root>

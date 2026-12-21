@@ -118,658 +118,22 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="m_cbDevices.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="m_cbDevices.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 20.25pt</value>
-  </data>
-  <data name="m_cbDevices.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 39</value>
-  </data>
-  <data name="m_cbDevices.Size" type="System.Drawing.Size, System.Drawing">
-    <value>659, 39</value>
-  </data>
   <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="m_cbDevices.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;m_cbDevices.Name" xml:space="preserve">
-    <value>m_cbDevices</value>
-  </data>
-  <data name="&gt;&gt;m_cbDevices.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_cbDevices.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_cbDevices.ZOrder" xml:space="preserve">
-    <value>13</value>
-  </data>
-  <data name="m_tbxDestinationFolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_tbxDestinationFolder.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9.75pt</value>
-  </data>
-  <data name="m_tbxDestinationFolder.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 116</value>
-  </data>
-  <data name="m_tbxDestinationFolder.Size" type="System.Drawing.Size, System.Drawing">
-    <value>608, 22</value>
-  </data>
-  <data name="m_tbxDestinationFolder.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;m_tbxDestinationFolder.Name" xml:space="preserve">
-    <value>m_tbxDestinationFolder</value>
-  </data>
-  <data name="&gt;&gt;m_tbxDestinationFolder.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_tbxDestinationFolder.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_tbxDestinationFolder.ZOrder" xml:space="preserve">
-    <value>12</value>
-  </data>
-  <data name="m_btnSelectDestFolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Right</value>
-  </data>
-  <data name="m_btnSelectDestFolder.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9.75pt</value>
-  </data>
-  <data name="m_btnSelectDestFolder.Location" type="System.Drawing.Point, System.Drawing">
-    <value>626, 115</value>
-  </data>
-  <data name="m_btnSelectDestFolder.Size" type="System.Drawing.Size, System.Drawing">
-    <value>45, 24</value>
-  </data>
-  <data name="m_btnSelectDestFolder.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="m_btnSelectDestFolder.Text" xml:space="preserve">
-    <value>...</value>
-  </data>
-  <data name="&gt;&gt;m_btnSelectDestFolder.Name" xml:space="preserve">
-    <value>m_btnSelectDestFolder</value>
-  </data>
-  <data name="&gt;&gt;m_btnSelectDestFolder.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_btnSelectDestFolder.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_btnSelectDestFolder.ZOrder" xml:space="preserve">
-    <value>11</value>
-  </data>
-  <data name="m_lblSourceDevice.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_lblSourceDevice.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_lblSourceDevice.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 9</value>
-  </data>
-  <data name="m_lblSourceDevice.Size" type="System.Drawing.Size, System.Drawing">
-    <value>659, 23</value>
-  </data>
-  <data name="m_lblSourceDevice.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
-  </data>
-  <data name="m_lblSourceDevice.Text" xml:space="preserve">
-    <value>Source device</value>
-  </data>
-  <data name="m_lblSourceDevice.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>BottomLeft</value>
-  </data>
-  <data name="&gt;&gt;m_lblSourceDevice.Name" xml:space="preserve">
-    <value>m_lblSourceDevice</value>
-  </data>
-  <data name="&gt;&gt;m_lblSourceDevice.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_lblSourceDevice.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_lblSourceDevice.ZOrder" xml:space="preserve">
-    <value>10</value>
-  </data>
-  <data name="label1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="label1.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 85</value>
-  </data>
-  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>659, 25</value>
-  </data>
-  <data name="label1.TabIndex" type="System.Int32, mscorlib">
-    <value>4</value>
-  </data>
-  <data name="label1.Text" xml:space="preserve">
-    <value>Destination folder</value>
-  </data>
-  <data name="label1.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>BottomLeft</value>
-  </data>
-  <data name="&gt;&gt;label1.Name" xml:space="preserve">
-    <value>label1</value>
-  </data>
-  <data name="&gt;&gt;label1.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
-    <value>9</value>
-  </data>
-  <data name="m_chkSkipImportedStillPresent.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_chkSkipImportedStillPresent.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_chkSkipImportedStillPresent.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 194</value>
-  </data>
-  <data name="m_chkSkipImportedStillPresent.Size" type="System.Drawing.Size, System.Drawing">
-    <value>242, 19</value>
-  </data>
-  <data name="m_chkSkipImportedStillPresent.TabIndex" type="System.Int32, mscorlib">
-    <value>5</value>
-  </data>
-  <data name="m_chkSkipImportedStillPresent.Text" xml:space="preserve">
-    <value>Skip imported media files, if still present</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedStillPresent.Name" xml:space="preserve">
-    <value>m_chkSkipImportedStillPresent</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedStillPresent.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedStillPresent.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedStillPresent.ZOrder" xml:space="preserve">
-    <value>8</value>
-  </data>
-  <data name="m_chkSkipImportedButDeleted.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_chkSkipImportedButDeleted.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_chkSkipImportedButDeleted.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 219</value>
-  </data>
-  <data name="m_chkSkipImportedButDeleted.Size" type="System.Drawing.Size, System.Drawing">
-    <value>250, 19</value>
-  </data>
-  <data name="m_chkSkipImportedButDeleted.TabIndex" type="System.Int32, mscorlib">
-    <value>6</value>
-  </data>
-  <data name="m_chkSkipImportedButDeleted.Text" xml:space="preserve">
-    <value>Skip imported media files, even if deleted</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedButDeleted.Name" xml:space="preserve">
-    <value>m_chkSkipImportedButDeleted</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedButDeleted.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedButDeleted.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedButDeleted.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="m_chkSkipDuplicates.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_chkSkipDuplicates.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_chkSkipDuplicates.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 169</value>
-  </data>
-  <data name="m_chkSkipDuplicates.Size" type="System.Drawing.Size, System.Drawing">
-    <value>412, 19</value>
-  </data>
-  <data name="m_chkSkipDuplicates.TabIndex" type="System.Int32, mscorlib">
-    <value>7</value>
-  </data>
-  <data name="m_chkSkipDuplicates.Text" xml:space="preserve">
-    <value>Skip duplicate files, no matter if there is information about import, or not</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipDuplicates.Name" xml:space="preserve">
-    <value>m_chkSkipDuplicates</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipDuplicates.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipDuplicates.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipDuplicates.ZOrder" xml:space="preserve">
-    <value>6</value>
-  </data>
-  <data name="m_chkDeleteImportedFromSource.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_chkDeleteImportedFromSource.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_chkDeleteImportedFromSource.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 244</value>
-  </data>
-  <data name="m_chkDeleteImportedFromSource.Size" type="System.Drawing.Size, System.Drawing">
-    <value>310, 19</value>
-  </data>
-  <data name="m_chkDeleteImportedFromSource.TabIndex" type="System.Int32, mscorlib">
-    <value>8</value>
-  </data>
-  <data name="m_chkDeleteImportedFromSource.Text" xml:space="preserve">
-    <value>Delete imported files from source device after import</value>
-  </data>
-  <data name="&gt;&gt;m_chkDeleteImportedFromSource.Name" xml:space="preserve">
-    <value>m_chkDeleteImportedFromSource</value>
-  </data>
-  <data name="&gt;&gt;m_chkDeleteImportedFromSource.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_chkDeleteImportedFromSource.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_chkDeleteImportedFromSource.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="m_rbDirectlyInFolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_rbDirectlyInFolder.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_rbDirectlyInFolder.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 21</value>
-  </data>
-  <data name="m_rbDirectlyInFolder.Size" type="System.Drawing.Size, System.Drawing">
-    <value>227, 19</value>
-  </data>
-  <data name="m_rbDirectlyInFolder.TabIndex" type="System.Int32, mscorlib">
-    <value>9</value>
-  </data>
-  <data name="m_rbDirectlyInFolder.Text" xml:space="preserve">
-    <value>Directly in specified destination folder</value>
-  </data>
-  <data name="&gt;&gt;m_rbDirectlyInFolder.Name" xml:space="preserve">
-    <value>m_rbDirectlyInFolder</value>
-  </data>
-  <data name="&gt;&gt;m_rbDirectlyInFolder.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbDirectlyInFolder.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbDirectlyInFolder.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="groupBox1.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_rbOriginalSubfolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_rbOriginalSubfolder.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_rbOriginalSubfolder.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 46</value>
-  </data>
-  <data name="m_rbOriginalSubfolder.Size" type="System.Drawing.Size, System.Drawing">
-    <value>159, 19</value>
-  </data>
-  <data name="m_rbOriginalSubfolder.TabIndex" type="System.Int32, mscorlib">
-    <value>16</value>
-  </data>
-  <data name="m_rbOriginalSubfolder.Text" xml:space="preserve">
-    <value>Create original subfolder</value>
-  </data>
-  <data name="&gt;&gt;m_rbOriginalSubfolder.Name" xml:space="preserve">
-    <value>m_rbOriginalSubfolder</value>
-  </data>
-  <data name="&gt;&gt;m_rbOriginalSubfolder.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbOriginalSubfolder.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbOriginalSubfolder.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="m_rbPhotoYear.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_rbPhotoYear.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_rbPhotoYear.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 146</value>
-  </data>
-  <data name="m_rbPhotoYear.Size" type="System.Drawing.Size, System.Drawing">
-    <value>240, 19</value>
-  </data>
-  <data name="m_rbPhotoYear.TabIndex" type="System.Int32, mscorlib">
-    <value>13</value>
-  </data>
-  <data name="m_rbPhotoYear.Text" xml:space="preserve">
-    <value>Create subfolders for year of media files</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYear.Name" xml:space="preserve">
-    <value>m_rbPhotoYear</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYear.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYear.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYear.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="m_rbPhotoYearMonth.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_rbPhotoYearMonth.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_rbPhotoYearMonth.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 121</value>
-  </data>
-  <data name="m_rbPhotoYearMonth.Size" type="System.Drawing.Size, System.Drawing">
-    <value>302, 19</value>
-  </data>
-  <data name="m_rbPhotoYearMonth.TabIndex" type="System.Int32, mscorlib">
-    <value>12</value>
-  </data>
-  <data name="m_rbPhotoYearMonth.Text" xml:space="preserve">
-    <value>Create subfolders for year and month of media files</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYearMonth.Name" xml:space="preserve">
-    <value>m_rbPhotoYearMonth</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYearMonth.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYearMonth.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYearMonth.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="m_rbPhotoDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_rbPhotoDate.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_rbPhotoDate.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 96</value>
-  </data>
-  <data name="m_rbPhotoDate.Size" type="System.Drawing.Size, System.Drawing">
-    <value>247, 19</value>
-  </data>
-  <data name="m_rbPhotoDate.TabIndex" type="System.Int32, mscorlib">
-    <value>11</value>
-  </data>
-  <data name="m_rbPhotoDate.Text" xml:space="preserve">
-    <value>Create subfolders for dates of media files</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoDate.Name" xml:space="preserve">
-    <value>m_rbPhotoDate</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoDate.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoDate.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoDate.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="m_rbImportDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_rbImportDate.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_rbImportDate.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 71</value>
-  </data>
-  <data name="m_rbImportDate.Size" type="System.Drawing.Size, System.Drawing">
-    <value>174, 19</value>
-  </data>
-  <data name="m_rbImportDate.TabIndex" type="System.Int32, mscorlib">
-    <value>10</value>
-  </data>
-  <data name="m_rbImportDate.Text" xml:space="preserve">
-    <value>Create a subfolder for today</value>
-  </data>
-  <data name="&gt;&gt;m_rbImportDate.Name" xml:space="preserve">
-    <value>m_rbImportDate</value>
-  </data>
-  <data name="&gt;&gt;m_rbImportDate.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbImportDate.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbImportDate.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="groupBox1.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="groupBox1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 275</value>
-  </data>
-  <data name="groupBox1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>10, 5, 10, 5</value>
-  </data>
-  <data name="groupBox1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>376, 187</value>
-  </data>
-  <data name="groupBox1.TabIndex" type="System.Int32, mscorlib">
-    <value>10</value>
-  </data>
-  <data name="groupBox1.Text" xml:space="preserve">
-    <value>Placement of imported media files</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.Name" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.Type" xml:space="preserve">
-    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="m_lblAbout.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Bottom, Left</value>
-  </data>
-  <data name="m_lblAbout.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_lblAbout.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_lblAbout.Location" type="System.Drawing.Point, System.Drawing">
-    <value>22, 486</value>
-  </data>
-  <data name="m_lblAbout.Size" type="System.Drawing.Size, System.Drawing">
-    <value>121, 15</value>
-  </data>
-  <data name="m_lblAbout.TabIndex" type="System.Int32, mscorlib">
-    <value>11</value>
-  </data>
-  <data name="m_lblAbout.Text" xml:space="preserve">
-    <value>About the application</value>
-  </data>
-  <data name="m_lblAbout.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>BottomLeft</value>
-  </data>
-  <data name="&gt;&gt;m_lblAbout.Name" xml:space="preserve">
-    <value>m_lblAbout</value>
-  </data>
-  <data name="&gt;&gt;m_lblAbout.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_lblAbout.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_lblAbout.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="m_lblLicense.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Bottom, Left</value>
-  </data>
-  <data name="m_lblLicense.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_lblLicense.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_lblLicense.Location" type="System.Drawing.Point, System.Drawing">
-    <value>258, 486</value>
-  </data>
-  <data name="m_lblLicense.Size" type="System.Drawing.Size, System.Drawing">
-    <value>100, 15</value>
-  </data>
-  <data name="m_lblLicense.TabIndex" type="System.Int32, mscorlib">
-    <value>12</value>
-  </data>
-  <data name="m_lblLicense.Text" xml:space="preserve">
-    <value>License (GPL v2)</value>
-  </data>
-  <data name="m_lblLicense.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>BottomLeft</value>
-  </data>
-  <data name="&gt;&gt;m_lblLicense.Name" xml:space="preserve">
-    <value>m_lblLicense</value>
-  </data>
-  <data name="&gt;&gt;m_lblLicense.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_lblLicense.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_lblLicense.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="m_btnStartStop.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Bottom, Right</value>
-  </data>
-  <data name="m_btnStartStop.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_btnStartStop.Location" type="System.Drawing.Point, System.Drawing">
-    <value>561, 478</value>
-  </data>
-  <data name="m_btnStartStop.Size" type="System.Drawing.Size, System.Drawing">
-    <value>110, 30</value>
-  </data>
-  <data name="m_btnStartStop.TabIndex" type="System.Int32, mscorlib">
-    <value>13</value>
-  </data>
-  <data name="m_btnStartStop.Text" xml:space="preserve">
-    <value>Start / Stop</value>
-  </data>
-  <data name="&gt;&gt;m_btnStartStop.Name" xml:space="preserve">
-    <value>m_btnStartStop</value>
-  </data>
-  <data name="&gt;&gt;m_btnStartStop.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_btnStartStop.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_btnStartStop.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="m_ctlProgressBar.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Bottom, Left, Right</value>
-  </data>
-  <data name="m_ctlProgressBar.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 478</value>
-  </data>
-  <data name="m_ctlProgressBar.Size" type="System.Drawing.Size, System.Drawing">
-    <value>532, 28</value>
-  </data>
-  <data name="m_ctlProgressBar.TabIndex" type="System.Int32, mscorlib">
-    <value>14</value>
-  </data>
-  <data name="&gt;&gt;m_ctlProgressBar.Name" xml:space="preserve">
-    <value>m_ctlProgressBar</value>
-  </data>
-  <data name="&gt;&gt;m_ctlProgressBar.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ProgressBar, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_ctlProgressBar.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_ctlProgressBar.ZOrder" xml:space="preserve">
-    <value>14</value>
-  </data>
   <metadata name="m_dlgChooseDestinationFolder.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>17, 17</value>
   </metadata>
-  <data name="m_chkCreateSavedInfo.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_chkCreateSavedInfo.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_chkCreateSavedInfo.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 144</value>
-  </data>
-  <data name="m_chkCreateSavedInfo.Size" type="System.Drawing.Size, System.Drawing">
-    <value>472, 19</value>
-  </data>
-  <data name="m_chkCreateSavedInfo.TabIndex" type="System.Int32, mscorlib">
-    <value>15</value>
-  </data>
-  <data name="m_chkCreateSavedInfo.Text" xml:space="preserve">
-    <value>Add some information for recovering from single block failures in destination folder</value>
-  </data>
-  <data name="&gt;&gt;m_chkCreateSavedInfo.Name" xml:space="preserve">
-    <value>m_chkCreateSavedInfo</value>
-  </data>
-  <data name="&gt;&gt;m_chkCreateSavedInfo.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_chkCreateSavedInfo.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_chkCreateSavedInfo.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
-    <value>6, 13</value>
+    <value>7, 15</value>
   </data>
   <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
-    <value>683, 522</value>
+    <value>602, 558</value>
+  </data>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
   </data>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1028,8 +392,149 @@
         A5VUFyVEqyBGAAAAAElFTkSuQmCC
 </value>
   </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Import Photos And Videos v1.0</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>ImportPhotosAndVideosForm</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.Name" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;m_btnSelectDestFolder.Name" xml:space="preserve">
+    <value>m_btnSelectDestFolder</value>
+  </data>
+  <data name="&gt;&gt;m_btnSelectDestFolder.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_btnSelectDestFolder.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_btnSelectDestFolder.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;m_btnStartStop.Name" xml:space="preserve">
+    <value>m_btnStartStop</value>
+  </data>
+  <data name="&gt;&gt;m_btnStartStop.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_btnStartStop.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_btnStartStop.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;m_cbDevices.Name" xml:space="preserve">
+    <value>m_cbDevices</value>
+  </data>
+  <data name="&gt;&gt;m_cbDevices.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_cbDevices.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_cbDevices.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;m_chkCreateSavedInfo.Name" xml:space="preserve">
+    <value>m_chkCreateSavedInfo</value>
+  </data>
+  <data name="&gt;&gt;m_chkCreateSavedInfo.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_chkCreateSavedInfo.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_chkCreateSavedInfo.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;m_chkDeleteImportedFromSource.Name" xml:space="preserve">
+    <value>m_chkDeleteImportedFromSource</value>
+  </data>
+  <data name="&gt;&gt;m_chkDeleteImportedFromSource.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_chkDeleteImportedFromSource.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_chkDeleteImportedFromSource.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipDuplicates.Name" xml:space="preserve">
+    <value>m_chkSkipDuplicates</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipDuplicates.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipDuplicates.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipDuplicates.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipImportedButDeleted.Name" xml:space="preserve">
+    <value>m_chkSkipImportedButDeleted</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipImportedButDeleted.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipImportedButDeleted.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipImportedButDeleted.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipImportedStillPresent.Name" xml:space="preserve">
+    <value>m_chkSkipImportedStillPresent</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipImportedStillPresent.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipImportedStillPresent.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipImportedStillPresent.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;m_ctlProgressBar.Name" xml:space="preserve">
+    <value>m_ctlProgressBar</value>
+  </data>
+  <data name="&gt;&gt;m_ctlProgressBar.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_ctlProgressBar.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ProgressBar, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_ctlProgressBar.ZOrder" xml:space="preserve">
+    <value>14</value>
   </data>
   <data name="&gt;&gt;m_dlgChooseDestinationFolder.Name" xml:space="preserve">
     <value>m_dlgChooseDestinationFolder</value>
@@ -1037,10 +542,580 @@
   <data name="&gt;&gt;m_dlgChooseDestinationFolder.Type" xml:space="preserve">
     <value>System.Windows.Forms.FolderBrowserDialog, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;$this.Name" xml:space="preserve">
-    <value>ImportPhotosAndVideosForm</value>
+  <data name="&gt;&gt;m_lblAbout.Name" xml:space="preserve">
+    <value>m_lblAbout</value>
   </data>
-  <data name="&gt;&gt;$this.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;m_lblAbout.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_lblAbout.Type" xml:space="preserve">
+    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_lblAbout.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;m_lblLicense.Name" xml:space="preserve">
+    <value>m_lblLicense</value>
+  </data>
+  <data name="&gt;&gt;m_lblLicense.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_lblLicense.Type" xml:space="preserve">
+    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_lblLicense.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;m_lblSourceDevice.Name" xml:space="preserve">
+    <value>m_lblSourceDevice</value>
+  </data>
+  <data name="&gt;&gt;m_lblSourceDevice.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_lblSourceDevice.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_lblSourceDevice.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;m_rbDirectlyInFolder.Name" xml:space="preserve">
+    <value>m_rbDirectlyInFolder</value>
+  </data>
+  <data name="&gt;&gt;m_rbDirectlyInFolder.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbDirectlyInFolder.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbDirectlyInFolder.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;m_rbImportDate.Name" xml:space="preserve">
+    <value>m_rbImportDate</value>
+  </data>
+  <data name="&gt;&gt;m_rbImportDate.Name" xml:space="preserve">
+    <value>m_rbImportDate</value>
+  </data>
+  <data name="&gt;&gt;m_rbImportDate.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbImportDate.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbImportDate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbImportDate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbImportDate.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;m_rbImportDate.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;m_rbOriginalSubfolder.Name" xml:space="preserve">
+    <value>m_rbOriginalSubfolder</value>
+  </data>
+  <data name="&gt;&gt;m_rbOriginalSubfolder.Name" xml:space="preserve">
+    <value>m_rbOriginalSubfolder</value>
+  </data>
+  <data name="&gt;&gt;m_rbOriginalSubfolder.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbOriginalSubfolder.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbOriginalSubfolder.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbOriginalSubfolder.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbOriginalSubfolder.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;m_rbOriginalSubfolder.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoDate.Name" xml:space="preserve">
+    <value>m_rbPhotoDate</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoDate.Name" xml:space="preserve">
+    <value>m_rbPhotoDate</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoDate.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoDate.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoDate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoDate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoDate.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoDate.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYear.Name" xml:space="preserve">
+    <value>m_rbPhotoYear</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYear.Name" xml:space="preserve">
+    <value>m_rbPhotoYear</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYear.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYear.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYear.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYear.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYear.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYear.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYearMonth.Name" xml:space="preserve">
+    <value>m_rbPhotoYearMonth</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYearMonth.Name" xml:space="preserve">
+    <value>m_rbPhotoYearMonth</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYearMonth.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYearMonth.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYearMonth.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYearMonth.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYearMonth.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYearMonth.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;m_tbxDestinationFolder.Name" xml:space="preserve">
+    <value>m_tbxDestinationFolder</value>
+  </data>
+  <data name="&gt;&gt;m_tbxDestinationFolder.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_tbxDestinationFolder.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_tbxDestinationFolder.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="groupBox1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="groupBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 302</value>
+  </data>
+  <data name="groupBox1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="groupBox1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>12, 6, 12, 6</value>
+  </data>
+  <data name="groupBox1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>508, 191</value>
+  </data>
+  <data name="groupBox1.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Placement of imported media files</value>
+  </data>
+  <data name="label1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 98</value>
+  </data>
+  <data name="label1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>571, 29</value>
+  </data>
+  <data name="label1.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Destination folder</value>
+  </data>
+  <data name="label1.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>BottomLeft</value>
+  </data>
+  <data name="m_btnSelectDestFolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="m_btnSelectDestFolder.Location" type="System.Drawing.Point, System.Drawing">
+    <value>535, 133</value>
+  </data>
+  <data name="m_btnSelectDestFolder.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_btnSelectDestFolder.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 28</value>
+  </data>
+  <data name="m_btnSelectDestFolder.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="m_btnSelectDestFolder.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="m_btnStartStop.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="m_btnStartStop.Location" type="System.Drawing.Point, System.Drawing">
+    <value>459, 508</value>
+  </data>
+  <data name="m_btnStartStop.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_btnStartStop.Size" type="System.Drawing.Size, System.Drawing">
+    <value>128, 35</value>
+  </data>
+  <data name="m_btnStartStop.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="m_btnStartStop.Text" xml:space="preserve">
+    <value>Start / Stop</value>
+  </data>
+  <data name="m_cbDevices.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_cbDevices.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 20.25pt</value>
+  </data>
+  <data name="m_cbDevices.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 45</value>
+  </data>
+  <data name="m_cbDevices.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_cbDevices.Size" type="System.Drawing.Size, System.Drawing">
+    <value>573, 39</value>
+  </data>
+  <data name="m_cbDevices.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="m_chkCreateSavedInfo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_chkCreateSavedInfo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 166</value>
+  </data>
+  <data name="m_chkCreateSavedInfo.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_chkCreateSavedInfo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>472, 19</value>
+  </data>
+  <data name="m_chkCreateSavedInfo.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="m_chkCreateSavedInfo.Text" xml:space="preserve">
+    <value>Add some information for recovering from single block failures in destination folder</value>
+  </data>
+  <data name="m_chkDeleteImportedFromSource.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_chkDeleteImportedFromSource.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 266</value>
+  </data>
+  <data name="m_chkDeleteImportedFromSource.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_chkDeleteImportedFromSource.Size" type="System.Drawing.Size, System.Drawing">
+    <value>310, 19</value>
+  </data>
+  <data name="m_chkDeleteImportedFromSource.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="m_chkDeleteImportedFromSource.Text" xml:space="preserve">
+    <value>Delete imported files from source device after import</value>
+  </data>
+  <data name="m_chkSkipDuplicates.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_chkSkipDuplicates.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 191</value>
+  </data>
+  <data name="m_chkSkipDuplicates.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_chkSkipDuplicates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>412, 19</value>
+  </data>
+  <data name="m_chkSkipDuplicates.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="m_chkSkipDuplicates.Text" xml:space="preserve">
+    <value>Skip duplicate files, no matter if there is information about import, or not</value>
+  </data>
+  <data name="m_chkSkipImportedButDeleted.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_chkSkipImportedButDeleted.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 241</value>
+  </data>
+  <data name="m_chkSkipImportedButDeleted.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_chkSkipImportedButDeleted.Size" type="System.Drawing.Size, System.Drawing">
+    <value>250, 19</value>
+  </data>
+  <data name="m_chkSkipImportedButDeleted.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="m_chkSkipImportedButDeleted.Text" xml:space="preserve">
+    <value>Skip imported media files, even if deleted</value>
+  </data>
+  <data name="m_chkSkipImportedStillPresent.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_chkSkipImportedStillPresent.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 216</value>
+  </data>
+  <data name="m_chkSkipImportedStillPresent.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_chkSkipImportedStillPresent.Size" type="System.Drawing.Size, System.Drawing">
+    <value>242, 19</value>
+  </data>
+  <data name="m_chkSkipImportedStillPresent.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="m_chkSkipImportedStillPresent.Text" xml:space="preserve">
+    <value>Skip imported media files, if still present</value>
+  </data>
+  <data name="m_ctlProgressBar.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left, Right</value>
+  </data>
+  <data name="m_ctlProgressBar.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 508</value>
+  </data>
+  <data name="m_ctlProgressBar.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_ctlProgressBar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>426, 32</value>
+  </data>
+  <data name="m_ctlProgressBar.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="m_lblAbout.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="m_lblAbout.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_lblAbout.Location" type="System.Drawing.Point, System.Drawing">
+    <value>26, 517</value>
+  </data>
+  <data name="m_lblAbout.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="m_lblAbout.Size" type="System.Drawing.Size, System.Drawing">
+    <value>121, 15</value>
+  </data>
+  <data name="m_lblAbout.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="m_lblAbout.Text" xml:space="preserve">
+    <value>About the application</value>
+  </data>
+  <data name="m_lblAbout.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>BottomLeft</value>
+  </data>
+  <data name="m_lblLicense.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="m_lblLicense.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_lblLicense.Location" type="System.Drawing.Point, System.Drawing">
+    <value>301, 517</value>
+  </data>
+  <data name="m_lblLicense.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="m_lblLicense.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 15</value>
+  </data>
+  <data name="m_lblLicense.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="m_lblLicense.Text" xml:space="preserve">
+    <value>License (GPL v2)</value>
+  </data>
+  <data name="m_lblLicense.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>BottomLeft</value>
+  </data>
+  <data name="m_lblSourceDevice.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_lblSourceDevice.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 10</value>
+  </data>
+  <data name="m_lblSourceDevice.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="m_lblSourceDevice.Size" type="System.Drawing.Size, System.Drawing">
+    <value>568, 27</value>
+  </data>
+  <data name="m_lblSourceDevice.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="m_lblSourceDevice.Text" xml:space="preserve">
+    <value>Source device</value>
+  </data>
+  <data name="m_lblSourceDevice.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>BottomLeft</value>
+  </data>
+  <data name="m_rbDirectlyInFolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_rbDirectlyInFolder.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 24</value>
+  </data>
+  <data name="m_rbDirectlyInFolder.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_rbDirectlyInFolder.Size" type="System.Drawing.Size, System.Drawing">
+    <value>478, 20</value>
+  </data>
+  <data name="m_rbDirectlyInFolder.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="m_rbDirectlyInFolder.Text" xml:space="preserve">
+    <value>Directly in specified destination folder</value>
+  </data>
+  <data name="m_rbImportDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_rbImportDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 74</value>
+  </data>
+  <data name="m_rbImportDate.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_rbImportDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>478, 19</value>
+  </data>
+  <data name="m_rbImportDate.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="m_rbImportDate.Text" xml:space="preserve">
+    <value>Create a subfolder for today</value>
+  </data>
+  <data name="m_rbOriginalSubfolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_rbOriginalSubfolder.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 49</value>
+  </data>
+  <data name="m_rbOriginalSubfolder.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_rbOriginalSubfolder.Size" type="System.Drawing.Size, System.Drawing">
+    <value>478, 19</value>
+  </data>
+  <data name="m_rbOriginalSubfolder.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="m_rbOriginalSubfolder.Text" xml:space="preserve">
+    <value>Create original subfolder</value>
+  </data>
+  <data name="m_rbPhotoDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_rbPhotoDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 99</value>
+  </data>
+  <data name="m_rbPhotoDate.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_rbPhotoDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>478, 19</value>
+  </data>
+  <data name="m_rbPhotoDate.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="m_rbPhotoDate.Text" xml:space="preserve">
+    <value>Create subfolders for dates of media files</value>
+  </data>
+  <data name="m_rbPhotoYear.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_rbPhotoYear.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 149</value>
+  </data>
+  <data name="m_rbPhotoYear.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_rbPhotoYear.Size" type="System.Drawing.Size, System.Drawing">
+    <value>478, 19</value>
+  </data>
+  <data name="m_rbPhotoYear.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="m_rbPhotoYear.Text" xml:space="preserve">
+    <value>Create subfolders for year of media files</value>
+  </data>
+  <data name="m_rbPhotoYearMonth.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_rbPhotoYearMonth.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 124</value>
+  </data>
+  <data name="m_rbPhotoYearMonth.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_rbPhotoYearMonth.Size" type="System.Drawing.Size, System.Drawing">
+    <value>478, 19</value>
+  </data>
+  <data name="m_rbPhotoYearMonth.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="m_rbPhotoYearMonth.Text" xml:space="preserve">
+    <value>Create subfolders for year and month of media files</value>
+  </data>
+  <data name="m_tbxDestinationFolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_tbxDestinationFolder.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 12pt</value>
+  </data>
+  <data name="m_tbxDestinationFolder.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 134</value>
+  </data>
+  <data name="m_tbxDestinationFolder.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="m_tbxDestinationFolder.Size" type="System.Drawing.Size, System.Drawing">
+    <value>514, 26</value>
+  </data>
+  <data name="m_tbxDestinationFolder.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
   </data>
 </root>

@@ -39,6 +39,11 @@ namespace ImportPhotosAndVideos
         {
             InitializeComponent();
 
+            // set the folder dialog to LTR also for RTL cultures
+            m_tbxDestinationFolder.RightToLeft = RightToLeft.No;
+            // inherit RTL setting for the group box
+            groupBox1.RightToLeft = RightToLeft.Inherit;
+
             // The same mapping restores a saved option and translates the selected button back to a rule.
             m_oFolderOptions = new Dictionary<SubfolderDistributionType, RadioButton>
             {
@@ -135,9 +140,55 @@ namespace ImportPhotosAndVideos
 
             ReadyToUseSideImageInjection("Images" + Path.DirectorySeparatorChar + "ImportPhotosAndVideosSideImage.jpg");
 
+            // Measure after localization, font scaling and side image placement, before the first paint.
+            Load += AdjustWidthForLocalizedCheckBoxes;
+
             /* TODO: Enable only after reviewing and testing source deletion on disposable media.
             m_chkDeleteImportedFromSource.Enabled = true;
             */
+        }
+
+        //===================================================================================================
+        /// <summary>
+        /// Fits localized checkboxes within the working area and truncates captions that still overflow.
+        /// </summary>
+        /// <param name="oSender">The import dialog being loaded.</param>
+        /// <param name="oArgs">Form load event data.</param>
+        //===================================================================================================
+        private void AdjustWidthForLocalizedCheckBoxes(
+            object oSender,
+            EventArgs oArgs)
+        {
+
+            // WinForms mirrors these client coordinates in RTL layouts. The logical right edge
+            // of the anchored browse button therefore represents the same margin on either side.
+            int npxButtonEdge = m_btnSelectDestFolder.Right;
+            int npxRequiredEdge = npxButtonEdge;
+            foreach (Control oControl in Controls)
+            {
+                if (oControl is CheckBox oCheckBox)
+                {
+                    // PreferredSize includes the check mark and the full caption in the current font.
+                    int npxEdge = oCheckBox.Left + oCheckBox.PreferredSize.Width;
+                    npxRequiredEdge = Math.Max(npxRequiredEdge, npxEdge);
+                }
+            }
+
+            // Keep the entire window, including its frame, within the monitor's working width.
+            int npxRequestedWidth = Width + npxRequiredEdge - npxButtonEdge;
+            Width = Math.Min(npxRequestedWidth, Screen.FromControl(this).WorkingArea.Width);
+
+            // The anchored button now reflects the actual width allowed by Windows.
+            // Keep each checkbox in place and shorten only captions that still do not fit.
+            foreach (Control oControl in Controls)
+            {
+                if (oControl is CheckBox oCheckBox && oCheckBox.Right > m_btnSelectDestFolder.Right)
+                {
+                    oCheckBox.AutoSize = false;
+                    oCheckBox.Width = Math.Max(1, m_btnSelectDestFolder.Right - oCheckBox.Left);
+                    oCheckBox.AutoEllipsis = true;
+                }
+            }
         }
 
         //===================================================================================================
@@ -807,6 +858,12 @@ namespace ImportPhotosAndVideos
 
                 this.Resize += new EventHandler(ResizeSideImageAlongWithForm);
             }
+
+            m_lblSourceDevice.Anchor |= AnchorStyles.Left;
+            m_cbDevices.Anchor |= AnchorStyles.Left;
+            label1.Anchor |= AnchorStyles.Left;
+            m_tbxDestinationFolder.Anchor |= AnchorStyles.Left;
+            m_ctlProgressBar.Anchor |= AnchorStyles.Left;
         }
 
         //===================================================================================================

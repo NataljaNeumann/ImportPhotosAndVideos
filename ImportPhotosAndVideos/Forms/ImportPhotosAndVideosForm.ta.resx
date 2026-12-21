@@ -126,6 +126,9 @@
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 15.75pt</value>
+  </data>
   <data name="$this.Text" xml:space="preserve">
     <value>புகைப்படங்கள் மற்றும் வீடியோக்களை இறக்குமதி செய் v1.0</value>
   </data>
@@ -179,5 +182,8 @@
   </data>
   <data name="m_rbPhotoYearMonth.Text" xml:space="preserve">
     <value>மீடியா கோப்புகளின் ஆண்டு மற்றும் மாதத்திற்கான துணை கோப்புறைகளை உருவாக்கவும்</value>
+  </data>
+  <data name="m_tbxDestinationFolder.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 25pt</value>
   </data>
 </root>

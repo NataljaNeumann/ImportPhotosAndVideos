@@ -126,6 +126,9 @@
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 14.25pt</value>
+  </data>
   <data name="$this.Text" xml:space="preserve">
     <value>फोटो र भिडियोहरू v1.0 आयात गर्नुहोस्</value>
   </data>
@@ -179,5 +182,8 @@
   </data>
   <data name="m_rbPhotoYearMonth.Text" xml:space="preserve">
     <value>मिडिया फाइलहरूको वर्ष र महिनाको लागि सबफोल्डरहरू सिर्जना गर्नुहोस्</value>
+  </data>
+  <data name="m_tbxDestinationFolder.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 23.5pt</value>
   </data>
 </root>

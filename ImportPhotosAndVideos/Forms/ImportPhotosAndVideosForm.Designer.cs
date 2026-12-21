@@ -211,7 +211,6 @@
             this.HelpButtonClicked += new System.ComponentModel.CancelEventHandler(this.ImportPhotosAndVideosForm_HelpButtonClicked);
             this.HelpRequested += new System.Windows.Forms.HelpEventHandler(this.ImportPhotosAndVideosForm_HelpRequested);
             this.groupBox1.ResumeLayout(false);
-            this.groupBox1.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 

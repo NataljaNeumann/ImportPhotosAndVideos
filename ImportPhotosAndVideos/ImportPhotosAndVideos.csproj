@@ -805,6 +805,7 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.km.resx">
       <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.kn.resx">
       <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
@@ -823,6 +824,7 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.lo.resx">
       <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\ImportPhotosAndVideosForm.lt.resx">
       <DependentUpon>ImportPhotosAndVideosForm.cs</DependentUpon>
