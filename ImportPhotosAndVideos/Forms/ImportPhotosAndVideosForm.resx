@@ -118,364 +118,118 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="m_cbDevices.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 20.25pt</value>
+  </data>
+  <data name="m_cbDevices.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 39</value>
+  </data>
+  <data name="m_cbDevices.Size" type="System.Drawing.Size, System.Drawing">
+    <value>659, 39</value>
+  </data>
   <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <metadata name="m_dlgChooseDestinationFolder.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>17, 17</value>
-  </metadata>
-  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
-    <value>6, 13</value>
-  </data>
-  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
-    <value>683, 522</value>
-  </data>
-  <data name="$this.Text" xml:space="preserve">
-    <value>Import Photos And Videos v1.0</value>
-  </data>
-  <data name="&gt;&gt;$this.Name" xml:space="preserve">
-    <value>ImportPhotosAndVideosForm</value>
-  </data>
-  <data name="&gt;&gt;$this.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.Name" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.Type" xml:space="preserve">
-    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="&gt;&gt;label1.Name" xml:space="preserve">
-    <value>label1</value>
-  </data>
-  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;label1.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
-    <value>9</value>
-  </data>
-  <data name="&gt;&gt;m_btnSelectDestFolder.Name" xml:space="preserve">
-    <value>m_btnSelectDestFolder</value>
-  </data>
-  <data name="&gt;&gt;m_btnSelectDestFolder.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_btnSelectDestFolder.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_btnSelectDestFolder.ZOrder" xml:space="preserve">
-    <value>11</value>
-  </data>
-  <data name="&gt;&gt;m_btnStartStop.Name" xml:space="preserve">
-    <value>m_btnStartStop</value>
-  </data>
-  <data name="&gt;&gt;m_btnStartStop.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_btnStartStop.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_btnStartStop.ZOrder" xml:space="preserve">
-    <value>1</value>
+  <data name="m_cbDevices.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
   </data>
   <data name="&gt;&gt;m_cbDevices.Name" xml:space="preserve">
     <value>m_cbDevices</value>
   </data>
-  <data name="&gt;&gt;m_cbDevices.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
   <data name="&gt;&gt;m_cbDevices.Type" xml:space="preserve">
     <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_cbDevices.Parent" xml:space="preserve">
+    <value>$this</value>
   </data>
   <data name="&gt;&gt;m_cbDevices.ZOrder" xml:space="preserve">
     <value>13</value>
   </data>
-  <data name="&gt;&gt;m_chkCreateSavedInfo.Name" xml:space="preserve">
-    <value>m_chkCreateSavedInfo</value>
+  <data name="m_tbxDestinationFolder.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9.75pt</value>
   </data>
-  <data name="&gt;&gt;m_chkCreateSavedInfo.Parent" xml:space="preserve">
-    <value>$this</value>
+  <data name="m_tbxDestinationFolder.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 116</value>
   </data>
-  <data name="&gt;&gt;m_chkCreateSavedInfo.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="m_tbxDestinationFolder.Size" type="System.Drawing.Size, System.Drawing">
+    <value>608, 22</value>
   </data>
-  <data name="&gt;&gt;m_chkCreateSavedInfo.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;m_chkDeleteImportedFromSource.Name" xml:space="preserve">
-    <value>m_chkDeleteImportedFromSource</value>
-  </data>
-  <data name="&gt;&gt;m_chkDeleteImportedFromSource.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_chkDeleteImportedFromSource.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_chkDeleteImportedFromSource.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipDuplicates.Name" xml:space="preserve">
-    <value>m_chkSkipDuplicates</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipDuplicates.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipDuplicates.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipDuplicates.ZOrder" xml:space="preserve">
-    <value>6</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedButDeleted.Name" xml:space="preserve">
-    <value>m_chkSkipImportedButDeleted</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedButDeleted.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedButDeleted.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedButDeleted.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedStillPresent.Name" xml:space="preserve">
-    <value>m_chkSkipImportedStillPresent</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedStillPresent.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedStillPresent.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_chkSkipImportedStillPresent.ZOrder" xml:space="preserve">
-    <value>8</value>
-  </data>
-  <data name="&gt;&gt;m_ctlProgressBar.Name" xml:space="preserve">
-    <value>m_ctlProgressBar</value>
-  </data>
-  <data name="&gt;&gt;m_ctlProgressBar.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_ctlProgressBar.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ProgressBar, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_ctlProgressBar.ZOrder" xml:space="preserve">
-    <value>14</value>
-  </data>
-  <data name="&gt;&gt;m_dlgChooseDestinationFolder.Name" xml:space="preserve">
-    <value>m_dlgChooseDestinationFolder</value>
-  </data>
-  <data name="&gt;&gt;m_dlgChooseDestinationFolder.Type" xml:space="preserve">
-    <value>System.Windows.Forms.FolderBrowserDialog, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_lblAbout.Name" xml:space="preserve">
-    <value>m_lblAbout</value>
-  </data>
-  <data name="&gt;&gt;m_lblAbout.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_lblAbout.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_lblAbout.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="&gt;&gt;m_lblLicense.Name" xml:space="preserve">
-    <value>m_lblLicense</value>
-  </data>
-  <data name="&gt;&gt;m_lblLicense.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_lblLicense.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_lblLicense.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="&gt;&gt;m_lblSourceDevice.Name" xml:space="preserve">
-    <value>m_lblSourceDevice</value>
-  </data>
-  <data name="&gt;&gt;m_lblSourceDevice.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;m_lblSourceDevice.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_lblSourceDevice.ZOrder" xml:space="preserve">
-    <value>10</value>
-  </data>
-  <data name="&gt;&gt;m_rbDirectlyInFolder.Name" xml:space="preserve">
-    <value>m_rbDirectlyInFolder</value>
-  </data>
-  <data name="&gt;&gt;m_rbDirectlyInFolder.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbDirectlyInFolder.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbDirectlyInFolder.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="&gt;&gt;m_rbImportDate.Name" xml:space="preserve">
-    <value>m_rbImportDate</value>
-  </data>
-  <data name="&gt;&gt;m_rbImportDate.Name" xml:space="preserve">
-    <value>m_rbImportDate</value>
-  </data>
-  <data name="&gt;&gt;m_rbImportDate.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbImportDate.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbImportDate.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbImportDate.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbImportDate.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="&gt;&gt;m_rbImportDate.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="&gt;&gt;m_rbOriginalSubfolder.Name" xml:space="preserve">
-    <value>m_rbOriginalSubfolder</value>
-  </data>
-  <data name="&gt;&gt;m_rbOriginalSubfolder.Name" xml:space="preserve">
-    <value>m_rbOriginalSubfolder</value>
-  </data>
-  <data name="&gt;&gt;m_rbOriginalSubfolder.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbOriginalSubfolder.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbOriginalSubfolder.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbOriginalSubfolder.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbOriginalSubfolder.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;m_rbOriginalSubfolder.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoDate.Name" xml:space="preserve">
-    <value>m_rbPhotoDate</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoDate.Name" xml:space="preserve">
-    <value>m_rbPhotoDate</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoDate.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoDate.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoDate.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoDate.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoDate.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoDate.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYear.Name" xml:space="preserve">
-    <value>m_rbPhotoYear</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYear.Name" xml:space="preserve">
-    <value>m_rbPhotoYear</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYear.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYear.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYear.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYear.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYear.ZOrder" xml:space="preserve">
+  <data name="m_tbxDestinationFolder.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYear.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYearMonth.Name" xml:space="preserve">
-    <value>m_rbPhotoYearMonth</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYearMonth.Name" xml:space="preserve">
-    <value>m_rbPhotoYearMonth</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYearMonth.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYearMonth.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYearMonth.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYearMonth.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYearMonth.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="&gt;&gt;m_rbPhotoYearMonth.ZOrder" xml:space="preserve">
-    <value>2</value>
   </data>
   <data name="&gt;&gt;m_tbxDestinationFolder.Name" xml:space="preserve">
     <value>m_tbxDestinationFolder</value>
   </data>
-  <data name="&gt;&gt;m_tbxDestinationFolder.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
   <data name="&gt;&gt;m_tbxDestinationFolder.Type" xml:space="preserve">
     <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_tbxDestinationFolder.Parent" xml:space="preserve">
+    <value>$this</value>
   </data>
   <data name="&gt;&gt;m_tbxDestinationFolder.ZOrder" xml:space="preserve">
     <value>12</value>
   </data>
-  <data name="groupBox1.Font" type="System.Drawing.Font, System.Drawing">
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="m_btnSelectDestFolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="m_btnSelectDestFolder.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9.75pt</value>
+  </data>
+  <data name="m_btnSelectDestFolder.Location" type="System.Drawing.Point, System.Drawing">
+    <value>626, 115</value>
+  </data>
+  <data name="m_btnSelectDestFolder.Size" type="System.Drawing.Size, System.Drawing">
+    <value>45, 24</value>
+  </data>
+  <data name="m_btnSelectDestFolder.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="m_btnSelectDestFolder.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="&gt;&gt;m_btnSelectDestFolder.Name" xml:space="preserve">
+    <value>m_btnSelectDestFolder</value>
+  </data>
+  <data name="&gt;&gt;m_btnSelectDestFolder.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_btnSelectDestFolder.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_btnSelectDestFolder.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="m_lblSourceDevice.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_lblSourceDevice.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 9pt</value>
   </data>
-  <data name="groupBox1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 275</value>
+  <data name="m_lblSourceDevice.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 9</value>
   </data>
-  <data name="groupBox1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>10, 5, 10, 5</value>
+  <data name="m_lblSourceDevice.Size" type="System.Drawing.Size, System.Drawing">
+    <value>659, 23</value>
   </data>
-  <data name="groupBox1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>376, 180</value>
+  <data name="m_lblSourceDevice.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
   </data>
-  <data name="groupBox1.TabIndex" type="System.Int32, mscorlib">
+  <data name="m_lblSourceDevice.Text" xml:space="preserve">
+    <value>Source device</value>
+  </data>
+  <data name="m_lblSourceDevice.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>BottomLeft</value>
+  </data>
+  <data name="&gt;&gt;m_lblSourceDevice.Name" xml:space="preserve">
+    <value>m_lblSourceDevice</value>
+  </data>
+  <data name="&gt;&gt;m_lblSourceDevice.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_lblSourceDevice.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_lblSourceDevice.ZOrder" xml:space="preserve">
     <value>10</value>
-  </data>
-  <data name="groupBox1.Text" xml:space="preserve">
-    <value>Placement of imported media files</value>
   </data>
   <data name="label1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
@@ -498,125 +252,17 @@
   <data name="label1.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
     <value>BottomLeft</value>
   </data>
-  <data name="m_btnSelectDestFolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Right</value>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
   </data>
-  <data name="m_btnSelectDestFolder.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9.75pt</value>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="m_btnSelectDestFolder.Location" type="System.Drawing.Point, System.Drawing">
-    <value>626, 115</value>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>$this</value>
   </data>
-  <data name="m_btnSelectDestFolder.Size" type="System.Drawing.Size, System.Drawing">
-    <value>45, 24</value>
-  </data>
-  <data name="m_btnSelectDestFolder.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="m_btnSelectDestFolder.Text" xml:space="preserve">
-    <value>...</value>
-  </data>
-  <data name="m_btnStartStop.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Bottom, Right</value>
-  </data>
-  <data name="m_btnStartStop.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_btnStartStop.Location" type="System.Drawing.Point, System.Drawing">
-    <value>561, 478</value>
-  </data>
-  <data name="m_btnStartStop.Size" type="System.Drawing.Size, System.Drawing">
-    <value>110, 30</value>
-  </data>
-  <data name="m_btnStartStop.TabIndex" type="System.Int32, mscorlib">
-    <value>13</value>
-  </data>
-  <data name="m_btnStartStop.Text" xml:space="preserve">
-    <value>Start / Stop</value>
-  </data>
-  <data name="m_cbDevices.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 20.25pt</value>
-  </data>
-  <data name="m_cbDevices.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 39</value>
-  </data>
-  <data name="m_cbDevices.Size" type="System.Drawing.Size, System.Drawing">
-    <value>659, 39</value>
-  </data>
-  <data name="m_cbDevices.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="m_chkCreateSavedInfo.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_chkCreateSavedInfo.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_chkCreateSavedInfo.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 144</value>
-  </data>
-  <data name="m_chkCreateSavedInfo.Size" type="System.Drawing.Size, System.Drawing">
-    <value>472, 19</value>
-  </data>
-  <data name="m_chkCreateSavedInfo.TabIndex" type="System.Int32, mscorlib">
-    <value>15</value>
-  </data>
-  <data name="m_chkCreateSavedInfo.Text" xml:space="preserve">
-    <value>Add some information for recovering from single block failures in destination folder</value>
-  </data>
-  <data name="m_chkDeleteImportedFromSource.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_chkDeleteImportedFromSource.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_chkDeleteImportedFromSource.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 244</value>
-  </data>
-  <data name="m_chkDeleteImportedFromSource.Size" type="System.Drawing.Size, System.Drawing">
-    <value>310, 19</value>
-  </data>
-  <data name="m_chkDeleteImportedFromSource.TabIndex" type="System.Int32, mscorlib">
-    <value>8</value>
-  </data>
-  <data name="m_chkDeleteImportedFromSource.Text" xml:space="preserve">
-    <value>Delete imported files from source device after import</value>
-  </data>
-  <data name="m_chkSkipDuplicates.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_chkSkipDuplicates.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_chkSkipDuplicates.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 169</value>
-  </data>
-  <data name="m_chkSkipDuplicates.Size" type="System.Drawing.Size, System.Drawing">
-    <value>412, 19</value>
-  </data>
-  <data name="m_chkSkipDuplicates.TabIndex" type="System.Int32, mscorlib">
-    <value>7</value>
-  </data>
-  <data name="m_chkSkipDuplicates.Text" xml:space="preserve">
-    <value>Skip duplicate files, no matter if there is information about import, or not</value>
-  </data>
-  <data name="m_chkSkipImportedButDeleted.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_chkSkipImportedButDeleted.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9pt</value>
-  </data>
-  <data name="m_chkSkipImportedButDeleted.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 219</value>
-  </data>
-  <data name="m_chkSkipImportedButDeleted.Size" type="System.Drawing.Size, System.Drawing">
-    <value>250, 19</value>
-  </data>
-  <data name="m_chkSkipImportedButDeleted.TabIndex" type="System.Int32, mscorlib">
-    <value>6</value>
-  </data>
-  <data name="m_chkSkipImportedButDeleted.Text" xml:space="preserve">
-    <value>Skip imported media files, even if deleted</value>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>9</value>
   </data>
   <data name="m_chkSkipImportedStillPresent.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -636,17 +282,317 @@
   <data name="m_chkSkipImportedStillPresent.Text" xml:space="preserve">
     <value>Skip imported media files, if still present</value>
   </data>
-  <data name="m_ctlProgressBar.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Bottom, Left</value>
+  <data name="&gt;&gt;m_chkSkipImportedStillPresent.Name" xml:space="preserve">
+    <value>m_chkSkipImportedStillPresent</value>
   </data>
-  <data name="m_ctlProgressBar.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 478</value>
+  <data name="&gt;&gt;m_chkSkipImportedStillPresent.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="m_ctlProgressBar.Size" type="System.Drawing.Size, System.Drawing">
-    <value>532, 28</value>
+  <data name="&gt;&gt;m_chkSkipImportedStillPresent.Parent" xml:space="preserve">
+    <value>$this</value>
   </data>
-  <data name="m_ctlProgressBar.TabIndex" type="System.Int32, mscorlib">
-    <value>14</value>
+  <data name="&gt;&gt;m_chkSkipImportedStillPresent.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="m_chkSkipImportedButDeleted.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_chkSkipImportedButDeleted.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="m_chkSkipImportedButDeleted.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 219</value>
+  </data>
+  <data name="m_chkSkipImportedButDeleted.Size" type="System.Drawing.Size, System.Drawing">
+    <value>250, 19</value>
+  </data>
+  <data name="m_chkSkipImportedButDeleted.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="m_chkSkipImportedButDeleted.Text" xml:space="preserve">
+    <value>Skip imported media files, even if deleted</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipImportedButDeleted.Name" xml:space="preserve">
+    <value>m_chkSkipImportedButDeleted</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipImportedButDeleted.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipImportedButDeleted.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipImportedButDeleted.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="m_chkSkipDuplicates.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_chkSkipDuplicates.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="m_chkSkipDuplicates.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 169</value>
+  </data>
+  <data name="m_chkSkipDuplicates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>412, 19</value>
+  </data>
+  <data name="m_chkSkipDuplicates.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="m_chkSkipDuplicates.Text" xml:space="preserve">
+    <value>Skip duplicate files, no matter if there is information about import, or not</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipDuplicates.Name" xml:space="preserve">
+    <value>m_chkSkipDuplicates</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipDuplicates.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipDuplicates.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_chkSkipDuplicates.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="m_chkDeleteImportedFromSource.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_chkDeleteImportedFromSource.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="m_chkDeleteImportedFromSource.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 244</value>
+  </data>
+  <data name="m_chkDeleteImportedFromSource.Size" type="System.Drawing.Size, System.Drawing">
+    <value>310, 19</value>
+  </data>
+  <data name="m_chkDeleteImportedFromSource.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="m_chkDeleteImportedFromSource.Text" xml:space="preserve">
+    <value>Delete imported files from source device after import</value>
+  </data>
+  <data name="&gt;&gt;m_chkDeleteImportedFromSource.Name" xml:space="preserve">
+    <value>m_chkDeleteImportedFromSource</value>
+  </data>
+  <data name="&gt;&gt;m_chkDeleteImportedFromSource.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_chkDeleteImportedFromSource.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_chkDeleteImportedFromSource.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="m_rbDirectlyInFolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_rbDirectlyInFolder.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_rbDirectlyInFolder.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 21</value>
+  </data>
+  <data name="m_rbDirectlyInFolder.Size" type="System.Drawing.Size, System.Drawing">
+    <value>227, 19</value>
+  </data>
+  <data name="m_rbDirectlyInFolder.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="m_rbDirectlyInFolder.Text" xml:space="preserve">
+    <value>Directly in specified destination folder</value>
+  </data>
+  <data name="&gt;&gt;m_rbDirectlyInFolder.Name" xml:space="preserve">
+    <value>m_rbDirectlyInFolder</value>
+  </data>
+  <data name="&gt;&gt;m_rbDirectlyInFolder.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbDirectlyInFolder.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbDirectlyInFolder.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="m_rbOriginalSubfolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_rbOriginalSubfolder.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_rbOriginalSubfolder.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 46</value>
+  </data>
+  <data name="m_rbOriginalSubfolder.Size" type="System.Drawing.Size, System.Drawing">
+    <value>159, 19</value>
+  </data>
+  <data name="m_rbOriginalSubfolder.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="m_rbOriginalSubfolder.Text" xml:space="preserve">
+    <value>Create original subfolder</value>
+  </data>
+  <data name="&gt;&gt;m_rbOriginalSubfolder.Name" xml:space="preserve">
+    <value>m_rbOriginalSubfolder</value>
+  </data>
+  <data name="&gt;&gt;m_rbOriginalSubfolder.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbOriginalSubfolder.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbOriginalSubfolder.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="m_rbPhotoYear.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_rbPhotoYear.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_rbPhotoYear.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 146</value>
+  </data>
+  <data name="m_rbPhotoYear.Size" type="System.Drawing.Size, System.Drawing">
+    <value>240, 19</value>
+  </data>
+  <data name="m_rbPhotoYear.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="m_rbPhotoYear.Text" xml:space="preserve">
+    <value>Create subfolders for year of media files</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYear.Name" xml:space="preserve">
+    <value>m_rbPhotoYear</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYear.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYear.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYear.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="m_rbPhotoYearMonth.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_rbPhotoYearMonth.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_rbPhotoYearMonth.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 121</value>
+  </data>
+  <data name="m_rbPhotoYearMonth.Size" type="System.Drawing.Size, System.Drawing">
+    <value>302, 19</value>
+  </data>
+  <data name="m_rbPhotoYearMonth.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="m_rbPhotoYearMonth.Text" xml:space="preserve">
+    <value>Create subfolders for year and month of media files</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYearMonth.Name" xml:space="preserve">
+    <value>m_rbPhotoYearMonth</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYearMonth.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYearMonth.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoYearMonth.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="m_rbPhotoDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_rbPhotoDate.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_rbPhotoDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 96</value>
+  </data>
+  <data name="m_rbPhotoDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>247, 19</value>
+  </data>
+  <data name="m_rbPhotoDate.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="m_rbPhotoDate.Text" xml:space="preserve">
+    <value>Create subfolders for dates of media files</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoDate.Name" xml:space="preserve">
+    <value>m_rbPhotoDate</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoDate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoDate.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbPhotoDate.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="m_rbImportDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="m_rbImportDate.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="m_rbImportDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 71</value>
+  </data>
+  <data name="m_rbImportDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>174, 19</value>
+  </data>
+  <data name="m_rbImportDate.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="m_rbImportDate.Text" xml:space="preserve">
+    <value>Create a subfolder for today</value>
+  </data>
+  <data name="&gt;&gt;m_rbImportDate.Name" xml:space="preserve">
+    <value>m_rbImportDate</value>
+  </data>
+  <data name="&gt;&gt;m_rbImportDate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_rbImportDate.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;m_rbImportDate.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="groupBox1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="groupBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 275</value>
+  </data>
+  <data name="groupBox1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 5, 10, 5</value>
+  </data>
+  <data name="groupBox1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>376, 180</value>
+  </data>
+  <data name="groupBox1.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Placement of imported media files</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.Name" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.ZOrder" xml:space="preserve">
+    <value>4</value>
   </data>
   <data name="m_lblAbout.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Left</value>
@@ -672,6 +618,18 @@
   <data name="m_lblAbout.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
     <value>BottomLeft</value>
   </data>
+  <data name="&gt;&gt;m_lblAbout.Name" xml:space="preserve">
+    <value>m_lblAbout</value>
+  </data>
+  <data name="&gt;&gt;m_lblAbout.Type" xml:space="preserve">
+    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_lblAbout.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_lblAbout.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
   <data name="m_lblLicense.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Left</value>
   </data>
@@ -696,145 +654,384 @@
   <data name="m_lblLicense.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
     <value>BottomLeft</value>
   </data>
-  <data name="m_lblSourceDevice.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
+  <data name="&gt;&gt;m_lblLicense.Name" xml:space="preserve">
+    <value>m_lblLicense</value>
   </data>
-  <data name="m_lblSourceDevice.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="&gt;&gt;m_lblLicense.Type" xml:space="preserve">
+    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_lblLicense.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_lblLicense.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="m_btnStartStop.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="m_btnStartStop.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 9pt</value>
   </data>
-  <data name="m_lblSourceDevice.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 9</value>
+  <data name="m_btnStartStop.Location" type="System.Drawing.Point, System.Drawing">
+    <value>561, 478</value>
   </data>
-  <data name="m_lblSourceDevice.Size" type="System.Drawing.Size, System.Drawing">
-    <value>659, 23</value>
+  <data name="m_btnStartStop.Size" type="System.Drawing.Size, System.Drawing">
+    <value>110, 30</value>
   </data>
-  <data name="m_lblSourceDevice.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
-  </data>
-  <data name="m_lblSourceDevice.Text" xml:space="preserve">
-    <value>Source device</value>
-  </data>
-  <data name="m_lblSourceDevice.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>BottomLeft</value>
-  </data>
-  <data name="m_rbDirectlyInFolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_rbDirectlyInFolder.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_rbDirectlyInFolder.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 21</value>
-  </data>
-  <data name="m_rbDirectlyInFolder.Size" type="System.Drawing.Size, System.Drawing">
-    <value>227, 19</value>
-  </data>
-  <data name="m_rbDirectlyInFolder.TabIndex" type="System.Int32, mscorlib">
-    <value>9</value>
-  </data>
-  <data name="m_rbDirectlyInFolder.Text" xml:space="preserve">
-    <value>Directly in specified destination folder</value>
-  </data>
-  <data name="m_rbImportDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_rbImportDate.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_rbImportDate.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 71</value>
-  </data>
-  <data name="m_rbImportDate.Size" type="System.Drawing.Size, System.Drawing">
-    <value>174, 19</value>
-  </data>
-  <data name="m_rbImportDate.TabIndex" type="System.Int32, mscorlib">
-    <value>10</value>
-  </data>
-  <data name="m_rbImportDate.Text" xml:space="preserve">
-    <value>Create a subfolder for today</value>
-  </data>
-  <data name="m_rbOriginalSubfolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_rbOriginalSubfolder.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_rbOriginalSubfolder.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 46</value>
-  </data>
-  <data name="m_rbOriginalSubfolder.Size" type="System.Drawing.Size, System.Drawing">
-    <value>159, 19</value>
-  </data>
-  <data name="m_rbOriginalSubfolder.TabIndex" type="System.Int32, mscorlib">
-    <value>16</value>
-  </data>
-  <data name="m_rbOriginalSubfolder.Text" xml:space="preserve">
-    <value>Create original subfolder</value>
-  </data>
-  <data name="m_rbPhotoDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_rbPhotoDate.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_rbPhotoDate.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 96</value>
-  </data>
-  <data name="m_rbPhotoDate.Size" type="System.Drawing.Size, System.Drawing">
-    <value>247, 19</value>
-  </data>
-  <data name="m_rbPhotoDate.TabIndex" type="System.Int32, mscorlib">
-    <value>11</value>
-  </data>
-  <data name="m_rbPhotoDate.Text" xml:space="preserve">
-    <value>Create subfolders for dates of media files</value>
-  </data>
-  <data name="m_rbPhotoYear.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="m_rbPhotoYear.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="m_rbPhotoYear.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 146</value>
-  </data>
-  <data name="m_rbPhotoYear.Size" type="System.Drawing.Size, System.Drawing">
-    <value>240, 19</value>
-  </data>
-  <data name="m_rbPhotoYear.TabIndex" type="System.Int32, mscorlib">
+  <data name="m_btnStartStop.TabIndex" type="System.Int32, mscorlib">
     <value>13</value>
   </data>
-  <data name="m_rbPhotoYear.Text" xml:space="preserve">
-    <value>Create subfolders for year of media files</value>
+  <data name="m_btnStartStop.Text" xml:space="preserve">
+    <value>Start / Stop</value>
   </data>
-  <data name="m_rbPhotoYearMonth.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
+  <data name="&gt;&gt;m_btnStartStop.Name" xml:space="preserve">
+    <value>m_btnStartStop</value>
   </data>
-  <data name="m_rbPhotoYearMonth.AutoSize" type="System.Boolean, mscorlib">
+  <data name="&gt;&gt;m_btnStartStop.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_btnStartStop.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_btnStartStop.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="m_ctlProgressBar.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="m_ctlProgressBar.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 478</value>
+  </data>
+  <data name="m_ctlProgressBar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>532, 28</value>
+  </data>
+  <data name="m_ctlProgressBar.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;m_ctlProgressBar.Name" xml:space="preserve">
+    <value>m_ctlProgressBar</value>
+  </data>
+  <data name="&gt;&gt;m_ctlProgressBar.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ProgressBar, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;m_ctlProgressBar.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_ctlProgressBar.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <metadata name="m_dlgChooseDestinationFolder.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="m_chkCreateSavedInfo.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="m_rbPhotoYearMonth.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 121</value>
+  <data name="m_chkCreateSavedInfo.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
   </data>
-  <data name="m_rbPhotoYearMonth.Size" type="System.Drawing.Size, System.Drawing">
-    <value>302, 19</value>
+  <data name="m_chkCreateSavedInfo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 144</value>
   </data>
-  <data name="m_rbPhotoYearMonth.TabIndex" type="System.Int32, mscorlib">
-    <value>12</value>
+  <data name="m_chkCreateSavedInfo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>472, 19</value>
   </data>
-  <data name="m_rbPhotoYearMonth.Text" xml:space="preserve">
-    <value>Create subfolders for year and month of media files</value>
+  <data name="m_chkCreateSavedInfo.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
   </data>
-  <data name="m_tbxDestinationFolder.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 9.75pt</value>
+  <data name="m_chkCreateSavedInfo.Text" xml:space="preserve">
+    <value>Add some information for recovering from single block failures in destination folder</value>
   </data>
-  <data name="m_tbxDestinationFolder.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 116</value>
+  <data name="&gt;&gt;m_chkCreateSavedInfo.Name" xml:space="preserve">
+    <value>m_chkCreateSavedInfo</value>
   </data>
-  <data name="m_tbxDestinationFolder.Size" type="System.Drawing.Size, System.Drawing">
-    <value>608, 22</value>
+  <data name="&gt;&gt;m_chkCreateSavedInfo.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="m_tbxDestinationFolder.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
+  <data name="&gt;&gt;m_chkCreateSavedInfo.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;m_chkCreateSavedInfo.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>683, 522</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAAAAAAAEACAAPOwAAFgAAAIlQTkcNChoKAAAADUlIRFIAAAEAAAABAAgGAAAAXHKoZgAAIABJ
+        REFUeJztvdmPJEl+3/kx84g8KrMqs/Kqu6q7q6d7yKG6OZohKUjEkpyBwJUAnSQkSAJFCtCLoDf9ERL2
+        YZ92CUJYQDwalDSEOEMKXEojTk8PueRcnOnm9F1Hd2VmZVVWHpX3ERkZbrYPHu7h7mF+RXhmRmTYF5Xl
+        Fu7m5ubm9jvN7GfiP/y9n0fU9vCx91v/N+P/+t9Bo04c+voLNPaWqO402q4B6KmriI1nkfxieRG04pv/
+        9st86dffbCtPPJ2P/EY6iKVPzOXfegXx+H4kv/rsRZxvvgfA0ZRgeEMH19VP/DTy/e9H8r/7MxVe/9pD
+        Y/l/9Ysj/OTXa5H8//NnV/g7v3fI43/5j7n1O1+N5Hd/5hdwvvdWJP/vf3mTX35jm3/6W/+Kr/zab0by
+        /+k/GuHnvhYt328fE/77P73A3//KQSR//XCR4U1z/v/8L8b457+7H81fW2B4Qxvb3/3ZX8T586/nro/7
+        85/F+dbHkfzu5gKVQ3P5v/crU/yTNzYi+anVEBvP+Me//W/46q/+RiT/f/uVCX75jW1j/QH0tTuI5YXg
+        +u//yhV+6Y0VY/1N9fnRP3o58u319RfQ//7/RP7aL5nb5xf+Ns5bf5K7/PqX/y5Db/5xYv3jMOXn8BCx
+        uWLM/we/eot/+NuPo/k31gP6dX/q53H+8lvB9T/81Zv8g99eiuTf/ff/OwufDLG28QFf/o9/jjQ+ycLC
+        YiBgGYCFxQDDMgALiwGGZQAWFgMMywAsLAYYlgFYWAwwLAOwsBhgWAZgYTHAsAzAwmKAYRmAhcUAwzIA
+        C4sBhmUAFhYDDMsALCwGGJYBWFgMMCwDsLAYYFgGYGExwLAMwMJigGEZgIXFAMMyAAuLAYZlABYWAwzL
+        ACwsBhiWAVhYDDAsA7CwGGBYBmBhMcCwDMDCYoBhGYCFxQDDMgALiwGGZQAWFgMMywAsLAYYlgFYWAww
+        LAOwsBhgWAZgYTHAsAzAwmKAYRmAhcUAwzIAC4sBhmUAFhYDDMsALCwGGJYBWFgMMCwDsLAYYFgGYGEx
+        wLAMwMJigGEZgIXFAMMyAAuLAYZlABYWAwzLACwsBhiWAVhYDDAsA7CwGGD0AwPQaRedb76Xej3r/vOO
+        4Q3dbfukXq8cnmz5JdTfIgW9zgA0IJpHxOP7OnQe8XQ+8jvUWTSAfP/7kfsHDc32Cb9/5Oj8+dej7Rtr
+        T2Lt73zr49T2jx//yRsbhcr/5Te2TeW37l9eiFz/pTdWsupjkYHKWVcgBamdi/aPnJlfPJ3n9a8lP/An
+        v16L/BZP5/k7v+elb/3OV9vyO997qy3/L7/hpb/ya78ZuUSrs58U9D//3X3jeYAv/fqb+dpTq7ztHmn/
+        vOWLjWca4Ku/+htFn5Pv+zfrH6pPgNe/9jDyWzydR/zaL/n1j2fHeetP2vL7MOUfevOP2/IPt+Uy5j+N
+        /mFEr2sA5wUa4Oe+VitbYlmJdz5wJsQPva0BnFdkSdwAf/8rB5HfCRLFEv/5gNUAQrCd2mLQcCYaQK8y
+        gDNpDAuLM8SZCL1eZQBWA7CwOAX0KgOwGoCFxSmgVxmA1QAsLE4BvcoArAZgYXEK6FUGYDUAC4tTQM/N
+        AxBLn1jitxhIhCaGnZoG3IsagFX/LQYZp9r/e5EBWA3AYpBxqv2/FxmA1QAsBhlWAzjrClhYnCGsBnDW
+        FbCwOENYDeCsK2BhcYY41f7fc8OADHAEnxOF6EVeXyK0OusalIVT1QB6kQGURvx6cg4uXEDsbENtH6EU
+        +jQ7yhl2SiEr3rtKBz0xjXr9p86sLqcBsbyEWF2Ggz1Eow5u4xSeqkCXLq9ONS5ALzKAclpUgPr8z3D0
+        5V/E2VhHPH+Os7UBOzvd1zAn5NPH6PVniP09xPERKNermpBoVWYHFejhIRBVGLmAnpxGvfbXEQIaE5fh
+        9m2OX7iLkuZ+JZXGlRphsAil0n1zn3y2jPN8DZ4/p7K9eSrfWn78LmJ54cSfc1LoRQZQEjv1Oknj+nUa
+        16+jhQDtGjuPRuEoYex4nV6DZqdcW8FZXWnrlF1LLOmA46AvTaFnrtD4mZ/16jQ9jTs7R+PKVe85wqub
+        FgInVoQLOIAr2ztC+Fq/3Kdu3sS9cQOAWvNbJzEU0/m07xnPL5uBnEZ/97dwLAMoFeVoAM0AwRpFRTZf
+        U5hf10UGJnJ750u/plI6rBKaxrXrNK5cRQjBUbNOfmeqPH3ascTSlyZQk5fR09Oo6VmPyTXLF0JAk+AD
+        Amn+tb979Niv1/x39BmdFBVcMH47FxK+W/L3DJ/3f6OaJl65VoD1AXRdQuiD+BLf1HF8xAml6LWk8z4R
+        ImXkt9vslI2YxMrSJuLX4tLdNRA9sfrFr4fz9es1Yr/D75vEOEzfs8h5B2jgMQAhKmjtUhIXsD4Aum5J
+        iZAtVT+N+MPXu5E8pnvCeZLukQERV1I0jXYJlCTd48esfCakEdVp30eOa/HzeZhHHmaexGCC66r57bSi
+        RBXAzgPovgSFVi7y+3/G0A//EqF1QDxlH92ceZLuSSJeF3OnTiP0tGcn1TNeftr1074vXu/4OyS9WxLR
+        Jj3TVEb8nKkurhMinz6dvtaLDKD7phQAGnlUo7KxAWRL606vx/OaVO+kzhy+Fj/G03kIPY0o8r5DGEmM
+        6rTuS2u3OHGayujkmUkwfjcduqNPZ670IgMoQQNo8hDlore3UNotLH2KXO+m3KLSqkj+rDxlv0/Z9+Up
+        Lw/DyJuerR0yWzs0Xos/H1r+JdHHk6x6seYlaAAtHiJ3toxDf5AsMU0dr1MkdbpwHdJgqkOZnb5IuijS
+        2jdP+pWdDV57vsKFRqOtnbr9LnHc3dngb336IS9srbddy2qHU51cVjJ60QkI3ToCvY230MpFHOw3J5B4
+        l5KkqEniuDnT8XLzpE3PNpWb51w36aJ1L1JuVvtmpW9vrHFreYEbM9f45MoNHly8jNt0mpb1/rcPdrj9
+        fJ3bq4sM1+t8euVmrrpHGIHWzR7bf7PYe5UBdNeKwi9Coicuo6QwdoAkgiyaLgpjJ0rIk3WuG5T9jklM
+        rRO4QM2pMrq/yStbz7i885y5udssTs+weOFSh6W2ILTmM7ubvDb/MXOrj6keH3H/5c/zaGI6F8OF2Lvp
+        4L++Qq8ygO6gBQgd2GYaRdjaKUtCFU8fNp87msp84jip+nUqzZPSRbSrPOnF6Rmuzt3ixpOHzK4uMrm5
+        wtW5W0zeuMujiWkOKpWONJm7Oxvc3lhj7vkys6uL+DiuDrFbaZFEVv0DCNG3WsD5ZABo719z4oxAGjuk
+        YAOlj0HO4GqnNLXSlFZsAPNI5lDcDGqaJW1Psk55kJQ3jWmVIf0BHo9e5JVL09x44m3rXT0+4saTh1zc
+        3wvMgvuXpnIzsYuNBi9uP+cn5j+KEL4JWe8drqcQ0vMD9KEWcE4ZAIDAn1/vzaJrXfE/omINLR4h1XW0
+        uIlLcmeCZEmQltZsI3iOYBFNDa1veFXLWUa3xN5pvZOIOpw+SenvQGDvx3Fp6xmXmmbBxI27zE/OsDEy
+        mvrOd3c2uLvyhKvry1zaetZW5v7YBNsjFxBaI4VIrZv/WzdnAmrl9qX0h/PIAPxvIDwfAI5MnF4LVSQ7
+        wAqCDeA2mmkcJjqSlnF4Uv8egsegD5F8HiVncHS5UjoJZWkM5LhuemYashiVC6AU2yMX2B+bYGx/u62M
+        2dVFLuxvc2PmJh/efNGoDUzVDnlha53PPPkkVeqvz9xkfnImIP4shurVMSRV+lD6Q28ygO5a0efC/oxq
+        V3kLgppmALQ+qGQazS0E90EvIMQqmlto/RLIGRztdCS9PGayhmAZdGulmBbD0CzzJFX7otpDnnfKup7F
+        CIpoEAGBScn85Aw3Zm4aGQDA2P42Y/vbXDjcjTgJfan/40uPmFlfSrzfx96FcVaHR4Ix6Dz19iGkU+by
+        brsWgE6ZgCBYBQh4S2ahbR6A/0EVEwimvLQWSA4R3EeJbaS6jhI3oXk9D1zhItQ6QnwUEL7SAilOVzJ0
+        YuNnMYUi5eQpP01TCBPY88oQexfGM58fdhJembsFkCn14xAJKyiz2qHkeQADvxqwc8TpLOQD8NeZp31Q
+        n1ilXsE3CwQvo5gm7Lk3dRDFBkItocRThF5BaREpFzmJZAyZUkYZkjqMbnwMRW33+D1FtJA0jUJVwrI2
+        Hb6TcHJrDSBT6vsI2/++3yFJo8KQ7mf04kzA4jDxTIE3PBPyAcQ7pZdtDCUuB7cpLVrEqxdQvA181FTr
+        TThEs4TgXeAdUKsR4pdCNzWAmyimI3eG65EnnYb4PZ2UaSLoTsshIZ+pnknvASAbbuAHyAvfLMiLsP2f
+        VG/T0Q8K0s84HwygOfOv/Rz4PgCHaMdqmQHTwM02Nd0nYqk3kfo9BO+i+BTJdnC/xxQ+8phEyNaPl6O0
+        QDCGw2i7nVtS2mRDdyrFi94br08RTSTruariMD85w/pMa+i0bPj2fxrzi7+TC6HVgKrZ/fpvSeA5MgEM
+        3DjkA0jutKOeFqAzPl7ISSi51Tz5EKEXPCJP+Pg+YylTViSpp3ns6izToojqnidv0bLidUYpVodHOKoO
+        ZbRKd6hkeP+N7eX7m4Lhv/7TCM4RAzAgNg/AZKN69rtHqHEmEFfl0b6T0LMxpd40PjZcVtj+LyKNs9Im
+        GzqPXZ03b1ENoJvr8TpGrkkJWnN8QgzAt/+V1pCTCfhHfx6AkA5aN/pyHkB/mwCpQlugZVP6Oq2wYGEz
+        wP+Qvh8gzVsf9g14ZsFm9FzT1g+XkWT/l6X2p6na3d5fBHnLz4N4OVprhNasXpxkZ/JqByWmI2z/F2kv
+        h9boklZu384D6G8GkNreGtlUcPx4AGD+uL4fwEceRmAyGcLXfC0gbP93apun2d3d2vCQzDTKqKup3DTi
+        ip8TQiCE4NHENM9mrlE29i6MszY0bNY+DOlwXX0I6dCv6F8GkOVvEeFk+ms6TT8AtIg/a+w+LvHj5kIw
+        pNi8nmbndiP18xKzKe3D1H3L0FCKIO0e4Sr2lWb4uN5ByekYP9hjtn6UWec07aif4wH0LwPI0rbC84GU
+        zpRu0C7dw0RuYgxpmkCgAYjLTQ2ghU4kdZpUNV3PU1aafV6EGXVbRta7Tjfq/M2Vx1zefk7ZmFlf4ouP
+        H3LjYCeIHZn1LpDMDPoN/ekEzOlr0c3IwHEfgIkAhJ4EOQdqFcBI2G3OvQSENQDVtP/jhFlmB4q/V/xc
+        PB2vhymdB2WUkQalNbcPd/nckwVuLH9aaGw/L8b2t3lx4UPGDncZeeGzfHKpNfMz6V3Ker9eQH8ygLy+
+        FtdTGZV2qYiKsYP6Ry1nvOm/rCYWlzlUGMrnMwEhxpCh8f/w88vwBcTTaYRf9nPzPKvTNMDdWMCOk4I/
+        g3DouA6feY0HFy8Hi4JMzNNHMAogZHNTlv5zAvYnA8gD4W3Y4CWTYwL66JSjm4YPoxrAPl4gkNHEjhRH
+        NwSUB2UR60nBVYpX9rb44oN3C83l7xazq4t8ERh54cfaAo7E39kB9MnsC3CqOL8MQLc4dBgm6Q+HCL2M
+        Ek9zfccIgYeOPiLnxBJSV0DcASYidUiTsHlV+POYvnsGxO9jdnWRL9TrzF27w/25azwevZgYHwDpTTWP
+        LEDrM5xfBiCIhATz127HVWHNtjfnX8yD2gKSCTw8tAfJJkE4P3oTRA3NPppXCa8u7DXJe5YQWjPuurkj
+        9pwkLm0945X9TSZ3nmf7BVzVCgnWh+hFBlBOS4ZWVXt77rUTUxCwQzxG6sNgOm+cwLMI3jSDMKwV+MuM
+        EUfAa7hNJnBSNjT0jjTPSvuYOarx6toyn1l6aIzYc9rI8gtASMPU2tuFtJzhQBsPABMT6GCWZXwUwIdP
+        /IJ3UWqxWWxU0ns3DqPwHInhcx4ht67HTQCTX8DLv4AQgP4xtJwB7bTnKYCz1hBmmkFONxnNzJvEpBpa
+        c3d3M3fgjtOG7xfgM69xv6kJtIYwm/1KiLKIH2w8gAR0ohcYRgGgRfzoBaQwS3opNIgjJK3xfv9cgNB1
+        IGIihCcIha+jF9CihtAvIriK7xeA4tK+zXZmk2GOecQ0ezgnqhXcZZMf51OWuMo6Nwr7Nfzjq7ubZ2bv
+        54XPBOLxB6Pov3UA0E8MoDAEwoktIIlF7Mk1rKeHgdYMtDixh9EWBCSGSMARsYNmA82rOEwZJXeWmh8+
+        11ANbstVbop5bqrrfCJucp/LXWkFpmfe1jvcluvc1osMiSM+0bci9+Q1UZTWvNIHxO/Djz84c+0lPrhx
+        hycXLsXatf+IH841A9Dohke4jhK40vP0a3EfrVaJq/xeSLChQMLHtQD/HLF0/J4wTNOEW87Bll9A8RqE
+        IhJDfukfpGWFmqhyQW/zqljhMs+ZE7dZVDMsiksdS/zws15hk9fFPWb1IkPUuKc+zyMxjVYNXFnJXe6F
+        RoPL9QNub6wxXK9zXB0+0XH+ojiuDnM4dpmjoSHq1SH2Ry8GqxFrThXwGFgENipwr0EgKkPeMI3cBBbR
+        LHmr+Gh36nnEetQWwy9pRmDrej1iBoSRFA8wbhJ4gWg852CaxM6S5otqhmviNje4zxyLTOpVronbTPBS
+        YBZ0grtscptV5lhmjtBGGmKIPRwqMr9jshEinMWpWVYvTnLpYJ8R95jqcZ3j6hDVHHP+h4/rXH/6sDDj
+        WJu7zeal6eA54aOPmlPlqFpl+8IYtUqFzaEL7DkOWgiE1mg/dmCYCfTpasBzzAA02j0G9wDFu0j92JjL
+        NJYfP8alfHytQJZZYNIEolX1mIDgZVymoTlzME3lN11fFJd4hcvcaP4eosYN7jMmtiNmQd5Rg3FcXuQ5
+        f40PI4QfR1Gv/57jsDsSCvR5eTaxbNlwURUH2WiVoCoOcneXL0zN8ROPPio0arA4d5tvX7mFW60ExAzg
+        uArXkZFz4A1PCiFaRB8KHBrAZwR9qAWcYwbQhHgGXATM9nvaEF9LerekjGQoGBlI8wHEkaQhBM/RCyix
+        g9QvgLiDau5NkKjyx9Leu7rGvjepV5hsmgWX+AzzTAWee1NZDdXgVbnLXb3EFfmUSb3SVuY+E2wxnliG
+        icmAt7zXi+AmmtNn0+FWK5Fj0HYXL/LO4SE3JqZzM4AnN15mcXomKCtM6EF4LykDN7xP8KZArkZtrA+1
+        gF5kAOW1oFagjj2i1e2OPGiX7iY/QIRQ457/lPzh50VMATGK4hKSETTDoMfQYrgpQKoIikl/P62VZEuM
+        s88EY7QPp82xyBjb3OQmH/KSURuY4ZAX5Aav8IA5sZj4Nda4yXxoPgNkawBhgvGJC8jFCOLQQnB85Qrr
+        xwfcyXnP/uhFFkYvRs6JhN2HILvtQ4XYvQFLRHktODSCmngFzRcRsvnJlAOy9fnCDxKi9VvoI6TcQKmW
+        6hufFejhKErw4g5CtAeuiL5QFaHHmsTuoOR4ZE6AL3HySv9wZ5xnipvcNDIAgDG2GWObC+y2OQn9ob1Z
+        lhLv97HHOOspWkSWmRG+LnJqA3E4ruK71Qt8ZvJqphawM3mVJ1NzgJno421dRPOyewOWi/Ja0HXRk3eQ
+        8uXWuYQICKO4HOKgGy6i4jAqXA5YBllDhuL8x+cKxLUJrW5GnxeuDqGO40ceD/6L5mvLnyMthGBNj7An
+        sjfSCDsJ55pBTl/hQaqtH4du2sd5CMWkOsdNA1PZWmuEVOjm5o7BOSFwHYmam+Nx7Q6fy2AAz2au8f7F
+        KUQz9h8JdfKRt+29uvZvQJBeZAClaQC6OoyemkI1N3xMggscNj3k/kYUeziMc40DvYHSq8bZgRFNQIw2
+        txmbjZRrelYcaUSSB35en1hqVHO1oO8knMSz8bOkvg/f/vcj6RapY973jDAE7RD+GdYYwvsGJM0iPK4O
+        szsyhhqqZhJ7kbS2+wKcCMpr1QtjqJm5yGqupKOf9hVxB48JaDHe9CE0e6A4Mg8T6kNgCtGc2RcvK+2Y
+        RgyuIV9S+UII0A41Pcw+BTbSaJoFeeHb/+EhvSL1NEnXOHwCj2sGkXfFcw7+cOoqT669lFjfrctXuDd7
+        Ddlwc9Uzb9oNTzHvvy0BgN5kAN03pQCERL3+09SvXUlUqU2IO6oE02gZczPpYSA2H0BcAT3Z5rhLKjsP
+        8nTC+DmtGvyAKdY4wY00mva/v5deXmS9Rxhhws98xuEBuyNjiZdXp6+xNjKKaGp3cabfSdoB0KErfaoM
+        9CID6L4pQyU4qmXvQT7u7v8GmhK9tYGod/KobShR6utoOYNDssTzz5kI15TOY/sTu0fICg6j7JHtB8iD
+        OiPG876ELkuiJh39fKZ0cO7SJb5bvcCTG+2+l53Jq6xenASlgtl7eTWztKNLK9CMv+y8H9GLNe9cAxCx
+        43G9bSVgHrRJHD2JlLeDn/EZhFKOoMV4ZDtxyJbWaShKQP5vrTUNramJao6ntCNO8EPUIr99+z8sobtl
+        AmHEf5sYgp+uCEGlOU6vpqbZjw3xgef8ezQxDVIGfqCsZ2Y5BP3f/t6A/ewE7EUG0LkGoMNHBUdHCFd5
+        c9XJ3zHjHcBbujtltP2VFk3nX3TjD2JlmTSALMmel/D9e7RqeHH0pWJbj7MlrlAUcYKPw7f/dUyadiv9
+        k949yS8SPkohUBWHT67cMG4esuM4aK1T27dI+wfOwJPxAZyqMdGLDKBzhD+CBiYm0I5EyPTBjkzi0g5a
+        X/BGANrWD4Dv/EvrQFnPKkNyCllBa41Wkve4yJJ+IbhuUuWT1Ps0hO3/blDEFIqnw23aaGo8Wggejlzk
+        8bWWv2Zt7jafXLkRbC6S1/8QRqoWdzI+gFN1J54vBhCZ1SPRF8YRrqeeFZW28aOQs23OQG/fv7nA+ZfX
+        UVem3Rx+D4fWTjrjDFENzX40SfYsae8jzCjG2QsCgXRa/6z3yEqH742YItVKZCvx1elr3Lt4GZ0S778T
+        7cT6AE4I4ul8OeP/EvRQFXV5KuL57VTKODSdgSq6aMVb2+85//KUdVLS3z/n+wBmOOQnxQJX5FNDzuII
+        M4pZlvgp/ZDbeqdQGUntURRp2pUQgneosj5zM9j0UzT9BEWelaadxOsB/e0D6MWJQF1DKNAXp9G3buHv
+        +lpUyoQRdAI5heR2EExEaYGQwzi6xWTCtmvcji07bbKT77DL5/QCN/m00Ng+eJI+SysYY5sXxUeMs88I
+        rxZaXZjUHkltZirXdE6EZvY1rl5lr7YNzU0/tdbBmoNOnpFU3wj6dB0AnCsG0Gp8ISu4L77C4YsvUk3Y
+        4CFvZ4AWt5dMobiG1ovNhUF30Mx23KHLSnsv7fKK3vECdrCYW70PI+89/gzCKjXgde5zObiWxpy6QVJZ
+        bYSqFItTszA1y9rIKJUCdTARfRJzg1i5fbgOAHqLAXTZeq3btXJh/CIVLbsiLpP9JxhDy0nQm2iuIZvh
+        vE5S0melAe7qHb7IjxLn8ueR7kUxhxcrb5gfDwKO5JHanaZJSQf5pOTexcuBbVukLTvWAERT+PShBtBL
+        PoCSvJ8CPTwEly617QlYJB0/58PfStzf9LMsCdcpGlpzl81U4od26Z53BCAr3xyLfEG8w9+g3S8Qb7tO
+        kfWd4vmEEMiCsxSz/BNxRhApW2urAZSAklpPI1yNO9kK4dyN9G/vCKMoxtChTT+LqutlSf9xXF4U2RF7
+        TAgzhDTtII/WMKlXuMA2l8Vm4BcIo2x/R5KEJpQOn8vznPD9eU2BAH2sAfQSAyhvFeDsNc8BSOcqTlIH
+        8DCLYBadIx6+qayi95g63wyHfFYs8zIPjBF74uiWyLNg8guU9b5ZPhpoJ9oy/A9Jqn+blqAjM9D6Cr3E
+        AMppPSFRn32No5dejgz/lCWFvN/F7f5ONIGka0HgDm0O3GEi9jxEXoafwPcL+EygDCmfR/pnSexutLBM
+        xmI1gFJQSuvF9wMsw/mU9OHLKietrDC0anBX7ha29/OiLCehzwT8+IPrOTWlokhqp27bPlxG/HxYEzwP
+        GkAvOQHLUf+bkzL8VYCmD1aWDd5p2uTQypPv1RzEnwd5HIDdTh2eY5HP84PIpKGkdy8z3cl98bYPl0Xs
+        vH8tct2fjSiC//oG51MDcCRKtib/dCJ5TyptemYYcTUWPGfflN7ntlhlSBxR192p6nnuLTJ1uM4IB2KC
+        uh7mmBH29BjHormRhqxi2KW9a2SZBZ1+Dx9peRI1gD4cCeglBlCOBqBcGBtv7tzqKTgnYZ93k06z902d
+        2ccic6zoy0yIvcx2+Lba40timJqo8m21xy8iEkN8p2GV2ywKbyn0iD6mJqrBMXxuW49zRJWadliUY2hX
+        e7EJNLgiX7sUTaep+J1+j6RyTIw5gI0K3DVKcgCCcIZoTFxGCsf4UfOk4yhfG/AX07Rs4yQfA8CegF19
+        ETQIqXCPJ3GqIaVU10EMBUehJFoqvgEeITqC/6HrCD3EP2O4zYRIcv7VGWFR3ObP/cDbTUJWrkJWmr4W
+        LYN6aVdTkRXQ0Lx8IppUGcjrO/CRpgH0c1TgXvIBdA8NqlKFaW9tfpp9HU4LNhB6BVe4ue3zTtOKDeAj
+        JM8jz0nK772XE8x310riVB20kq0/PRI5qmY+rbyl0P61MV5mU7fiFvhIUu2fcpdvu5eizwqXGY7U2zyf
+        17zpJh0nwjL8BEXPudDUMptaZ3n2v40H0DEE6LFx1MwcOmMFmN+htGoAa2jxDlJ9gGIj0RGUhqzOJ9lG
+        8am3LTmraJ0dsSf+/DATSIK/HNj/C9+3J+Dr6NwBQ/cYxxUewxBSGcsPPyPebp20YxhJbdoNTGUUPec0
+        /0SYfMqT/jYeQOeQ6Nd+ivq1K5nS2z9WZAWoItkB3kHwLopPkWwbO3SapDZJC1/qaz5E8APQC5H4gab7
+        wnWPI0J8PlGGiJOEe/2IwTd5IZEBhL38W+IKK1wOytZKthhQwiYeaVoT5GvHrDbtVvKb6mt6PoZzSWaI
+        kGWwprPBuWIA/giAo7Klv3/0TIBpdHNzDPQCgh+g+RClVyCnDN/WAAAayklEQVTBLMiTFmyguIfgXYS+
+        3wwdDloMg3YKdVYfPvFprVu7CYVMBB8mRqK1ZlGO8V/1lLHssCmwoq7ziOmg7HD5STvrhOt+EtK7EyQ9
+        uyjDSPs2/RwPoBcYQGk2j1YuuAolo+u/4+m4Q0fFI//qQ4S+HzEL0sprSwsXoVfQ6q8Q+rvB9mLxPQPz
+        SL/wb6BNrU+Km2/SdoQQONrhc+JqarzAOiPsyjH2RLK0jzMXE8PJIq4yfStFtYgi98bLCJ/vd/QCAyjH
+        5hEtVUynDDybPqyPtm3B9Qq+WSBZwg2FwkqCYgOpPvCYh3jcvpVYcxWh/+wsYskDU944QfrphtYsc5Hf
+        Ue37F/pYw9szMKz2x5+VRgBlvVcnyPOMoppc0jlpdwbqIRj2Asjy6gb58db5IyeDQJ9+xB+v7AUUbwMf
+        IZpOwnapcYhkqenkewfUasL24a1VhKY6ZklME9yMtBtKCyHYZJQvieHEmX3LYo5F2b7Rxknb6J22SZbT
+        sdt6J/kI7M5APQatFTgS7cjcnNz/Hazz1+YvKfUmUr8XcRL6EM2hPcXbKLVoLEMKjRS6Kf1HC3f4MOLv
+        U/TY0Jo3meUpd9vK3hJX2NbjEb/CWdvyRbWIPEw/7zNSfTPnYGegXpkIVB5chXAVbpVgo448dp+/zl/E
+        dvwNzIFgc9AFhFhFcwvJLTSg1X2keOzlTxAF4Y1E/We6HaQxvE/R30IINFPssdZWzxV1nfdEdIONrDp0
+        mw63SVK6aLnhe5Pawk3IkycN0ajA/eoIPF8MwPFeR0nhhQYOIU+nEbQ76nxEGIE+RHAfJXwC2mpnFIb7
+        lLiMJHkPu8zXI1m9jXfixOvCbU7aUbypJpkTtyMzA705/KOZzysLeQi5W2Qxk27Rr8QP58wEwG3Fwc9j
+        9xE77/sB0hDxDagtpN405vER9in49n+ntq9JEmWpq233NFV7rSRaXGGVljNwldvc19dAuKl1KNOGN53L
+        +35F0mlSvWid25iTvw6gDx0B54gBCIRoKTR5O0UYvh/AJ9q4NI/kje8PGCF02rz/Yfs/b/3ypJNg8ntA
+        bFhPuKxwOZgYtMo1FsWlIMy56blp6IQo096nTEZTFGntbaxvH64DgN5gAKXFAgyrYnntuDAcRoMhOh9h
+        4o7D3yE4ohWEEAz9ha7nkUhlpH3EJV0wf0AqtJJ8wDBr3Aw2/US4qdIx/juvlO1Ue+lEKncj4dPeJd4G
+        AYSwGkAXKK3VwtGAOkH4o8YJ12cE4b8kf0G8DCk0yMkziSJskoThWYRKjLPHeLDpZ1j6Z5XXjZRNe0qW
+        dpOnPidhmoSfGaljH0cF7gUGUBp8DSC8SKOIVHIA9CRKXGkbCTD9ZSHs+e90/L8s1TfcYcOzCLWSLDLH
+        h7zEmh4x+kbC6SJS1pQv7pvoxs+Qdb0b6W86F36m1QB6DSK6SWMnaiSAljNIfb2UKoW1hLD9fxowEUr4
+        vA8hBPf0JPe5TCU27h/HSfonimoTRbSEoshiNFYD6EXolgbgT9HshOsXRdhHYBoC9JmAZh9iU4m7sWuL
+        2NcmKRaGrxFkMc2y/BOdaBOdaAkN1UC5xyj3mIZqlKIR+McT1ABOlYucn3kAAvx5ANrJz9eiKu8hQi+j
+        xNPEzxC267NMgUhelpC6ghZ3cJgwEmKcMIoiThzxckwEF4d/zY2l4+V3k+4WSWVo1UArl0bjmIZucFzb
+        pn60771XdZiRC9NURAVZqaKlQ6UZwCStzmGYGI/34FKjAp+qHXF+GIAGfx6A0i4VUSkklTTbSL2AEvOg
+        toJikwg+yesf/x2YAXoL5Mdo9tG8ir+3QBLRdprOItYk30ee55elAZSRjp87do852F9nd2uB7Z0F1rY+
+        ZOfwARUkx2iGZIXR4ReYnfxxJi7d4eLkHS6MzVB1qqlMIMlvEYGNCdgDEATzAATFNgX1AnbcQ+gFL64e
+        7aMAEYeeHkZRN/6Ozw+IMAV/BqE+RMmfjDCBvMjzXkWkeJ6yizz7pNLQTowOnpp/1DhmZ2uRTxf+Fytb
+        3wnqW0HSQFFFcqyOOT58wPbhQ1iG65N/kxfufIlLky/gVKoIaSYFU7smagB96AfoBQZQTovp1vCfVBol
+        83UuxYa3wEctRioSIWSGQBy1LoojJCGmEPoNUeZhXF3IEgKJ0j8Gcsa4ZiGPlM9jY2cxhqI2+1lK/Xi9
+        G1pT299g+dk7PF5+i72jxYDogbYjQBVBA8Xy1l+wX3vCjau/wLWrrzMyPosrROp7+jhPGkAvOAHLs3kK
+        +gBEiPih3YkXOPjEUZs2YBomDP8OI/7bW0+wgBbvIPRDdCz8mEM6spxWSTBJr6Qyksrr1JFWZto/HtW2
+        WVh4iwfzb7B35H3DRsYckAaKSrPb79Tm+Wj+N1lYeIujg41c7+lfC7dNMPrUhxpALzCA8hDyAaR2JOGi
+        9Iq3dl8vtE3jlQy1nfNhyuPDdC48FbjtOXoFwY+88GOxYKRp6TQpWYSYOiU8E0GcZhpAu3U21z7m6fp3
+        ODYQXSXUtSuxbu4zCf/8yvp3ef78Ico9DvKktZmvIZxQVOBTxbliAEJUCMcENHfkQ0RT+qIXjLP9TBLf
+        RzxP+JyitRgpDFM5rWAjXvgxL87Ahun2CLIINAsmlTar3DSGUSbyaiNaNdjZWebR0pscHq8i0IlEHk/H
+        oREcuRssLH2D3a2l1OHC8DmHE4sKfKo4VwxA6wbhmIA+/E7vB+7QvA9q1VhGm7relOppi33itr9p7YDp
+        fDzqkODdZh2zJZApnXZflsqfR/pSIG+nkj1P/d2jfZaffJeN/Q8Dwo8T+ViDTDRQCDRauWzuf8Dy8vdx
+        67XU+sV9BGCjAvcIWqsBfdUs3Gl8e1/q94IlvHGiNK3gC5x/ejjyNCm05xwM3Zs2RJiGOBOQLBGeNGRy
+        yMXTWUiy54v4AvJqGXnRqcmyf7DB2uaPEOiITR/WAvab7m3/XB6GsL71Pnv77VunxdvJP+dPOLPxAHoC
+        LUL2YwL6HcYnfvQCECX8uLc/UdqLo/Z7QufiSNMC0pYZ+/EHpX6AboYdy5KSpnNpRGu6pxspXeT+IhLf
+        9I4AW1uPOKw/Cd7H5O2PX4szBGOeoyV2tpcQWicyxzAjPQ8xAXthGLA0aCHAkbhSUwFc4SL1Hpo1FDWk
+        GEUpL/a9OYLPUZv0TmIW4Uk+8fkAaQjnl3IExSUkI2iGEXoMLYabo0nVoE+F1U5TOut6GKZ7yFlOnvLT
+        0M0zAjNOa55vfMSxOo6UPdZoEbnpt480f0BDHbGzM4/SfwstKsb3i/y2MQFLQXlN5zZgbNxzAkYY/SxC
+        T6LFPkKGOo5y0MKN/BbS/10FjhH6CMRGMFpgduQNe6ZCcz4AAOIOQt8E2U4imubQMdUm0VcROCg53trs
+        g5Z6lpcIi9jxSQwkbzmdprtlNLu7z9je+4g44sRuIn6fKYTnCkD0987+Im69xvDIeOY72ZiA5aCcmRMC
+        cKq4k1PBPABvbfuE92mFwQ6WoBsuouIEv+MYFS4HLDdruYBkKDoLEADPTxAeItTiNlK+lFjdgCB9HgLe
+        Vto5X7dMdCLNzwIOUK9tUW+0pmonSXrTdf843FA0Qvf4foRjNLX6Kg33iGHGjeWZ2qhfiR96wwdQ3kzA
+        yhB6urX7bViCJHXwgPgNcIE9HJS4Bv52WgZfQHzWn5Z3ELTvwhv3HpuG15J+n0a6qF1+2vUE2NqObm2e
+        RvxJ15NMA4GmoXY42F9P9VsQq5ONCdgdymu1C2Oo6Vl0aKdaiH4slyghph19xuFoB60vBCMBSR7/FhOY
+        QjRX/MWfl/asOLohyE4IOIyiZXR7fx7m0nDrrK2/nTnbLw9MzkAApXQbk4nD7xcR2HkAHaOcVhMS9fpP
+        BzsDxztn+He8o6U5egJ7T86i5Z3MIT4lroCejDwn6xivn4kxnLTEjT+j7PK6eRcfaysfsn3wsZF48wzz
+        hfPFZwP6R5cGa+s/oFHbS6xrnKH3czyAXmAA5WgAWhPfGThNQqXB1FEFE6BmgzzB9N7QXAApdLD1d1sn
+        SfidJvmL1O8ktYGTRJ76CK3Z3lnmo4f/mWN1zHCjXQPYr0SZQBJDiOcLDyFWkFSQHNSesLHxMLGubRpA
+        uRGBTtWO6AUGUJIGIPBnAcalWBFVN+0c4iLIuehoQNMn4C3wGUaLcRztJEpSU/kmjSSNOE9bGzhJRpMn
+        7/FxjU8/+WP2jpaAZLs/fD7NNxC/Fp5N2EBx0Nhg4fE3OaptR9omrgFIpRHPnoDQ9KP9D73BAMppOcPO
+        wJ3Y2En2rQOMCS9eYFLAUN/5F/cxlEkYeezvk0BDNdBuHa0aNFROfduArHcxpecfvcny+lttZWWp/WnX
+        41pAfPHQ1t49tjceGevr4Gklcm0FsfK0b+1/6I1hwHJaTnmk488BCEtSNyVNLJ2Uz8EbERBiHKm9ocB2
+        f4Dn/Mv77LRn5a1z+Hr8XbpJa7fOsdYcN2pot8H+/gauW8MRjhdJpzIMwoHRUbSSVITIXX5a+4fTqnHE
+        06Uf8HDpq0Yp0ckIQNK1sE+ggQK1y9Ly95i6/CKMehunhDVIBQytriD2tsqMA3DqakQvMIByWk5I/J2B
+        oTNbNonwwtc102h5B9SD4Ly375/n/HNL+IR5GUY8b1lo1A/Z2XnC7vYiWzvzbGy9Tb2xFfG+z176AlOT
+        r3Lp4k0uXX4BRiYCJtAN8/PT9Uad52v3uffov+A2Z28mITzWb5oXkDVXIPLuoTkBz7feZn39C8xd+2tU
+        K8ORNpcAz5+D65apAZy6LdELDKCclmuuBBSuQlecwp0ujDSpJZhAMxXJr7RAch0lZ3Cab1MWIXSiKSS9
+        Q2ZauDQOD1l8/B0eL/8JtaOnHHvzFduG3tZ2fsjazg8BuHvtH3Dr9s9xYWwKhIyE1+pUC9nbXeaTT78a
+        TPqJz94LI8v2TyL+tOnCAlBqn6crf8mlqTtUK7OR+int4mxtIrRuCn+rAXSKkmIoeRqAK3XhVkxiBPE8
+        PoSaRsjbkUhCWgwHob1OyzZPMxGK4tg9ZmtzgfmFN1nb+i4N5c1uFEAj4/N8svyH7OwvcePaz3Jl7nM4
+        QyO4CTH28qC2/5xPPv2f7Bw8MC70KSLR0+4xleEzGt8nsLV3j72dZ4yOXg4Ym9fOErG7480CLEcDOBMv
+        Yi84AUtcC6CClYA+8kidONGGf7uxI4CQM+jQrrqIO0BriDB+f17HX1n2eyfprecP+eCj/8Tyxp9Cc6FN
+        WlSdONZ2fsj79/4v1lbfh+bU2E7qUW/UebL0PY8JJazxL0r8WfckDQs2UBwfr7OxcS9S10hfEKWR0Jl4
+        EXuBAZTD+WLxAPNKwiyvepI0D28lrrmGbEb4zUISEzhtBCaN1uzsPOODe29wUIvG1YtH1cliAg0UDxf/
+        B3s7y2itO2KE2xuPWFj+XzTUUZsXPw/h5/X8m8qNv5+vDWxsfcTR0V5Q1+CbHde9cGDlwGoAXcEQD7Co
+        9DelTZIaWluJ+5t++sjq5Gcp5cNpgOPGEetrD/nB2/8HO7X5XAE1oZ2QwoSzc/iAR/PfoH60g1aNQpqO
+        26jz+MlfcHy8DmQTvGniTxHPfxzx2YH+74PaIge7KxENQGkXjvxI0f03A9BHLzCAUlovHg8wjqSOaLpm
+        Ivg4WluJe5t+5n3mWSFel9rhFo8+eZMfffjr7B2vGKV7UjSdLEJ6uv6nbKx+5O1CHEJaezvA89UPWdv4
+        Tu65/mnOvyKaQPx3/Pk1dcBhbSuIFyi0Zmh1DflkHo9u+28GoI9eYAAljQIowvEATRKvE0mM4VqLmGcR
+        vIDT3PSzrGeelMR38cbWdzcXuPfxV3m09DUOj1fbPOzx+fJJa+t9xCWnS4PllR9Sr++nalvheh7VD1l8
+        8v+hqLcxozxTfONIq3NeZ6B/FGh2dx9HrjurK4idbUqk2zPRAM7NKIDvjNGoaLTWBCR50PN41lumQdTu
+        TyvntGGqiz+2/mj+j9ja+yAxlFYeW9sUWCOc3t1/SO3gOSOjk6lt6NdtY2ue3b17bZF+4vUpOqSXVE7W
+        /eF3caiws7cQaDQKEBsbUNunRLq1GkBXhfie5w5GAYqm44whj4MrK1/ZdY0/47hxxLOn7/DRvf8UIf40
+        ZEneuOQPp/eOV9jfX8/lezmq7fH4yXc4aETDohdR47O0lKL3h/0ALg129j5uxQnQLnJzo+w4ANYH0PHt
+        QfC87mYC5kGnHvw8DCIPinrW6406288f8d57v8t7D/4je8cricSfRhRFZ9JVkKysvs1Rc1ltGHHGt7e/
+        wsbW222qfycOvfA7lOEQ9OGqQ5Ye/4XnA2jOAUC5fbsK0EcvMIAuW0+3SnBV4VGATqV/0XTZkj3PPUf7
+        6yw8eou/+uA3WFr/BkK1ApaaHHydDrOZvOcNFGvb32dt9X10c/GQqS1U44jHj7/dNtU4z3NN6GSOQNJz
+        wn6ABoqFp3/Azs6zYMGZZ3b25ypAH73AAE4sHkAYnRJuPN0LyDIj6o0625sLPHjw//Jg8b8Gy2hN9npR
+        golH3g0jHmhToHj/wW/yeOG7HO2vt72DC6yv3Wf5+TcyTZJuCDuJeZjOm/wA4bo9W3478DF5Zmd/rgL0
+        0QtOwFJnAiaNAuR19p1lOqne8XRSGQ6ere87+jb3PsKlkTqPvhukTaX1VtQpKrh8/On/w9LyK0xP/Bjj
+        41cZHb3M0Mgk2m3waP6P0MoN7isyzTcpb/x8nvgBaQi/09LKt7hz538D+jsasI8zZQDi6by/+qn7UYDK
+        EPripdyjAGeJPCMNSUhjHi6wuf4J9x7+F3Zq88E9pim1aTH0s1bXpZXl+wAikXYUbO5/wMb+h4zIC0g5
+        guN4Q6e1o6eR+mU91xTlN448TCHpvCl0eLh+e0dL7O+vMUF/RwP2cZaUomPH7gqTAnV5CimcXFK0F8bk
+        OxkRSLpPNY54/uxD7n3y+2zXFozbZeUdBzdJz6xptD7ChBOfUSfQuOqQw8ZzakdP2TtayrXCL+18Xk9/
+        3vL833FzJozHj/8M17DfQz/iLBlASd4Trxg9PhkJCd5LKOJD6MQHod0662v3+fDhV9g9uBfsmQcYpWsS
+        0ogpj9c9/jzT+oG4hpC1vqDTepmu5XUkxhGv6+7+PLVLw0EUqn5GL2gA3RcjQF+/jTs7hywQmea00pAt
+        wbsZZTjY32Dx8TfZOXxgVPeTUMZim6R74tI/TOhhxpDHN5F3JV8n5RRxEPp1PTxaZfuiAMex8wC6QDka
+        gJDoG3c5+Nf/BjU9m53/hJCHWLu9bmIYjdoeKys/Ymv3fWO9io6FZ03+KbqsNu132rOKDvt1Kt07cRAe
+        uFvsDh+jxyf7fh7AWToBS9oRSMH6CqN/9Ac0Xvs89YkJKk4VIfxtulowpbUUVKoVVKUKjoNTHUJXqrjN
+        HYOKSPw83n6nVvOWkboulcYxHHs9d6heR1eqmfUNpxuNOrXnDxCP/4Q7R7u5misLhxW40QExHVZASc3F
+        Y0ndASVgq9rq06aRiDRPfV4nZJ78eTYOLRJKrIpgW9Zp3LhKdXMVUGX05jMJLXyWDKAE778AoRG1PZw3
+        /xD5nW8xNDwCwyPejMC8NtqlKfTYGHpqGjV3DX3jBu7FS4jm/u9FiDItLaRA1utU/uLPEJsbiN1t2NuC
+        w0MYM+9Fl4Zh5XKhtslsfbvtmqqAbHjHLKghgawbtjNPOB+G9BcOXfD6bm0cauOS5auSkQsOdQeOpACi
+        +/HlRZ4df6eadRxywVGKG7vd01FDQKX56kIptAyZMEIxofZo3HmJ6ocfgFvKaIDVADoqIjSQKPa3YX/b
+        5wuebyClWYW/ktPfoNPfQPTSHKpSRzaGvGN1IvpUJ8Vyko43RdRnPn7aDxwhHcTKY0S9uejFH0raaNVB
+        6Fa9/XT4GKmLIIhDGG6WoDuFryW2RbSA1nNSPlHsGdUdL++oAC0Uk88ktYsuhxclG5cl+yMiIKi82B/S
+        jNXz0cX1pw1GdzTDB02m3WQKaqh1v6zrgKllMTefecpEbeh7VI5C37V7WA2gY5gIoHkU4XMmogj9Dohr
+        a7VpawscNLAVuTfylWKfzESkifU01SH8jGadfUZlKrftXNI7pj039g6565/wbKFhdEUxsgqTuExPtvfr
+        MCF2A5+IhzeLVtqQ3z8VakMtDe2hAdEA3fn+CAZYDeDEn1L4idqYTCyfFOIp+shOZ0nkYDIB6y3KLIo8
+        O8QIzcSZ/wUbI4JKTbelO4ZJ1pr6iQCRpN2X33utBmBxSkijvTK/iklDiEvZHAgTfCbxx5mcCXkZX9x8
+        OtneOnCrAS3x9wLSJGE3SBP6fjr8l5Q3S4ML58ur7SU9Mw0n31vPhB7OWgPwYZnBWaFXWt4kuePHuBQu
+        24RJwunoqgOnAfjolS5ocZLI273z+DDy5C0T57iH9gID6O+IChb50AtEZHtaG3qBAfRC17AYBHTT084p
+        8+gFBnBOm9biXOGciqleYADntGktzhXOqZjqBQZwTpvW4lzhnIqpXmAA57RpLc4NTkdEnQkd9AIDsBqA
+        RW/jdEjTzgOwsOg5nHPx1AsM4Jw3sUVf45yLp15gAOe8iS36GudcPPUCAzjnTWzR1zjn4qkXGMA5b2KL
+        vsUAiKZeYAAD0MwWfYkBEE29wAAGoJkt+hKnK5oGeh6A/wftzZ7128LiZHC6JDmw8wDCiEery/PbwqJ8
+        DEjP6oXtweOIE3feYxhFAyz6+dN4ftnX48zMVJ9Ocdr352m/00ZSe+fL357zJL//mbVbr2kAZaFo5w9/
+        DJM5kqR5dHM9jci6lT+nfX8epnyayKs5nuX1ntBke1EDOCsk+RpO+nje0Cvvd1rfr6+//3nVACwsLHLA
+        MgALiwGGZQAWFgMMywAsLAYYlgFYWAwwLAOwsBhgWAZgYTHAsAzAwmKAYRmAhcUAwzIAC4sBhmUAFhYD
+        DMsALCwGGJYBWFgMMCwDsLAYYFgGYGExwLAMwMJigGEZgIXFAMMyAAuLAYZlABYWAwzLACwsBhiWAVhY
+        DDAsA7CwGGBYBmBhMcCwDMDCYoBhGYCFxQDDMgALiwGGZQAWFgMMywAsLAYYlgFYWAwwLAOwsBhgWAZg
+        YTHAsAzAwmKAYRmAhcUAwzIAC4sBhmUAFhYDDMsALCwGGJYBWFgMMCwDsLAYYFgGYGExwLAMwMJigPH/
+        A5VUFyVEqyBGAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Import Photos And Videos v1.0</value>
+  </data>
+  <data name="&gt;&gt;m_dlgChooseDestinationFolder.Name" xml:space="preserve">
+    <value>m_dlgChooseDestinationFolder</value>
+  </data>
+  <data name="&gt;&gt;m_dlgChooseDestinationFolder.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FolderBrowserDialog, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>ImportPhotosAndVideosForm</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
 </root>
