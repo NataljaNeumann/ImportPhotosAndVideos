@@ -1239,7 +1239,7 @@ th, td {
 	padding: 0.75em;
 	border-width: 0;
 	border-style: solid;
-	text-align: inline-start;
+	text-align: start;
 }
 
 @media screen and (forced-colors: active) {
