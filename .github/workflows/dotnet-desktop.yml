@@ -289,7 +289,7 @@ jobs:
         run: |
           $setup = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}.Setup"
           $msi = Join-Path $setup "bin/x86/Release/${{ env.APP_NAME }}.Setup.msi"
-          $bundleName = "${{ env.APP_NAME }}.MsiBundleUncompressed"
+          $bundleName = "${{ env.APP_NAME }}.Setup.Bundle"
           $bundleDirectory = Join-Path $env:GITHUB_WORKSPACE $bundleName
           $bundleProject = Join-Path $bundleDirectory "$bundleName.vcxproj"
           $bundle = Join-Path $bundleDirectory "bin/Win32/Release/$bundleName.exe"
@@ -312,7 +312,7 @@ jobs:
             $release = Join-Path $setup 'bin/x86/Release'
             $version = '${{ steps.increment.outputs.version }}'
             [string]$msiFileName = "$($env:APP_NAME)_v$version.msi"
-            if ($msiFileName -cnotmatch '\ACreateMsiFromFolder_v[0-9A-Za-z.+-]+\.msi\z') { throw 'Invalid MSI release filename.' }
+            if ($msiFileName -cnotmatch '\AImportPhotosAndVideos_v[0-9A-Za-z.+-]+\.msi\z') { throw 'Invalid MSI release filename.' }
             Copy-Item -LiteralPath $msi -Destination (Join-Path $release $msiFileName) -Force
             Copy-Item -LiteralPath $bundle -Destination (Join-Path $release "${{ env.APP_NAME }}_Setup_v$version.exe") -Force
             # Stamp the adjacent MSI filename into the CMD and append the PS1 in full.
