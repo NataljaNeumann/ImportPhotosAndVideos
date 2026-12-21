@@ -870,6 +870,7 @@ namespace ImportPhotosAndVideos
 
                         if (nWidthChange != 0)
                         {
+                            RemoveWideningFromElements(this);
                             this.Width += nWidthChange;
                             ShiftOtherElementsLeftOrRight(nWidthChange);
                         }
@@ -902,6 +903,40 @@ namespace ImportPhotosAndVideos
                     }
             }
         }
+
+        private void RemoveWideningFromElements(Object oContainer)
+        {
+            Control ctlContainer = oContainer as Control;
+            if (ctlContainer != null)
+            {
+                foreach (Control ctl in ctlContainer.Controls)
+                {
+                    if ((ctl.Anchor & (AnchorStyles.Left | AnchorStyles.Right)) ==
+                        (AnchorStyles.Left | AnchorStyles.Right))
+                    {
+                        ctl.Anchor = ctl.Anchor & ~AnchorStyles.Left;
+                    }
+                    RemoveWideningFromElements(ctl);
+                }
+                return;
+            }
+
+            Form oForm = oContainer as Form;
+            if (null != oForm)
+            {
+                foreach (Control ctl in oForm.Controls)
+                {
+                    if ((ctl.Anchor & (AnchorStyles.Left | AnchorStyles.Right)) ==
+                        (AnchorStyles.Left | AnchorStyles.Right))
+                    {
+                        ctl.Anchor = ctl.Anchor & ~AnchorStyles.Left;
+                    }
+                    RemoveWideningFromElements(ctl);
+                }
+                return;
+            }
+        }
+
         #endregion
 
         private void m_lblAbout_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
@@ -915,6 +950,16 @@ namespace ImportPhotosAndVideos
         private void m_lblLicense_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             System.Diagnostics.Process.Start(System.IO.Path.Combine(Application.StartupPath, "license.html"));
+        }
+
+        private void ImportPhotosAndVideosForm_HelpRequested(object sender, HelpEventArgs hlpevent)
+        {
+            System.Diagnostics.Process.Start(System.IO.Path.Combine(Application.StartupPath, "Readme.html"));
+        }
+
+        private void ImportPhotosAndVideosForm_HelpButtonClicked(object sender, CancelEventArgs e)
+        {
+            System.Diagnostics.Process.Start(System.IO.Path.Combine(Application.StartupPath, "Readme.html"));
         }
     }
 }

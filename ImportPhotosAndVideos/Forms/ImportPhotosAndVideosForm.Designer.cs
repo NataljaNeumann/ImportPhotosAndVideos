@@ -44,8 +44,8 @@
             // 
             // m_cbDevices
             // 
-            this.m_cbDevices.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             resources.ApplyResources(this.m_cbDevices, "m_cbDevices");
+            this.m_cbDevices.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.m_cbDevices.FormattingEnabled = true;
             this.m_cbDevices.Name = "m_cbDevices";
             // 
@@ -109,13 +109,13 @@
             // 
             // groupBox1
             // 
+            resources.ApplyResources(this.groupBox1, "groupBox1");
             this.groupBox1.Controls.Add(this.m_rbOriginalSubfolder);
             this.groupBox1.Controls.Add(this.m_rbPhotoYear);
             this.groupBox1.Controls.Add(this.m_rbPhotoYearMonth);
             this.groupBox1.Controls.Add(this.m_rbPhotoDate);
             this.groupBox1.Controls.Add(this.m_rbImportDate);
             this.groupBox1.Controls.Add(this.m_rbDirectlyInFolder);
-            resources.ApplyResources(this.groupBox1, "groupBox1");
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.TabStop = false;
             // 
@@ -202,7 +202,14 @@
             this.Controls.Add(this.m_tbxDestinationFolder);
             this.Controls.Add(this.m_cbDevices);
             this.Controls.Add(this.m_ctlProgressBar);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            this.HelpButton = true;
+            this.MaximizeBox = false;
+            this.MinimizeBox = false;
             this.Name = "ImportPhotosAndVideosForm";
+            this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
+            this.HelpButtonClicked += new System.ComponentModel.CancelEventHandler(this.ImportPhotosAndVideosForm_HelpButtonClicked);
+            this.HelpRequested += new System.Windows.Forms.HelpEventHandler(this.ImportPhotosAndVideosForm_HelpRequested);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.ResumeLayout(false);

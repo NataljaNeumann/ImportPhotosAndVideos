@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Import Photos and Videos</title>
+    <script type="text/javascript" src="epp/2026/rtl-flip-page.js"></script>
+    <!-- standard stylesheet -->
+    <link rel="stylesheet" href="epp/2026/epp.css" />
+</head>
+<body>
+    <div class="main">
+        <h1>Import Photos and Videos</h1>
+
+        <p>
+            Copy photos and videos from a phone, memory card, USB stick, or external drive to a folder on your Windows PC.
+            The app can organize your files by date, keep your original folders, and skip files you have already imported.
+        </p>
+
+        <p><strong>Your originals stay on the source device.</strong> The option to delete them after import is disabled in this version.</p>
+
+        <h2>Your first import</h2>
+
+        <ol>
+            <li><strong>Open the app.</strong> If you need to install it, go to <a href="https://github.com/NataljaNeumann/ImportPhotosAndVideos/releases">Releases</a> and look for the file named <code>ImportPhotosAndVideos_Setup_v...exe</code>. Run it and follow the instructions. When the app asks you to choose a language, select your preferred language.</li>
+            <li><strong>Connect your device.</strong> For a phone, unlock it and allow access to photos and files. If the phone asks what to do with the USB connection, choose <strong>File transfer</strong>. For a memory card, insert it into a card reader.</li>
+            <li><strong>Choose the destination folder.</strong> The app suggests your <strong>Pictures</strong> folder the first time. Click <strong>…</strong> to choose another folder, such as <code>Pictures\Family photos</code>.</li>
+            <li><strong>Select the source device</strong> from the list. The app scans the device for supported media, so you do not need to select each folder or file.</li>
+            <li><strong>Choose how to organize your files.</strong> If you are unsure, start with <strong>Create subfolders for year of media files</strong> and leave the three skip options selected.</li>
+            <li><strong>Click Start.</strong> Keep the device connected until the app reports how many files it imported. Open your destination folder in File Explorer to see the results.</li>
+        </ol>
+
+        <p>
+            The app remembers your destination and import options.
+            Each destination can have its own folder layout, so check the selected layout when you switch folders.
+        </p>
+
+        <h2>Where will my files go?</h2>
+
+        <p>
+            Suppose you took a photo on <strong>March 15, 2020</strong>, stored it in <code>DCIM\Camera</code>, and imported it on <strong>December 21, 2026</strong>.
+            The table shows where to look inside your chosen destination folder.
+        </p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Placement option</th>
+                    <th>Where to find the photo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Directly in specified destination folder</td>
+                    <td>In the destination folder itself</td>
+                </tr>
+                <tr>
+                    <td>Create original subfolder</td>
+                    <td><code>DCIM\Camera</code></td>
+                </tr>
+                <tr>
+                    <td>Create a subfolder for today</td>
+                    <td><code>2026-12-21</code></td>
+                </tr>
+                <tr>
+                    <td>Create subfolders for dates of media files</td>
+                    <td><code>2020-03-15</code></td>
+                </tr>
+                <tr>
+                    <td>Create subfolders for year and month of media files</td>
+                    <td><code>2020-03</code></td>
+                </tr>
+                <tr>
+                    <td>Create subfolders for year of media files</td>
+                    <td><code>2020</code></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>With <strong>Create original subfolder</strong>, the app leaves out the drive letter or the phone's top-level storage name, such as <strong>Internal storage</strong> or <strong>SD card</strong>.</p>
+
+        <h3>How names and dates are chosen</h3>
+
+        <p>
+            The app looks for a date in the original file name first, then checks the recording information inside the file.
+            If neither provides a date, it uses the dates reported by the device or the file's last modification date.
+            For example, <code>20200315163627.jpg</code> becomes <code>2020-03-15 163627.jpg</code>.
+        </p>
+
+        <p>
+            If the app cannot find a date, it keeps the original name and puts the file directly in the destination folder, even when you chose a date-based layout.
+            If you chose <strong>Create original subfolder</strong>, it keeps the original folder instead.
+        </p>
+
+        <p>
+            The app keeps related files from the same source folder together.
+            For example, <code>IMG_1234.JPG</code> and <code>IMG_1234.CR2</code> get the same base name and use the date of the main photo.
+            If a name is already taken and the file needs to be copied, the app adds <code>(2)</code>, <code>(3)</code>, and so on to avoid overwriting existing files.
+        </p>
+
+        <h2>Which files will the app skip?</h2>
+
+        <p>For routine imports, leave all three skip options selected. The app keeps a separate import history in each destination folder.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th scope="col">Option</th>
+                    <th scope="col">What it does</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Skip imported media files, if still present</strong></td>
+                    <td>Skips a previously imported file if it is still at the expected location.</td>
+                </tr>
+                <tr>
+                    <td><strong>Skip imported media files, even if deleted</strong></td>
+                    <td>Skips a previously imported file if it is missing from the expected location. This keeps photos you deliberately deleted from coming back.</td>
+                </tr>
+                <tr>
+                    <td><strong>Skip duplicate files</strong></td>
+                    <td>Checks the proposed destination even when there is no import history. It compares file size and modification time, plus the original name when known.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>
+            The duplicate check works across different devices and folders. It does not compare the contents of the files.
+            If two different photos might have the same name, size, and modification time, clear <strong>Skip duplicate files</strong> before importing.
+        </p>
+
+        <p>
+            <strong>To restore a photo you deleted by mistake</strong>, reconnect the original device, choose the same destination and layout, and clear option <strong>Skip imported media files, even if deleted</strong>.
+            Keep <strong>Skip imported media files, if still present</strong> selected and click <strong>Start</strong>. This can also bring back other missing files from that device.
+        </p>
+
+        <p>If you moved or renamed files yourself, or changed the folder layout, the app may no longer find them at the expected location.</p>
+
+        <h2>Progress and interruptions</h2>
+
+        <p>
+            The moving bar means the app is preparing the import, scanning folders, copying files in short bursts, or cleaning up.
+            After more than ten seconds of copying from one folder, the bar shows the percentage completed for <strong>that folder</strong>.
+            The title bar also shows the number of files imported so far.
+        </p>
+
+        <p>
+            To stop an import, click <strong>Stop</strong> and wait for the app to finish cleaning up. Already imported files stay in the destination.
+            To continue later, select the same device, destination, and layout, keep the skip options selected, and click <strong>Start</strong> again. An interrupted file is copied again from the beginning.
+        </p>
+
+        <h2>Optional recovery information</h2>
+
+        <p>
+            The option <strong>Add some information for recovering from single block failures in destination folder</strong> creates extra recovery data alongside your media.
+            It uses additional disk space and can make imports take longer. You can leave it off for everyday imports. Keep a separate backup of important photos and videos.
+        </p>
+
+        <p>You may see the following items if you show hidden files in File Explorer.</p>
+
+        <ul>
+            <li><code>ImportedPhotosAndVideos.xml</code> records which files you have imported.</li>
+            <li><code>ImportPhotosAndVideosFolderSettings.xml</code> remembers the folder layout for this destination.</li>
+            <li><code>RestoreInfo</code> contains recovery files when you enable the recovery option.</li>
+        </ul>
+
+        <p>Leave these items in place to keep the corresponding information.</p>
+
+        <h2>Troubleshooting</h2>
+
+        <ul>
+            <li><strong>My phone appears, but the app finds no files or folders.</strong> Unlock the phone, allow file access, and select <strong>File transfer</strong> on the phone. Then start the import again.</li>
+            <li><strong>My external drive is missing from the source list.</strong> A drive containing the destination folder is excluded from the list. Choose a destination on another drive.</li>
+            <li><strong>The app imported zero files.</strong> Check the selected device and the skip options. All supported files may already have been imported.</li>
+            <li><strong>The connection was lost.</strong> Reconnect the device, unlock it if necessary, and start the import again. Files that finished copying are already in the destination.</li>
+            <li><strong>I cannot find a photo in the expected year.</strong> Check the original file name for a date, then look in the destination folder itself for files with no usable date.</li>
+        </ul>
+    </div>
+</body>
+</html>
